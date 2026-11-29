@@ -1,6 +1,26 @@
 {
-  "maj": "2026-11-29T05:06:18Z",
+  "maj": "2026-11-29T13:02:34Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-11-29",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews (édition en persan)",
+      "titre": "Les Gardiens de la révolution annoncent l'explosion et l'incendie de deux pétroliers ayant heurté des mines dans le détroit d'Ormuz",
+      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution, un superpétrolier de plus de deux millions de barils de brut a explosé sur une mine au nord de Khasab (Oman) et un second a pris feu ; non confirmé de façon indépendante.",
+      "url": "https://parsi.euronews.com/2026/11/29/iran-irgc-navy-claims-two-tankers-hit-mines-in-strait-of-hormuz"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-11-29",
+      "theme": "conflit",
+      "portee": "Russie et Ukraine",
+      "autorite": "Euronews",
+      "titre": "La Russie dit avoir abattu 1 000 drones ukrainiens dans la nuit",
+      "resume": "Page en anglais, titre traduit. Moscou affirme avoir abattu plus de 1 000 drones dans la nuit, au lendemain d'une annonce de plus de 1 200 ; selon le maire de Moscou, 105 drones ont été détruits à l'approche de la capitale.",
+      "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight"
+    },
     {
       "nature": "evenement",
       "date": "2026-11-28",
@@ -475,26 +495,6 @@
       "resume": "Page en anglais, titre traduit. Le 7 décembre à 15 h, SE-Alert sera testé dans toute la Suède : les smartphones à jour sonneront, vibreront et afficheront un message, sans application ni inscription ; prévenir enfants et personnes âgées.",
       "url": "https://www.krisinformation.se/en/latest/news/test-of-swedish-new-warning-system-on-7-december/",
       "guide": "etre-alerte"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-17",
-      "theme": "conflit",
-      "portee": "Moldavie",
-      "autorite": "Euronews",
-      "titre": "La Moldavie ferme son espace aérien après la détection d'un drone se dirigeant vers Chișinău",
-      "resume": "Page en anglais, titre traduit. La Moldavie a fermé son espace aérien le 17 novembre à 16 h 27 après la détection d'un drone de type Shahed vers Chișinău ; la présidente parle de plusieurs drones russes, sans dégât signalé.",
-      "url": "https://www.euronews.com/2026/11/17/moldova-closes-airspace-after-shahed-type-drone-detected-heading-towards-chisinau"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-17",
-      "theme": "infrastructures",
-      "portee": "Monde",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "178 sites internet, dont Zoom, la BBC, IKEA et CNN, visés par une cyberattaque : 7 000 dollars volés en 9 heures",
-      "resume": "Page en turc, titre traduit. Un code malveillant placé dans un outil d'Optimizely visait les cartes bancaires et cryptoactifs des visiteurs de 178 sites, dont Air France-KLM et IKEA ; Optimizely dit l'incident maîtrisé.",
-      "url": "https://tr.euronews.com/2026/11/17/zoom-bbc-ikea-ve-cnn-dahil-178-internet-sitesi-siber-saldirinin-hedefi-oldu-9-saatte-7-bin"
     },
     {
       "date": "2026-11-16",
