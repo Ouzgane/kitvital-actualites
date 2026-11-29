@@ -16,10 +16,11 @@
    "legende": "Guerre en France : que disent vraiment les textes officiels ?\n\nDeux documents publics, deux phrases. La Revue nationale stratégique 2025 écrit qu'une guerre conventionnelle majeure sur le sol de l'Hexagone n'est « pas considérée comme crédible ». Le guide « Tous responsables » du SGDSN écrit, lui, que l'engagement des forces armées « n'est plus à exclure », et ajoute qu'en avoir conscience, ce n'est pas céder à l'alarmisme.\n\nCe que l'État demande à chaque foyer reste simple : de quoi tenir 72 heures. Eau, radio à piles, lampe… La liste officielle tient en dix lignes.\n\nLa liste entière, à imprimer et à cocher chez vous, est gratuite : lien en bio.\n\nSources : Revue nationale stratégique 2025 (§ 112) ; SGDSN, guide « Tous responsables » (novembre 2025, p. 8 et 21) ; Géorisques.\n\nEnregistrez cette vidéo pour retrouver la liste.\n\n#kitdurgence #kit72h #tousresponsables #preparation #risquesmajeurs",
    "empreinte": "15ddf6d6e541",
    "signes": 904,
-   "note": "Série « guerre et kit de survie » (PR n° 33 de pare-72h, legendes.md). Page annoncée : /liste-kit-urgence-72h-a-imprimer, à mettre sur /liens par la fusion de la PR n° 33 avant la publication (accord du porteur).",
+   "note": "Série « guerre et kit de survie » (pare-72h, reseaux/videos, legendes.md). Validée par le porteur le 29 novembre 2026. Page annoncée : /liste-kit-urgence-72h-a-imprimer, en ligne sur /liens depuis la fusion de la PR n° 33 le 29 novembre.",
    "theme": "guerre",
    "lot": 1,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-11-29"
   },
   {
    "date": "2026-11-27",
@@ -52,10 +53,11 @@
    "legende": "Crise ou guerre : combien de jours faut-il pouvoir tenir seul ?\n\nLa réponse change d'un pays à l'autre. La France demande 72 heures. La Suède, au moins une semaine : sa brochure officielle « En cas de crise ou de guerre » a été tirée à 5,2 millions d'exemplaires. L'Allemagne vise dix jours dans l'idéal, trois au minimum. La Suisse compte environ 370 000 abris, soit en principe une place protégée pour chaque habitant.\n\nEt pour l'eau, l'argent liquide, l'iode ou l'alerte ? Le comparatif de 13 pays et de l'Union européenne, ligne par ligne, avec le lien vers chaque document officiel : lien en bio.\n\nSources : Géorisques et SGDSN (France), MCF (Suède), BBK (Allemagne), OFPP (Suisse).\n\nEnvoyez cette vidéo à quelqu'un qui vit dans l'un de ces pays.\n\n#kitdurgence #kit72h #preparation #protectioncivile #tousresponsables",
    "empreinte": "61556d20cfa8",
    "signes": 822,
-   "note": "Série « guerre et kit de survie » (PR n° 33 de pare-72h, legendes.md). Page annoncée : /consignes-officielles-par-pays.",
+   "note": "Série « guerre et kit de survie » (pare-72h, reseaux/videos, legendes.md). Validée par le porteur le 29 novembre 2026. Page annoncée : /consignes-officielles-par-pays, en ligne sur /liens.",
    "theme": "guerre",
    "lot": 1,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-11-29"
   },
   {
    "date": "2026-11-29",
@@ -126,6 +128,42 @@
    "lot": 1,
    "statut": "tache_dediee",
    "note": "Validée le 15 novembre ; publiée à 11 h 30 par la tâche trig_01HLb1jcETFdxCEtaRD8Cbar, avant le test des sirènes de midi."
+  },
+  {
+   "date": "2026-12-03",
+   "id": "reel-test",
+   "titre": "Kit de survie : un doigt levé par oui",
+   "format": "REELS",
+   "gabarit": "Reel",
+   "pilier": "Se préparer sans stress",
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@eca2bb3bc1d53f7f1b6ee874d86bf4a73a1cc09a/reseaux/instagram/kitvital-reel-test-doigts-v1.mp4",
+   "thumb_offset": 0,
+   "share_to_feed": true,
+   "legende": "Kit d'urgence : levez un doigt par oui.\n\nChez vous, aujourd'hui : 6 litres d'eau par personne ? Une radio à piles ? Trois jours de repas sans cuisson ? Vos médicaments et vos ordonnances ? Un peu d'argent liquide ?\n\nCes cinq lignes viennent de la liste officielle du kit 72 h, qui en compte dix. Moins de cinq doigts levés ? Vous n'êtes pas seul : plus de 9 Français sur 10 n'ont pas de sac d'urgence prêt chez eux. La checklist « Mon kit » calcule ce qu'il vous manque selon votre foyer, gratuitement et sans compte : lien en bio.\n\nSources : Géorisques, SGDSN (guide « Tous responsables »), Croix-Rouge française (rapport 2024 sur la résilience).\n\nDites en commentaire combien de doigts vous avez levés.\n\n#kitdurgence #kit72h #kitdesurvie #preparation #tousresponsables",
+   "empreinte": "34bcdb1a8d7c",
+   "signes": 770,
+   "note": "Série « guerre et kit de survie » (pare-72h, reseaux/videos, legendes.md). Validée par le porteur le 29 novembre 2026. Page annoncée : /mon-kit, en ligne sur /liens. Conteneur d'essai accepté par Meta le 29 novembre (FINISHED, non publié).",
+   "lot": 2,
+   "statut": "valide",
+   "valide_le": "2026-11-29"
+  },
+  {
+   "date": "2026-12-05",
+   "id": "reel-kit",
+   "titre": "Ce kit tout prêt coûte 79,90 €",
+   "format": "REELS",
+   "gabarit": "Reel",
+   "pilier": "Matériel en complément",
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@eca2bb3bc1d53f7f1b6ee874d86bf4a73a1cc09a/reseaux/instagram/kitvital-reel-kit-tout-pret-v1.mp4",
+   "thumb_offset": 0,
+   "share_to_feed": true,
+   "legende": "Un kit d'urgence tout prêt à 79,90 € : ce qu'il y a dedans, et ce qu'il faut ajouter.\n\nLe Catakit de la Croix-Rouge française (1 personne) réunit un sac de 26 litres, une lampe torche avec radio à dynamo, une trousse de secours, un sac de couchage de survie et un récipient de 3 litres, livré vide avec des pastilles de purification. Il ne contient ni eau ni nourriture.\n\nÀ ajouter vous-même, comme pour les autres kits que nous avons comparés : 6 litres d'eau par personne, 3 jours de repas sans cuisson, vos médicaments, les copies de vos papiers et un peu d'argent liquide.\n\nUn kit tout prêt fait gagner du temps, pas forcément de l'argent. Quatre kits face à la liste officielle : lien en bio. La page porte des liens d'affiliation, signalés sur place.\n\nSources : fiche du fabricant (Genuine First Aid, partenaire de la Croix-Rouge française), prix relevé le 23 novembre 2026 ; Géorisques pour la liste officielle. Nous n'avons pas testé ces kits.\n\nEnvoyez cette vidéo à quelqu'un qui hésite à en acheter un.\n\n#kitdurgence #kit72h #kitdesurvie #catakit #preparation",
+   "empreinte": "e9520ea0889d",
+   "signes": 1069,
+   "note": "Série « guerre et kit de survie » (pare-72h, reseaux/videos, legendes.md). Validée par le porteur le 29 novembre 2026. Page annoncée : /guides/kits-tout-faits-comparatif, en ligne sur /liens. Conteneur d'essai accepté par Meta le 29 novembre (FINISHED, non publié).",
+   "lot": 2,
+   "statut": "valide",
+   "valide_le": "2026-11-29"
   }
  ]
 }
