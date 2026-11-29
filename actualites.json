@@ -1,6 +1,16 @@
 {
-  "maj": "2026-11-28T12:59:21Z",
+  "maj": "2026-11-29T05:06:18Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-11-28",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "La Russie dit avoir abattu des centaines de drones, tandis que l'Ukraine annonce la première interception d'un drone à réaction par laser",
+      "resume": "Page en anglais, titre traduit. Selon le chef de la région de Dnipropetrovsk, plus de 20 attaques de drones ont endommagé le transport à Dnipro dans la nuit du 27 au 28 novembre et blessé cinq personnes, dont un garçon de 15 ans.",
+      "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+    },
     {
       "nature": "evenement",
       "date": "2026-11-28",
@@ -485,16 +495,6 @@
       "titre": "178 sites internet, dont Zoom, la BBC, IKEA et CNN, visés par une cyberattaque : 7 000 dollars volés en 9 heures",
       "resume": "Page en turc, titre traduit. Un code malveillant placé dans un outil d'Optimizely visait les cartes bancaires et cryptoactifs des visiteurs de 178 sites, dont Air France-KLM et IKEA ; Optimizely dit l'incident maîtrisé.",
       "url": "https://tr.euronews.com/2026/11/17/zoom-bbc-ikea-ve-cnn-dahil-178-internet-sitesi-siber-saldirinin-hedefi-oldu-9-saatte-7-bin"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-17",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Mission de surveillance des droits de l'homme des Nations unies en Ukraine",
-      "titre": "En Ukraine, les civils meurent à un rythme alarmant sous des attaques qui s'intensifient, selon les responsables des droits de l'homme de l'ONU",
-      "resume": "Page en anglais, titre traduit. La mission de l'ONU compte au moins 372 civils tués et 1 981 blessés en octobre, 95 % de victimes de plus qu'en octobre 2025 ; en dix mois, 2026 a fait plus de morts civils que toute l'année 2025.",
-      "url": "https://ukraine.un.org/en/326337-ukraine-civilians-die-alarming-rates-amid-intensifying-attacks-un-human-rights-officials-say"
     },
     {
       "date": "2026-11-16",

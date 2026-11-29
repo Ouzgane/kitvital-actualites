@@ -1,6 +1,6 @@
 {
-  "maj": "2026-11-28T05:01:17Z",
-  "releve": "2026-11-28",
+  "maj": "2026-11-29T05:08:13Z",
+  "releve": "2026-11-29",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -29,6 +29,14 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2026-11-28",
+        "texte": "Selon le chef de la région de Dnipropetrovsk, plus de 20 attaques de drones ont endommagé des infrastructures de transport à Dnipro dans la nuit du 27 au 28 novembre et blessé cinq personnes, dont un garçon de 15 ans. Le maire de Moscou dit que plus de 460 drones ukrainiens visaient sa région.",
+        "source": {
+          "titre": "La Russie dit avoir abattu des centaines de drones, l'Ukraine annonce une première interception par laser (Euronews, 28 novembre 2026)",
+          "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+        }
+      },
+      {
         "date": "2026-11-27",
         "texte": "Selon les autorités ukrainiennes citées par Euronews, la Russie a lancé 155 drones d'attaque depuis le soir du 26 novembre, dont 110 abattus. Le rail, l'énergie et des habitations sont touchés dans neuf régions, avec des coupures de courant ; quatre morts à Nijyn, Izioum et Kryvyï Rih.",
         "source": {
@@ -42,14 +50,6 @@
         "source": {
           "titre": "Des avions de l'OTAN décollent après l'entrée brève d'un drone dans l'espace aérien letton (Euronews, 27 novembre 2026)",
           "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace"
-        }
-      },
-      {
-        "date": "2026-11-26",
-        "texte": "Après leur rencontre du 25 novembre, le président des États-Unis et le secrétaire général de l'OTAN soulignent dans une déclaration commune l'importance pour la Russie d'éviter toute action qui, volontairement ou non, étendrait la guerre, et souhaitent une issue pacifique aussi rapide que possible.",
-        "source": {
-          "titre": "Déclaration commune du président des États-Unis et du secrétaire général de l'OTAN (OTAN, 26 novembre 2026)",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/26/joint-statement-by-the-president-of-the-united-states-of-america-and-the-nato-secretary-general"
         }
       },
       {
@@ -71,10 +71,10 @@
     ],
     "climat": [
       {
-        "date": "2026-11-27",
-        "texte": "Selon la vigilance de Météo-France diffusée le 27 novembre à 6 h, aucun département n'est en orange ni en rouge le 27 et le 28 novembre ; 36 départements sont en jaune vendredi (grand froid, neige-verglas, avalanches, crues) et 28 samedi, presque tous pour le grand froid.",
+        "date": "2026-11-28",
+        "texte": "Selon la vigilance de Météo-France diffusée le 28 novembre à 6 h, aucun département n'est en orange ni en rouge le 28 et le 29 novembre ; samedi, 28 départements du Nord et de l'Est sont en jaune grand froid et 6 départements des Alpes en jaune avalanches.",
         "source": {
-          "titre": "Vigilance météorologique, diffusion du 27 novembre 2026 à 6 h (Météo-France)",
+          "titre": "Vigilance météo et crues des 28 et 29 novembre 2026, diffusion du 28 novembre à 6 h (Météo-France)",
           "url": "https://vigilance.meteofrance.fr/fr/vigilance-accessible"
         }
       },
@@ -156,6 +156,14 @@
     "epidemies": [
       {
         "date": "2026-11-27",
+        "texte": "En Ouganda, l'Institut de recherche sur les virus lance avec Moderna le premier essai de phase 1 en Afrique d'un vaccin à ARN messager contre le virus Bundibugyo, sur 224 volontaires de 1 à 65 ans. Aucun vaccin n'est homologué contre ce virus ; deux autres candidats doivent être testés dans l'est de la RDC.",
+        "source": {
+          "titre": "L'Ouganda lance le premier essai africain d'un vaccin à ARN messager contre Ebola (Euronews, 27 novembre 2026)",
+          "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
+        }
+      },
+      {
+        "date": "2026-11-27",
         "texte": "L'OMS publie des recommandations temporaires actualisées : l'épidémie d'Ebola reste une urgence de santé publique de portée internationale, avec plus de 12 000 cas et 5 900 décès en RDC au 24 novembre. Les autres pays doivent repérer les voyageurs exposés sans entraver inutilement les vols.",
         "source": {
           "titre": "L'OMS publie des recommandations actualisées pour la riposte à Ebola (OMS, 27 novembre 2026)",
@@ -185,17 +193,17 @@
           "titre": "Infections respiratoires aiguës, bulletin du 25 novembre 2026 (Santé publique France, page en anglais)",
           "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-november-25-2026"
         }
-      },
-      {
-        "date": "2026-11-23",
-        "texte": "Selon l'OMS, la RDC compte 11 762 cas confirmés d'Ebola et 5 775 décès au 20 novembre, dans huit provinces ; l'Ituri concentre plus des deux tiers des cas. Des combats près d'un hôpital de l'Ituri ont bloqué des équipes de riposte ; l'OMS compte plus de 87 attaques contre des structures de santé depuis janvier.",
-        "source": {
-          "titre": "De violents combats en Ituri bloquent des équipes de riposte contre Ebola, selon l'OMS (ONU Info, 23 novembre 2026)",
-          "url": "https://news.un.org/en/story/2026/11/1168858"
-        }
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-11-28",
+        "texte": "Selon l'armée américaine, citée par Euronews, un navire parti de Bandar Abbas qui forçait le blocus américain des ports iraniens a été immobilisé dans le golfe d'Oman, sans blessé dans l'équipage civil. Depuis la mi-juillet, le blocus a permis d'immobiliser six navires et d'en dérouter 158.",
+        "source": {
+          "titre": "L'armée américaine tire sur un navire qui a violé le blocus des ports iraniens (Euronews, 28 novembre 2026)",
+          "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+        }
+      },
       {
         "date": "2026-11-27",
         "texte": "Le ministre italien des Affaires étrangères dit que plusieurs drones iraniens ont frappé le 26 novembre des installations militaires du Koweït, tuant deux spécialistes italiens. L'Iran dément toute opération militaire et propose une enquête conjointe avec Rome et Koweït.",
@@ -210,14 +218,6 @@
         "source": {
           "titre": "Le secrétaire général condamne les attaques de drones au Koweït, points chauds de la faim, déplacements au Kordofan (ONU Info, 27 novembre 2026)",
           "url": "https://news.un.org/en/story/2026/11/1168893"
-        }
-      },
-      {
-        "date": "2026-11-26",
-        "texte": "Selon l'UKMTO, un projectile non identifié a explosé le 25 novembre au soir près d'un pétrolier, à environ 50 milles nautiques à l'ouest de Dubaï, sans blessé. Les Houthis disent avoir visé Riyad et la raffinerie saoudienne de Ras Tanura ; l'Arabie saoudite dit avoir intercepté deux missiles visant la capitale.",
-        "source": {
-          "titre": "Explosion d'un projectile non identifié près d'un pétrolier à l'ouest de Dubaï (Euronews en persan, 26 novembre 2026)",
-          "url": "https://parsi.euronews.com/2026/11/26/unknown-projectile-explosion-near-tanker-west-dubai-houthi-saudi-attacks"
         }
       },
       {
@@ -366,42 +366,42 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-11-28",
-      "texte": "Les frappes russes sur l'Ukraine continuent : depuis le soir du 26 novembre, 155 drones ont visé le rail, l'énergie et des habitations dans neuf régions, faisant quatre morts selon les autorités ukrainiennes. Le 27, un drone non identifié a brièvement survolé l'est de la Lettonie et des avions de l'OTAN ont décollé. Aucun cessez-le-feu n'est annoncé. Le score du domaine reste à 90, porté par les 2 957 civils tués de janvier à octobre selon l'ONU.",
+      "date": "2026-11-29",
+      "texte": "Les frappes de drones se poursuivent des deux côtés : dans la nuit du 27 au 28 novembre, plus de 20 attaques ont endommagé des infrastructures de transport à Dnipro et blessé cinq personnes, et le maire de Moscou dit que plus de 460 drones ukrainiens visaient sa région. Le 27, un drone non identifié avait brièvement survolé l'est de la Lettonie. Aucun cessez-le-feu n'est annoncé. Le score du domaine reste à 90, porté par les 2 957 civils tués de janvier à octobre selon l'ONU.",
       "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, les frappes sur le réseau énergétique ukrainien avec le froid, et tout incident dans l'espace aérien d'un pays de l'Union."
     },
     "climat": {
-      "date": "2026-11-28",
-      "texte": "Le froid s'installe sans vigilance orange : selon la carte de Météo-France diffusée le 27 novembre au matin, une trentaine de départements sont en jaune, surtout pour le grand froid, avec des gelées parfois fortes dans le Nord-Est jusqu'au week-end. Dans le Sud-Est, les crues de l'épisode méditerranéen du 25 novembre sont passées. Le score ne change pas : il repose sur le réchauffement mondial mesuré par Copernicus, dont le bilan de novembre est attendu début décembre.",
+      "date": "2026-11-29",
+      "texte": "Le froid se poursuit sans vigilance orange : selon la carte de Météo-France diffusée le 28 novembre au matin, 28 départements du Nord et de l'Est étaient en jaune grand froid samedi, et aucun département n'était prévu en orange ou en rouge dimanche. Dans le Sud-Est, les crues de l'épisode méditerranéen du 25 novembre sont passées. Le score ne change pas : il repose sur le réchauffement mondial mesuré par Copernicus, dont le bilan de novembre est attendu début décembre.",
       "aSurveiller": "Les vigilances grand froid et neige-verglas de Météo-France dans le nord et l'est du pays, et le bilan mensuel de Copernicus, début décembre."
     },
     "energie": {
-      "date": "2026-11-28",
-      "texte": "La disponibilité des carburants reste bonne au niveau national : le 27 novembre à 9 h, 3 % des stations manquaient d'au moins un carburant, 6 % dans le Grand Est. Le Brent reste autour de 91 $ et sa moyenne depuis janvier d'environ 96 $ ; l'Opep+ se réunit ce week-end. Les stocks de gaz au 1er novembre restent les plus bas depuis plus de dix ans, sans risque relevé par la Commission pour l'approvisionnement cet hiver. Le score reste à 59.",
-      "aSurveiller": "La réunion de l'Opep+ ce week-end, la consommation de gaz et les signaux Ecowatt de RTE avec le froid, et les attaques contre les installations pétrolières du Golfe."
+      "date": "2026-11-29",
+      "texte": "Les derniers prix du Brent publiés par l'EIA s'arrêtent au 24 novembre, à 91,80 $ ; sa moyenne depuis janvier reste d'environ 96 $ et la prochaine mise à jour est prévue le 2 décembre. L'Opep+ se réunit ce week-end. Le 27 novembre, 3 % des stations-service manquaient d'au moins un carburant, et la Commission ne relève aucun risque pour l'approvisionnement en gaz cet hiver, malgré des stocks au plus bas depuis plus de dix ans. Le score reste à 59.",
+      "aSurveiller": "Les décisions de l'Opep+ pour 2027, la consommation de gaz et les signaux Ecowatt de RTE avec le froid, et les attaques contre les installations pétrolières du Golfe."
     },
     "epidemies": {
-      "date": "2026-11-28",
-      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC : plus de 12 000 cas et 5 900 décès au 24 novembre selon l'OMS, qui maintient l'urgence de santé publique de portée internationale et appelle à renforcer la sécurité des équipes et à accélérer les essais de vaccins et de traitements. L'ECDC estime toujours très faible le risque pour les habitants de l'Union. En France, la grippe progresse et la plupart des régions sont en phase pré-épidémique ; le score ne change pas.",
-      "aSurveiller": "Le prochain bulletin de Santé publique France, la semaine prochaine, pour un éventuel passage de la grippe en phase épidémique, et le prochain point de l'OMS sur Ebola."
+      "date": "2026-11-29",
+      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC : plus de 12 000 cas et 5 900 décès au 24 novembre selon l'OMS, qui maintient l'urgence de santé publique de portée internationale. Aucun vaccin n'est homologué contre ce virus : un premier essai d'un vaccin à ARN messager a commencé en Ouganda. L'ECDC juge toujours très faible le risque pour les habitants de l'Union ; en France, la grippe progresse. Le score ne change pas.",
+      "aSurveiller": "Le prochain bulletin de Santé publique France, pour un éventuel passage de la grippe en phase épidémique, et le prochain point de l'OMS sur Ebola."
     },
     "conflits-monde": {
-      "date": "2026-11-28",
-      "texte": "Le 26 novembre, une attaque de drones contre des installations militaires du Koweït a tué deux spécialistes italiens : l'Italie l'attribue à l'Iran, qui dément et propose une enquête conjointe. Les incidents se poursuivent autour d'Ormuz et le coût d'assurance des pétroliers a fortement augmenté. Au Soudan, la FAO et le PAM redoutent la famine dans jusqu'à 13 zones d'ici janvier 2027. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Les suites de l'attaque au Koweït et les attaques contre les pays du Golfe, le passage des navires à Ormuz et en mer Rouge, et la médiation du Qatar."
+      "date": "2026-11-29",
+      "texte": "Les deux blocus se poursuivent autour d'Ormuz : selon l'armée américaine, un navire qui forçait le blocus des ports iraniens a été immobilisé dans le golfe d'Oman, sans blessé. L'Italie attribue à l'Iran l'attaque de drones du 26 novembre au Koweït, qui a tué deux de ses ressortissants ; Téhéran dément. Au Soudan, la FAO et le PAM redoutent la famine dans jusqu'à 13 zones d'ici janvier 2027. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "Les attaques contre les pays du Golfe et les navires, le passage à Ormuz et en mer Rouge, et la médiation du Qatar."
     },
     "nucleaire": {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "texte": "Aucun fait nouveau confirmé depuis le 25 novembre, où des renseignements occidentaux rapportés par Euronews prêtaient à la Russie le projet de lancer un satellite à capacité nucléaire, ce que Moscou dément. L'Iran refuse toujours une coopération sans condition avec l'AIEA tant que les bombardements continuent. Aucun traité ne limite plus les arsenaux russe et américain depuis février : le repère reste à son palier le plus haut et le score ne change pas.",
       "aSurveiller": "Une confirmation ou un démenti du lancement d'un satellite russe à capacité nucléaire, le retour des inspecteurs de l'AIEA en Iran, et toute reprise d'échanges sur le contrôle des armes."
     },
     "cyberattaques": {
-      "date": "2026-11-28",
-      "texte": "Au Royaume-Uni, un incident de cybersécurité a conduit le ministère du Travail et des Retraites à couper par précaution une partie de ses services en ligne le 27 novembre, sans effet sur le versement des prestations. Au Danemark, un homme de 18 ans a été arrêté après une nouvelle intrusion dans le registre des personnes. En France, aucun nouveau sabotage n'a été relevé depuis le 9 novembre ; le score ne change pas, il repose sur les incidents traités par l'ANSSI en 2025.",
+      "date": "2026-11-29",
+      "texte": "Au Royaume-Uni, un incident de cybersécurité a conduit le ministère du Travail et des Retraites à couper par précaution une partie de ses services en ligne le 27 novembre. Au Danemark, un homme de 18 ans a été arrêté après une intrusion dans le registre des personnes. En France, aucun nouveau sabotage n'a été relevé depuis le 9 novembre ; le score ne change pas, il repose sur les incidents traités par l'ANSSI en 2025.",
       "aSurveiller": "Les conclusions des enquêtes sur les intrusions au ministère britannique et à la Commission européenne, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie, qualifiée d'infraction terroriste par le parquet polonais. En Allemagne, les marchés de Noël ont ouvert sous haute sécurité, après les attentats de Berlin en 2016 et de Magdebourg en 2024. En France, le plan Vigipirate reste au stade intermédiaire, « vigilance renforcée », depuis le 22 juin. Le score ne change pas, faute de nouveau chiffre.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
@@ -633,6 +633,20 @@
     },
     {
       "date": "2026-11-28",
+      "global": 65.83,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 58.69,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-11-29",
       "global": 65.83,
       "dimensions": {
         "guerre-europe": 89.52,
