@@ -1,6 +1,16 @@
 {
-  "maj": "2026-11-30T05:06:46Z",
+  "maj": "2026-11-30T12:58:10Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-11-30",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "ABC News (dépêche AP)",
+      "titre": "Les attaques aériennes russes touchent des sites énergétiques dans six régions d'Ukraine à l'approche de l'hiver",
+      "resume": "Page en anglais, titre traduit. Selon Kyiv, des frappes nocturnes ont visé des installations énergétiques dans six régions et une attaque a blessé 11 personnes, dont deux enfants, à Zaporijjia ; Moscou dit avoir abattu 161 drones.",
+      "url": "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429"
+    },
     {
       "nature": "evenement",
       "date": "2026-11-29",
@@ -50,6 +60,15 @@
       "titre": "L'armée américaine tire sur un navire qui a violé le blocus des ports iraniens",
       "resume": "Page en anglais, titre traduit. Selon l'armée américaine, le Pacific Archer, parti de Bandar Abbas, a été immobilisé dans le golfe d'Oman, équipage civil indemne ; six navires mis hors d'état et 158 déroutés depuis mi-juillet.",
       "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+    },
+    {
+      "date": "2026-11-27",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Tamiflu 6 mg/ml, suspension buvable : réservez temporairement la prescription aux plus jeunes enfants",
+      "resume": "Retard de production chez Roche, stocks limités : l'ANSM demande de réserver si possible la suspension buvable aux enfants de moins de 1 an ou de moins de 10 kg ; pour les autres, gélules de 30, 45 ou 75 mg, à ouvrir si besoin.",
+      "url": "https://ansm.sante.fr/actualites/tamiflu-6-mg-ml-suspension-buvable-reservez-temporairement-la-prescription-aux-plus-jeunes-enfants"
     },
     {
       "date": "2026-11-27",
@@ -447,16 +466,6 @@
       "titre": "Le conflit au Moyen-Orient est la plus grande menace pour la sécurité énergétique mondiale de l'histoire, avertit l'AIE",
       "resume": "Page en anglais, titre traduit. Dans son World Energy Outlook, l'Agence internationale de l'énergie juge que la crise d'Ormuz dépasse les chocs pétroliers des années 1970 : prix plus élevés et, parfois, manques d'approvisionnement.",
       "url": "https://www.euronews.com/2026/11/19/middle-east-conflict-poses-biggest-threat-to-global-energy-security-in-history-iea-warns"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-19",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "L'ambassade des Pays-Bas à Kyiv endommagée par la chute d'un projectile à proximité",
-      "resume": "Page en anglais, titre traduit. Le 19 novembre, un projectile a frappé la zone derrière l'ambassade : dégâts légers et aucun blessé selon le ministre néerlandais ; l'Ukraine accuse la Russie, La Haye enquête sur l'origine.",
-      "url": "https://www.euronews.com/2026/11/19/dutch-embassy-in-kyiv-damaged-by-a-projectile-crash-nearby"
     },
     {
       "date": "2026-11-18",
