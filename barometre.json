@@ -1,6 +1,6 @@
 {
-  "maj": "2026-11-29T05:08:13Z",
-  "releve": "2026-11-29",
+  "maj": "2026-11-30T05:09:30Z",
+  "releve": "2026-11-30",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -29,19 +29,19 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2026-11-29",
+        "texte": "Selon les autorités ukrainiennes citées par AP, des frappes russes ont tué une personne à Odessa, où un immeuble de 14 étages a pris feu, une femme à Zaporijjia, dont la fille de 14 ans a été sortie vivante des décombres, et une personne à Krementchouk. Moscou dit avoir intercepté 1 017 drones ukrainiens dans la nuit.",
+        "source": {
+          "titre": "Les attaques russes tuent au moins trois personnes en Ukraine, Moscou dit avoir abattu plus de 1 000 drones (ABC News, dépêche AP, 29 novembre 2026)",
+          "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552"
+        }
+      },
+      {
         "date": "2026-11-28",
         "texte": "Selon le chef de la région de Dnipropetrovsk, plus de 20 attaques de drones ont endommagé des infrastructures de transport à Dnipro dans la nuit du 27 au 28 novembre et blessé cinq personnes, dont un garçon de 15 ans. Le maire de Moscou dit que plus de 460 drones ukrainiens visaient sa région.",
         "source": {
           "titre": "La Russie dit avoir abattu des centaines de drones, l'Ukraine annonce une première interception par laser (Euronews, 28 novembre 2026)",
           "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
-        }
-      },
-      {
-        "date": "2026-11-27",
-        "texte": "Selon les autorités ukrainiennes citées par Euronews, la Russie a lancé 155 drones d'attaque depuis le soir du 26 novembre, dont 110 abattus. Le rail, l'énergie et des habitations sont touchés dans neuf régions, avec des coupures de courant ; quatre morts à Nijyn, Izioum et Kryvyï Rih.",
-        "source": {
-          "titre": "Des frappes de drones russes touchent l'énergie, le rail et des infrastructures civiles en Ukraine (Euronews, 27 novembre 2026)",
-          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
         }
       },
       {
@@ -53,11 +53,11 @@
         }
       },
       {
-        "date": "2026-11-20",
-        "texte": "Selon le ministre polonais de la Défense, deux missiles et un drone russes sont entrés dans le sud-est de la Pologne dans la nuit du 19 au 20 novembre, sans faire de blessé. Donald Tusk parle de « provocation intentionnelle », Mark Rutte, secrétaire général de l'OTAN, de violations graves de l'espace aérien polonais.",
+        "date": "2026-11-26",
+        "texte": "Selon le parquet polonais, trois missiles de croisière russes sont tombés en Pologne le 20 novembre. L'OTAN a autorisé le déploiement avancé d'un avion radar AWACS pour surveiller l'espace aérien polonais.",
         "source": {
-          "titre": "La Pologne accuse la Russie de « provocation intentionnelle » après la chute de missiles sur son sol (CBS News, 20 novembre 2026)",
-          "url": "https://www.cbsnews.com/news/ukraine-war-russia-intentional-provocation-poland-missiles-nato/"
+          "titre": "L'OTAN déploie un avion radar AWACS pour surveiller l'espace aérien polonais (Euronews, 26 novembre 2026)",
+          "url": "https://www.euronews.com/2026/11/26/nato-deploys-awacs-airborne-radar-to-monitor-polish-airspace"
         }
       },
       {
@@ -71,11 +71,19 @@
     ],
     "climat": [
       {
-        "date": "2026-11-28",
-        "texte": "Selon la vigilance de Météo-France diffusée le 28 novembre à 6 h, aucun département n'est en orange ni en rouge le 28 et le 29 novembre ; samedi, 28 départements du Nord et de l'Est sont en jaune grand froid et 6 départements des Alpes en jaune avalanches.",
+        "date": "2026-11-29",
+        "texte": "Selon la vigilance de Météo-France diffusée le 29 novembre à 6 h, aucun département n'est en orange ni en rouge le 29 et le 30 novembre ; dimanche, 12 départements du Nord-Est étaient en jaune grand froid, 5 en jaune neige-verglas et la Haute-Savoie en jaune avalanches.",
         "source": {
-          "titre": "Vigilance météo et crues des 28 et 29 novembre 2026, diffusion du 28 novembre à 6 h (Météo-France)",
+          "titre": "Vigilance météo et crues des 29 et 30 novembre 2026, diffusion du 29 novembre à 6 h (Météo-France)",
           "url": "https://vigilance.meteofrance.fr/fr/vigilance-accessible"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "texte": "Selon le bulletin national de Vigicrues du 28 novembre à 15 h 55, la vigilance crues est au vert sur toute la métropole : « Pas de vigilance particulière requise ».",
+        "source": {
+          "titre": "Bulletin national de vigilance crues du 28 novembre 2026 à 15 h 55 (Vigicrues)",
+          "url": "https://www.vigicrues.gouv.fr/bulletin_national"
         }
       },
       {
@@ -84,14 +92,6 @@
         "source": {
           "titre": "Météo : temps hivernal sur le nord-est du pays (Météo-France, 26 novembre 2026)",
           "url": "https://meteofrance.com/actualites/meteo-temps-hivernal-sur-le-nord-est-du-pays"
-        }
-      },
-      {
-        "date": "2026-11-26",
-        "texte": "Selon le bulletin national de Vigicrues du 26 novembre à 9 h 55, les pics de crue ont été atteints dans la nuit du 25 au 26 et la vigilance crues est au plus jaune : le Gapeau, la Nartuby et le Calavon-Coulon repassent en vert. À Lyon, la petite crue de la Saône se poursuit.",
-        "source": {
-          "titre": "Bulletin national de vigilance crues du 26 novembre 2026 à 9 h 55 (Vigicrues)",
-          "url": "https://www.vigicrues.gouv.fr/bulletin_national"
         }
       },
       {
@@ -113,19 +113,19 @@
     ],
     "energie": [
       {
-        "date": "2026-11-27",
-        "texte": "Le 27 novembre à 9 h, 3 % des stations-service de France manquent d'au moins un carburant ; 6 % dans le Grand Est, 5 % en Centre-Val de Loire, 4 % en Bourgogne-Franche-Comté et en Île-de-France.",
+        "date": "2026-11-29",
+        "texte": "Selon l'AFP, les 21 pays de l'Opep+ reportent au 6 juin 2027 l'application de nouvelles références de production nationales pour leurs futurs quotas, certains membres ayant demandé des délibérations supplémentaires. Un analyste de Rystad Energy prévoit un surplus de 1,5 million de barils par jour sur le marché en 2027.",
         "source": {
-          "titre": "Disponibilité des carburants dans les stations-service (prix-carburants.gouv.fr, 27 novembre 2026 à 9 h)",
-          "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
+          "titre": "L'Opep+ repousse ses nouvelles références de production à juin 2027 (AFP, via Connaissance des énergies, 29 novembre 2026)",
+          "url": "https://www.connaissancedesenergies.org/afp/petrole-lopep-gagne-du-temps-face-a-une-decision-qui-divise-en-interne-261129"
         }
       },
       {
-        "date": "2026-11-25",
-        "texte": "Selon l'AFP, le baril de Brent de la mer du Nord pour livraison en janvier recule de 0,04 %, à 91,36 dollars, le 25 novembre vers 10 h 20 GMT, malgré les attaques autour du détroit d'Ormuz. L'Opep+ doit se réunir ce week-end.",
+        "date": "2026-11-29",
+        "texte": "Le 29 novembre à 9 h, 4 % des stations-service de France manquent d'au moins un carburant, contre 3 % les 27 et 28 novembre à 17 h ; 7 % dans le Grand Est et en Île-de-France, 6 % en Centre-Val de Loire.",
         "source": {
-          "titre": "Le prix du pétrole quasi stable malgré les attaques autour du détroit d'Ormuz (AFP, via Connaissance des énergies, 25 novembre 2026)",
-          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-hesite-entre-prevision-de-surplus-et-attaques-au-moyen-orient-261125"
+          "titre": "Disponibilité des carburants dans les stations-service (prix-carburants.gouv.fr, 29 novembre 2026 à 9 h)",
+          "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
         }
       },
       {
@@ -214,18 +214,18 @@
       },
       {
         "date": "2026-11-27",
+        "texte": "Selon l'Organisation internationale pour les migrations, citée par ONU Info, plus de 383 000 personnes ont fui leur foyer au Kordofan, au Soudan, d'octobre 2025 à octobre 2026, et environ 15 310 de plus en novembre, dont près de 12 720 de la seule ville d'Abou Zabad.",
+        "source": {
+          "titre": "Soudan : au Kordofan, les déplacements forcés se poursuivent à un rythme alarmant (ONU Info, 27 novembre 2026)",
+          "url": "https://news.un.org/fr/story/2026/11/1159913"
+        }
+      },
+      {
+        "date": "2026-11-27",
         "texte": "Selon la FAO et le PAM, cités par ONU Info, la faim aiguë va s'aggraver d'ici six mois dans 16 points chauds, le conflit en étant la première cause dans 12 d'entre eux. Au Soudan, jusqu'à 13 zones du Darfour du Nord et du Kordofan du Sud pourraient connaître la famine d'ici janvier 2027.",
         "source": {
           "titre": "Le secrétaire général condamne les attaques de drones au Koweït, points chauds de la faim, déplacements au Kordofan (ONU Info, 27 novembre 2026)",
           "url": "https://news.un.org/en/story/2026/11/1168893"
-        }
-      },
-      {
-        "date": "2026-11-26",
-        "texte": "Selon la CNUCED, citée par ONU Info, les primes d'assurance contre le risque de guerre d'un pétrolier de 100 millions de dollars sont passées en quelques jours de perturbations à Ormuz d'environ 200 000 dollars à 1 million par voyage ; le commerce maritime stagne.",
-        "source": {
-          "titre": "Le commerce maritime stagne dans un contexte d'incertitude géopolitique (ONU Info, 26 novembre 2026)",
-          "url": "https://news.un.org/en/story/2026/11/1168884"
         }
       },
       {
@@ -239,19 +239,19 @@
     ],
     "nucleaire": [
       {
+        "date": "2026-11-26",
+        "texte": "Selon AP, l'envoyé américain Jared Kushner affirme dans un podcast que Vladimir Poutine « a accepté de ne pas utiliser d'armes nucléaires ». Il ajoute que les pourparlers sur l'Ukraine sont dans une impasse sur le sort des territoires.",
+        "source": {
+          "titre": "Volodymyr Zelensky met en garde contre une attaque russe imminente sur le réseau électrique ukrainien (ABC News, dépêche AP, 26 novembre 2026)",
+          "url": "https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250"
+        }
+      },
+      {
         "date": "2026-11-25",
         "texte": "Selon des renseignements occidentaux rapportés par Euronews, la Russie pourrait lancer dans les semaines à venir un satellite à capacité nucléaire. Moscou dément et dit respecter ses obligations internationales ; Mark Rutte assure que la défense de l'OTAN couvre aussi les menaces spatiales.",
         "source": {
           "titre": "Trump annonce de nouveaux droits de douane, sur fond de menace nucléaire russe dans l'espace (Euronews, 25 novembre 2026)",
           "url": "https://www.euronews.com/2026/11/25/europe-tonight-trump-unveils-new-tariffs-amid-russian-nuclear-space-threat"
-        }
-      },
-      {
-        "date": "2026-11-24",
-        "texte": "Dans une déclaration commune, le Qatar et l'Allemagne appellent l'Iran à coopérer pleinement avec l'AIEA et rejettent toute fermeture d'Ormuz. Téhéran convoque le chargé d'affaires qatari et juge les accusations « totalement infondées et inacceptables » ; Doha dit poursuivre sa médiation.",
-        "source": {
-          "titre": "Le Qatar dit qu'il « n'acceptera pas » d'attaques après les protestations de l'Iran contre sa déclaration commune avec l'Allemagne (Euronews, 24 novembre 2026)",
-          "url": "https://www.euronews.com/2026/11/24/qatar-says-it-will-not-accept-attacks-after-iran-protests-over-joint-statement-with-german"
         }
       },
       {
@@ -324,6 +324,14 @@
     "terrorisme": [
       {
         "date": "2026-11-26",
+        "texte": "Selon Euronews, qui cite Bild et le parquet fédéral, la police allemande a arrêté le 26 novembre à Heidelberg et Cologne deux Irakiens soupçonnés d'appartenir à un groupe pro-iranien qui aurait projeté un attentat contre la synagogue de Cologne. Plus de 250 policiers ont fouillé 17 logements et bâtiments.",
+        "source": {
+          "titre": "Soupçons de terrorisme en Allemagne : deux hommes arrêtés (Euronews en allemand, 26 novembre 2026)",
+          "url": "https://de.euronews.com/2026/11/26/terrorverdacht-in-deutschland-zwei-islamisten-festgenommen"
+        }
+      },
+      {
+        "date": "2026-11-26",
         "texte": "En Allemagne, les marchés de Noël ouvrent sous haute sécurité, après les attentats meurtriers de Berlin en 2016 et de Magdebourg en 2024. Le pays compte environ 3 000 marchés, qui attendent quelque 170 millions de visites cette saison, selon Euronews.",
         "source": {
           "titre": "Allemagne : les marchés de Noël ouvrent dans tout le pays sous haute sécurité (Euronews, 26 novembre 2026)",
@@ -347,14 +355,6 @@
         }
       },
       {
-        "date": "2026-07-13",
-        "texte": "Europol compte 45 attentats commis, ratés ou déjoués dans l'Union en 2025, contre 58 en 2024. Les arrestations pour terrorisme augmentent : 486.",
-        "source": {
-          "titre": "Rapport TE-SAT 2026 sur le terrorisme dans l'Union européenne (Europol)",
-          "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-TE-SAT-2026.pdf"
-        }
-      },
-      {
         "date": "2026-06-22",
         "texte": "Nouveau plan Vigipirate à trois stades. Pour l'été et l'automne, la France passe au stade intermédiaire, « vigilance renforcée », après plus de deux ans au plus haut niveau.",
         "source": {
@@ -366,43 +366,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-11-29",
-      "texte": "Les frappes de drones se poursuivent des deux côtés : dans la nuit du 27 au 28 novembre, plus de 20 attaques ont endommagé des infrastructures de transport à Dnipro et blessé cinq personnes, et le maire de Moscou dit que plus de 460 drones ukrainiens visaient sa région. Le 27, un drone non identifié avait brièvement survolé l'est de la Lettonie. Aucun cessez-le-feu n'est annoncé. Le score du domaine reste à 90, porté par les 2 957 civils tués de janvier à octobre selon l'ONU.",
-      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, les frappes sur le réseau énergétique ukrainien avec le froid, et tout incident dans l'espace aérien d'un pays de l'Union."
+      "date": "2026-11-30",
+      "texte": "Les frappes se poursuivent des deux côtés : le 29 novembre, des attaques russes ont tué au moins trois personnes à Odessa, Zaporijjia et Krementchouk selon les autorités ukrainiennes, et Moscou dit avoir intercepté plus de 1 000 drones ukrainiens pour la deuxième nuit de suite. En Pologne, où le parquet dit que trois missiles russes sont tombés le 20 novembre, l'OTAN a déployé un avion radar AWACS. Aucun cessez-le-feu n'est annoncé. Le score du domaine reste à 90, porté par les 2 957 civils tués de janvier à octobre selon l'ONU.",
+      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, la nouvelle frappe massive sur le réseau énergétique ukrainien que Volodymyr Zelensky dit en préparation, et tout incident dans l'espace aérien de l'Union."
     },
     "climat": {
-      "date": "2026-11-29",
-      "texte": "Le froid se poursuit sans vigilance orange : selon la carte de Météo-France diffusée le 28 novembre au matin, 28 départements du Nord et de l'Est étaient en jaune grand froid samedi, et aucun département n'était prévu en orange ou en rouge dimanche. Dans le Sud-Est, les crues de l'épisode méditerranéen du 25 novembre sont passées. Le score ne change pas : il repose sur le réchauffement mondial mesuré par Copernicus, dont le bilan de novembre est attendu début décembre.",
-      "aSurveiller": "Les vigilances grand froid et neige-verglas de Météo-France dans le nord et l'est du pays, et le bilan mensuel de Copernicus, début décembre."
+      "date": "2026-11-30",
+      "texte": "Le froid de fin novembre n'a pas déclenché de vigilance orange : selon la carte de Météo-France diffusée le 29 novembre au matin, 12 départements du Nord-Est étaient en jaune grand froid dimanche, et aucun département n'était prévu en orange ou en rouge lundi. Vigicrues place toute la métropole au vert depuis le 28 novembre. Le score ne change pas : il repose sur le réchauffement mondial mesuré par Copernicus, dont le bilan de novembre est attendu début décembre.",
+      "aSurveiller": "Les vigilances neige-verglas, grand froid et vent de Météo-France en décembre, et le bilan mensuel de Copernicus, début décembre."
     },
     "energie": {
-      "date": "2026-11-29",
-      "texte": "Les derniers prix du Brent publiés par l'EIA s'arrêtent au 24 novembre, à 91,80 $ ; sa moyenne depuis janvier reste d'environ 96 $ et la prochaine mise à jour est prévue le 2 décembre. L'Opep+ se réunit ce week-end. Le 27 novembre, 3 % des stations-service manquaient d'au moins un carburant, et la Commission ne relève aucun risque pour l'approvisionnement en gaz cet hiver, malgré des stocks au plus bas depuis plus de dix ans. Le score reste à 59.",
-      "aSurveiller": "Les décisions de l'Opep+ pour 2027, la consommation de gaz et les signaux Ecowatt de RTE avec le froid, et les attaques contre les installations pétrolières du Golfe."
+      "date": "2026-11-30",
+      "texte": "Le 29 novembre, l'Opep+ a reporté à juin 2027 la fixation de nouvelles références de production, et des analystes prévoient un marché pétrolier excédentaire en 2027. Les derniers prix du Brent publiés par l'EIA s'arrêtent au 24 novembre, à 91,80 $ ; sa moyenne depuis janvier reste d'environ 96 $. En France, 4 % des stations-service manquaient d'au moins un carburant le 29 novembre au matin, jusqu'à 7 % dans le Grand Est et en Île-de-France. La Commission ne relève aucun risque pour l'approvisionnement en gaz cet hiver. Le score reste à 59.",
+      "aSurveiller": "La part de stations-service en difficulté, la consommation de gaz et les signaux Ecowatt de RTE avec le froid, et les attaques contre les installations pétrolières du Golfe."
     },
     "epidemies": {
-      "date": "2026-11-29",
-      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC : plus de 12 000 cas et 5 900 décès au 24 novembre selon l'OMS, qui maintient l'urgence de santé publique de portée internationale. Aucun vaccin n'est homologué contre ce virus : un premier essai d'un vaccin à ARN messager a commencé en Ouganda. L'ECDC juge toujours très faible le risque pour les habitants de l'Union ; en France, la grippe progresse. Le score ne change pas.",
+      "date": "2026-11-30",
+      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC : plus de 12 000 cas et 5 900 décès au 24 novembre selon l'OMS, qui maintient l'urgence de santé publique de portée internationale ; aucun bilan plus récent n'a été relevé. Aucun vaccin n'est homologué contre ce virus : un premier essai d'un vaccin à ARN messager a commencé en Ouganda. L'ECDC juge toujours très faible le risque pour les habitants de l'Union ; en France, la grippe progresse. Le score ne change pas.",
       "aSurveiller": "Le prochain bulletin de Santé publique France, pour un éventuel passage de la grippe en phase épidémique, et le prochain point de l'OMS sur Ebola."
     },
     "conflits-monde": {
-      "date": "2026-11-29",
-      "texte": "Les deux blocus se poursuivent autour d'Ormuz : selon l'armée américaine, un navire qui forçait le blocus des ports iraniens a été immobilisé dans le golfe d'Oman, sans blessé. L'Italie attribue à l'Iran l'attaque de drones du 26 novembre au Koweït, qui a tué deux de ses ressortissants ; Téhéran dément. Au Soudan, la FAO et le PAM redoutent la famine dans jusqu'à 13 zones d'ici janvier 2027. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "date": "2026-11-30",
+      "texte": "Les deux blocus se poursuivent autour d'Ormuz : le 28 novembre, l'armée américaine dit avoir immobilisé un navire qui forçait le blocus des ports iraniens. L'Italie attribue à l'Iran l'attaque de drones du 26 novembre au Koweït, ce que Téhéran dément. Au Soudan, plus de 15 000 personnes ont encore fui au Kordofan en novembre selon l'OIM, et la FAO et le PAM redoutent la famine dans jusqu'à 13 zones d'ici janvier 2027. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
       "aSurveiller": "Les attaques contre les pays du Golfe et les navires, le passage à Ormuz et en mer Rouge, et la médiation du Qatar."
     },
     "nucleaire": {
-      "date": "2026-11-29",
-      "texte": "Aucun fait nouveau confirmé depuis le 25 novembre, où des renseignements occidentaux rapportés par Euronews prêtaient à la Russie le projet de lancer un satellite à capacité nucléaire, ce que Moscou dément. L'Iran refuse toujours une coopération sans condition avec l'AIEA tant que les bombardements continuent. Aucun traité ne limite plus les arsenaux russe et américain depuis février : le repère reste à son palier le plus haut et le score ne change pas.",
+      "date": "2026-11-30",
+      "texte": "Selon AP, l'envoyé américain Jared Kushner affirme que Vladimir Poutine a accepté de ne pas utiliser d'armes nucléaires, tout en décrivant des pourparlers sur l'Ukraine dans l'impasse sur la question des territoires. Aucun fait nouveau n'a été relevé sur le satellite à capacité nucléaire que des renseignements occidentaux prêtent à la Russie, ce que Moscou dément. L'Iran refuse toujours une coopération sans condition avec l'AIEA tant que les bombardements continuent. Aucun traité ne limite plus les arsenaux russe et américain : le score ne change pas.",
       "aSurveiller": "Une confirmation ou un démenti du lancement d'un satellite russe à capacité nucléaire, le retour des inspecteurs de l'AIEA en Iran, et toute reprise d'échanges sur le contrôle des armes."
     },
     "cyberattaques": {
-      "date": "2026-11-29",
-      "texte": "Au Royaume-Uni, un incident de cybersécurité a conduit le ministère du Travail et des Retraites à couper par précaution une partie de ses services en ligne le 27 novembre. Au Danemark, un homme de 18 ans a été arrêté après une intrusion dans le registre des personnes. En France, aucun nouveau sabotage n'a été relevé depuis le 9 novembre ; le score ne change pas, il repose sur les incidents traités par l'ANSSI en 2025.",
+      "date": "2026-11-30",
+      "texte": "Aucune nouvelle cyberattaque majeure n'a été relevée en Europe depuis le 27 novembre, où un incident de cybersécurité a conduit le ministère britannique du Travail et des Retraites à couper par précaution une partie de ses services en ligne. Au Danemark, un homme de 18 ans a été arrêté après une intrusion dans le registre des personnes. En France, aucun nouveau sabotage n'a été relevé depuis le 9 novembre ; le score ne change pas, il repose sur les incidents traités par l'ANSSI en 2025.",
       "aSurveiller": "Les conclusions des enquêtes sur les intrusions au ministère britannique et à la Commission européenne, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-11-29",
-      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie, qualifiée d'infraction terroriste par le parquet polonais. En Allemagne, les marchés de Noël ont ouvert sous haute sécurité, après les attentats de Berlin en 2016 et de Magdebourg en 2024. En France, le plan Vigipirate reste au stade intermédiaire, « vigilance renforcée », depuis le 22 juin. Le score ne change pas, faute de nouveau chiffre.",
+      "date": "2026-11-30",
+      "texte": "En Allemagne, deux hommes soupçonnés d'appartenir à un groupe pro-iranien ont été arrêtés le 26 novembre ; selon Euronews, qui cite Bild, ils auraient projeté un attentat contre la synagogue de Cologne. Les marchés de Noël allemands ont ouvert sous haute sécurité. Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. En France, le plan Vigipirate reste au stade intermédiaire, « vigilance renforcée », depuis le 22 juin : le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -647,6 +647,20 @@
     },
     {
       "date": "2026-11-29",
+      "global": 65.83,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 58.69,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-11-30",
       "global": 65.83,
       "dimensions": {
         "guerre-europe": 89.52,
