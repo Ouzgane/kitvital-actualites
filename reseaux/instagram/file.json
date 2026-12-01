@@ -195,6 +195,136 @@
    "lot": 2,
    "statut": "valide",
    "valide_le": "2026-12-01"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "reel-eau",
+   "titre": "L'eau est coupée. Votre plan ?",
+   "format": "REELS",
+   "gabarit": "Reel",
+   "pilier": "Se préparer sans stress",
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@3e5e92ac24937e8ae4deab6a67a37fdb3e6a56fe/reseaux/instagram/kitvital-reel-eau-coupee-v1.mp4",
+   "thumb_offset": 0,
+   "share_to_feed": true,
+   "legende": "L'eau est coupée. Votre plan, c'est les deux bouteilles du frigo ?\n\nLa consigne officielle : au moins 6 litres d'eau par personne pour 3 jours, soit 24 litres pour un foyer de quatre. Dans des bidons prévus pour l'eau potable, propres et fermés, datés et renouvelés tous les 6 mois. Si une coupure est annoncée, remplissez tout ce que vous pouvez.\n\nPendant la coupure, ne rationnez pas l'eau à boire : économisez sur tout le reste.\n\nSources : Géorisques, SGDSN (guide « Tous responsables »), CDC et FEMA (États-Unis).\n\nSe préparer, ce n'est pas prédire. Combien stocker, et comment rendre une eau douteuse buvable : lien en bio.\n\nEnvoyez cette vidéo à quelqu'un qui n'a pas de réserve d'eau.\n\n#eaupotable #coupuredeau #kit72h #preparation #tousresponsables",
+   "empreinte": "e6f7e308a99f",
+   "signes": 756,
+   "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/stocker-eau-potable (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »).",
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
+   "date": "2026-12-11",
+   "id": "17-trousse-secours",
+   "titre": "Trousse de secours : ce qu'on met dedans",
+   "format": "CAROUSEL",
+   "gabarit": "Fiche réflexe",
+   "pilier": "Se préparer sans stress",
+   "images": [
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/17-trousse-secours-1.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/17-trousse-secours-2.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/17-trousse-secours-3.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/17-trousse-secours-4.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/17-trousse-secours-5.jpg"
+   ],
+   "legende": "Trousse de secours : ce qu'on met dedans, et ce qu'on n'y met pas.\n\nAucune source officielle ne publie de liste détaillée. Notre liste de base, d'après Géorisques, le SGDSN et la formation Premiers secours citoyen : des gants jetables, des compresses stériles, un antiseptique, des pansements et des bandes, un pansement compressif, des ciseaux, une couverture de survie, un thermomètre, des masques et du gel hydroalcoolique.\n\nPas de médicaments fournis d'avance : ils se périment et ne conviennent pas à tout le monde. Vos traitements se rangent à part, avec la copie des ordonnances.\n\nLe plus utile reste de savoir s'en servir : la formation Premiers secours citoyen dure 7 heures au minimum.\n\nSources : SGDSN (guide « Tous responsables »), Géorisques, référentiel Premiers secours citoyen.\n\nSe préparer, ce n'est pas prédire. La fiche trousse complète : lien en bio.\n\n#premierssecours #trousse #kit72h #preparation #gestesquisauvent",
+   "empreinte": "16c9dae52c86",
+   "signes": 936,
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "reel-alerte",
+   "titre": "La sirène sonne. Test ou vraie alerte ?",
+   "format": "REELS",
+   "gabarit": "Reel",
+   "pilier": "Réflexes « Que faire si… »",
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@3e5e92ac24937e8ae4deab6a67a37fdb3e6a56fe/reseaux/instagram/kitvital-reel-sirene-fr-alert-v1.mp4",
+   "thumb_offset": 0,
+   "share_to_feed": true,
+   "legende": "La sirène sonne. Test ou vraie alerte ?\n\nLe test, c'est un seul cycle de 1 minute 41, le premier mercredi du mois à midi. Une vraie alerte, c'est le même son répété trois fois. La fin d'alerte : un son continu de 30 secondes. Et sur votre téléphone, FR-Alert prévient tous les téléphones présents dans la zone menacée, sans inscription.\n\nVraie alerte : entrez dans un bâtiment, écoutez la radio, ne téléphonez qu'en cas d'urgence vitale, et n'allez pas chercher les enfants à l'école.\n\nSources : SGDSN (guide « Tous responsables »), info.gouv.fr.\n\nSe préparer, ce n'est pas prédire. Les signaux, les gestes et les dates des tests : lien en bio.\n\nEnregistrez cette vidéo pour le prochain test, le mercredi 6 janvier à midi.\n\n#sirene #fralert #alerte #preparation #tousresponsables",
+   "empreinte": "708ed29f0f4b",
+   "signes": 779,
+   "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/etre-alerte (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »).",
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "18-filtre-eau",
+   "titre": "Un filtre suffit à rendre l'eau potable ?",
+   "format": "CAROUSEL",
+   "gabarit": "Vrai ou faux",
+   "pilier": "Réflexes « Que faire si… »",
+   "images": [
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/18-filtre-eau-1.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/18-filtre-eau-2.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/18-filtre-eau-3.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/18-filtre-eau-4.jpg"
+   ],
+   "legende": "Vrai ou faux : avec un filtre portable, n'importe quelle eau devient potable ?\n\nFaux. Selon les CDC, la plupart des filtres portables retiennent les bactéries et les parasites, mais pas les virus. Ajoutez une pastille de désinfection, ou faites bouillir l'eau filtrée.\n\nEau douteuse : faites-la bouillir 1 minute à gros bouillons, sauf consigne contraire. Et aucune méthode ne traite une pollution chimique : dans ce cas, buvez votre réserve et suivez les consignes des autorités.\n\nLa meilleure eau reste celle que vous avez stockée : au moins 6 litres par personne pour 3 jours.\n\nSources : CDC (États-Unis), Géorisques.\n\nSe préparer, ce n'est pas prédire. La fiche eau complète : lien en bio.\n\n#vraioufaux #eaupotable #kit72h #preparation #kitdurgence",
+   "empreinte": "0f063d42bd77",
+   "signes": 752,
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "reel-sac",
+   "titre": "On vous demande d'évacuer. Votre sac est prêt ?",
+   "format": "REELS",
+   "gabarit": "Reel",
+   "pilier": "Réflexes « Que faire si… »",
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@3e5e92ac24937e8ae4deab6a67a37fdb3e6a56fe/reseaux/instagram/kitvital-reel-sac-evacuation-v1.mp4",
+   "thumb_offset": 0,
+   "share_to_feed": true,
+   "legende": "On vous demande d'évacuer. Votre sac est prêt ?\n\nUn sac par personne, rangé près de la porte, avec de quoi tenir 72 heures loin de chez vous : de l'eau, de la nourriture sans cuisson, une lampe et des piles, une trousse et vos médicaments, des vêtements de pluie et les copies de vos papiers. Pour un adulte, un sac de 30 à 45 litres suffit.\n\nLe sac ne sert que si on peut le porter : testez-le une fois, chargé, sur quelques centaines de mètres. Au moment de partir, suivez l'itinéraire donné par les autorités.\n\nSources : Géorisques, info.gouv.fr, SGDSN.\n\nSe préparer, ce n'est pas prédire. La liste du sac prêt à partir : lien en bio.\n\nEnvoyez cette vidéo à quelqu'un qui vit en zone inondable.\n\n#evacuation #sacdevacuation #kit72h #preparation #tousresponsables",
+   "empreinte": "0510516005bf",
+   "signes": 765,
+   "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/sac-evacuation (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »).",
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "19-semaine-sans-services",
+   "titre": "Une semaine sans eau ni courant : 4 règles",
+   "format": "CAROUSEL",
+   "gabarit": "Fiche réflexe",
+   "pilier": "Tenir ensemble",
+   "images": [
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/19-semaine-sans-services-1.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/19-semaine-sans-services-2.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/19-semaine-sans-services-3.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/19-semaine-sans-services-4.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/19-semaine-sans-services-5.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/19-semaine-sans-services-6.jpg"
+   ],
+   "legende": "Une semaine sans eau, sans courant ni magasins : 4 règles pour tenir.\n\nÇa s'est déjà produit : après la tempête Ciarán, 44 200 foyers étaient encore privés de courant le 7 novembre 2023, selon Enedis.\n\n1. Ne rationnez pas l'eau à boire : économisez sur tout le reste.\n2. Cuisinez dehors ou mangez froid : jamais de réchaud ni de barbecue à l'intérieur.\n3. Des messages courts plutôt que des appels, pour ne pas saturer les réseaux.\n4. Allez voir les voisins isolés : de l'eau, un repas, un téléphone chargé.\n\nSources : SGDSN, FEMA, CDC, Enedis.\n\nSe préparer, ce n'est pas prédire. Le guide complet, avec une journée type : lien en bio.\n\n#coupuredecourant #preparation #solidarite #kit72h #tousresponsables",
+   "empreinte": "a2170caa4982",
+   "signes": 705,
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "20-tenir-une-semaine",
+   "titre": "Tenir une semaine : 20 litres d'eau en Norvège",
+   "format": "CAROUSEL",
+   "gabarit": "Ailleurs en Europe",
+   "pilier": "Comprendre l'officiel (ailleurs en Europe)",
+   "images": [
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/20-tenir-une-semaine-1.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/20-tenir-une-semaine-2.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/20-tenir-une-semaine-3.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/20-tenir-une-semaine-4.jpg"
+   ],
+   "legende": "20 litres d'eau par personne : c'est ce que recommande la Norvège, qui vise une semaine d'autonomie. La France demande au moins 72 heures, avec 6 litres d'eau par personne.\n\nPour tenir une semaine sans tout acheter d'un coup, la Suisse a une méthode simple : acheter un peu plus de ce que vous mangez déjà, à chaque course, jusqu'à avoir de l'avance. Gardez des aliments qui se mangent froids, datez-les et faites-les tourner.\n\nLe kit 72 h reste la base : commencez par lui si ce n'est pas fait.\n\nSources : DSB (Norvège), OFAE (Suisse), Géorisques.\n\nSe préparer, ce n'est pas prédire. Le guide pour tenir une semaine : lien en bio.\n\n#preparation #kit72h #europe #reserves #tousresponsables",
+   "empreinte": "c317b877e510",
+   "signes": 689,
+   "lot": 3,
+   "statut": "a_valider"
   }
  ]
 }
