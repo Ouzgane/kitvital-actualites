@@ -59,8 +59,11 @@
    "note": "Série « guerre et kit de survie » (pare-72h, reseaux/videos, legendes.md). Validée par le porteur le 29 novembre 2026. Page annoncée : /consignes-officielles-par-pays, en ligne sur /liens.",
    "theme": "guerre",
    "lot": 1,
-   "statut": "valide",
-   "valide_le": "2026-11-29"
+   "statut": "publie",
+   "valide_le": "2026-11-29",
+   "publie_le": "2026-12-01T12:18:15+01:00",
+   "lien": "https://www.instagram.com/reel/DgZ2pC7BGP-/",
+   "media_id": "18103531031417363"
   },
   {
    "date": "2026-11-29",
