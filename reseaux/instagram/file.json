@@ -41,7 +41,8 @@
    "empreinte": "047abc80f3d2",
    "signes": 727,
    "lot": 1,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-01"
   },
   {
    "date": "2026-11-28",
@@ -82,7 +83,8 @@
    "empreinte": "d07a2c0f2bb8",
    "signes": 627,
    "lot": 1,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-01"
   },
   {
    "date": "2026-11-30",
@@ -91,15 +93,16 @@
    "format": "REELS",
    "gabarit": "Reel",
    "pilier": "Se préparer sans stress",
-   "video": null,
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@275a36c18d390297527bca281b40ddffbc7bfa4a/reseaux/instagram/kitvital-reel-lampe-v1.mp4",
    "thumb_offset": 0,
    "share_to_feed": true,
    "legende": "Le courant saute. Votre plan, c'est la lampe du téléphone ?\n\nPlus de 9 Français sur 10 n'ont pas de sac d'urgence prêt chez eux. Pourtant, une bonne partie du kit 72 h se trouve déjà dans vos placards : une lampe et des piles (plutôt que des bougies), une radio à piles, au moins 6 litres d'eau par personne, des repas sans cuisson, une trousse de secours et vos médicaments.\n\nRassemblez tout au même endroit, puis complétez. La liste officielle à cocher est gratuite : lien en bio.\n\nSources : Géorisques, SGDSN (guide « Tous responsables »), Croix-Rouge française (rapport 2024 sur la résilience).\n\nEnvoyez cette vidéo à celui qui éclaire avec son téléphone.\n\n#kitdurgence #coupuredecourant #kit72h #tousresponsables #preparation",
    "empreinte": "534aea7b431a",
    "signes": 730,
-   "note": "Version 1 produite le 24 novembre (fichier envoyé au porteur). À déposer dans le dépôt après validation : régénérer avec generateur-video-reel.md, encoder l'audio en AAC 128 kb/s sans liste d'édition, puis remplir « video ».",
+   "note": "Version 1 validée par le porteur le 1er décembre 2026, sans voix. Fichier refait à l'identique le même jour avec generateur-video-reel.md, puis encodé aux spécifications de Meta (AAC 128 kb/s à 48 kHz, sans liste d'édition, son à -15,3 LUFS, crête vraie -1,3 dB). Destination : le lien en bio (/liens).",
    "lot": 1,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-01"
   },
   {
    "date": "2026-12-01",
@@ -119,7 +122,8 @@
    "empreinte": "0a88215c8250",
    "signes": 838,
    "lot": 1,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-01"
   },
   {
    "date": "2026-12-02",
