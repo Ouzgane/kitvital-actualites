@@ -1,6 +1,16 @@
 {
-  "maj": "2026-11-30T12:58:10Z",
+  "maj": "2026-12-01T04:59:38Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-11-30",
+      "theme": "conflit",
+      "portee": "Estonie",
+      "autorite": "Euronews (avec l'AFP)",
+      "titre": "Les derniers voyageurs passent d'Estonie en Russie avant la fermeture de la frontière après une tentative présumée de sabotage",
+      "resume": "Page en anglais, titre traduit. L'Estonie ferme pour au moins six mois ses postes-frontières routiers et piétons avec la Russie, après une tentative d'incendie déjouée contre une usine de drones qu'elle attribue à Moscou, qui dément.",
+      "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+    },
     {
       "nature": "evenement",
       "date": "2026-11-30",
@@ -456,16 +466,6 @@
       "titre": "Approvisionnement en diesel assuré grâce à l'extension des délais et des volumes de prélèvements sur les réserves obligatoires",
       "resume": "Le diesel reste « sujet à pénurie » en Suisse : les prélèvements sur les réserves obligatoires sont prolongés du 23 novembre au 20 décembre, avec 35 000 m³ de plus, soit 80 000 m³ au total et 6,5 % des réserves de diesel.",
       "url": "https://www.admin.ch/fr/newnsb/adAI-bWMQ7Rq"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-19",
-      "theme": "penurie",
-      "portee": "Monde",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Le conflit au Moyen-Orient est la plus grande menace pour la sécurité énergétique mondiale de l'histoire, avertit l'AIE",
-      "resume": "Page en anglais, titre traduit. Dans son World Energy Outlook, l'Agence internationale de l'énergie juge que la crise d'Ormuz dépasse les chocs pétroliers des années 1970 : prix plus élevés et, parfois, manques d'approvisionnement.",
-      "url": "https://www.euronews.com/2026/11/19/middle-east-conflict-poses-biggest-threat-to-global-energy-security-in-history-iea-warns"
     },
     {
       "date": "2026-11-18",
