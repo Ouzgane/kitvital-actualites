@@ -174,6 +174,26 @@
    "lot": 2,
    "statut": "valide",
    "valide_le": "2026-12-01"
+  },
+  {
+   "date": "2026-12-09",
+   "id": "16-chiffre-du-mois-decembre",
+   "titre": "Le chiffre du mois : 231 € pour le kit 72 h",
+   "format": "CAROUSEL",
+   "gabarit": "Chiffre",
+   "pilier": "Se préparer sans stress",
+   "images": [
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/16-chiffre-du-mois-decembre-1.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/16-chiffre-du-mois-decembre-2.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/16-chiffre-du-mois-decembre-3.jpg",
+    "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/16-chiffre-du-mois-decembre-4.jpg"
+   ],
+   "legende": "231 € : c'est le prix ce mois-ci du kit d'urgence 72 h de la liste officielle, pour une personne, avec les options les moins chères. 518 € avec les produits que nous recommandons.\n\nPour un foyer de quatre : 317 € et 670 €. Ce n'est pas quatre fois plus cher, car seules l'eau, la nourriture et les masques se multiplient.\n\nSur un mois, la version la moins chère ne bouge pas. La recommandée perd 15 €, surtout parce que des prix approchés ont été remplacés par les prix affichés.\n\nLe 1er de chaque mois, nous chiffrons chaque ligne chez le vendeur ; si une fiche ne s'ouvre pas, le prix précédent est gardé (16 sur 27 ce mois-ci).\n\nSources : indice KitVital, liste officielle Géorisques et SGDSN.\n\nSe préparer, ce n'est pas prédire. Le détail ligne par ligne : lien en bio.\n\n#kit72h #kitdurgence #preparation #budget #tousresponsables",
+   "empreinte": "240fae42bf90",
+   "signes": 834,
+   "note": "Chiffre du mois : indice du coût du kit 72 h, relevé du 1er décembre 2026 (pare-72h, PR n° 40, en ligne depuis le 1er décembre). Préparé le 1er décembre à la demande du porteur ; contenu et générateur dans generateur-visuels-reseaux.md. Page annoncée : /indice-cout-kit-72h (depuis /liens : « Préparer son kit 72 h », rubrique « Combien ça coûte »).",
+   "lot": 2,
+   "statut": "a_valider"
   }
  ]
 }
