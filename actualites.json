@@ -1,6 +1,26 @@
 {
-  "maj": "2026-12-01T13:02:03Z",
+  "maj": "2026-12-02T05:13:03Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-01",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Guerre en Ukraine : frappes massives russes, des logements et des infrastructures touchés",
+      "resume": "Selon Kyiv, la Russie a lancé dans la nuit 4 missiles balistiques, 36 de croisière et une centaine de drones ; à Kyiv, 5 morts et au moins 58 blessés selon le maire, électricité, eau et chauffage coupés.",
+      "url": "https://fr.euronews.com/2026/12/01/guerre-en-ukraine-frappes-massives-russes-des-logements-et-des-infrastructures-touches"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-01",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews (édition en persan)",
+      "titre": "Les Gardiens de la révolution annoncent l'explosion de trois pétroliers dans le détroit d'Ormuz ; les cours du pétrole montent alors que le trafic des cargaisons est perturbé",
+      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution, trois pétroliers ont heurté des mines en sortant du détroit tôt le 1er décembre ; ni les navires ni le sort des équipages ne sont précisés. Le Brent prend 1,19 $.",
+      "url": "https://parsi.euronews.com/2026/12/01/rgc-claims-three-tankers-hit-naval-mines-in-the-strait-of-hormuz"
+    },
     {
       "nature": "evenement",
       "date": "2026-11-30",
@@ -437,26 +457,6 @@
       "titre": "Deux Danois soupçonnés d'un complot soutenu par la Russie pour tuer un rappeur ukrainien",
       "resume": "Page en anglais, titre traduit. Selon la radio publique danoise DR, deux hommes détenus depuis septembre sont soupçonnés d'avoir été recrutés par le renseignement russe pour tuer le rappeur Kyivstoner ; ils auraient plaidé non coupable.",
       "url": "https://www.euronews.com/2026/11/20/two-danes-suspected-of-russian-backed-plot-to-kill-ukrainian-rapper"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-20",
-      "theme": "conflit",
-      "portee": "Pologne",
-      "autorite": "CBS News",
-      "titre": "La Pologne accuse la Russie de « provocation intentionnelle » après la chute de missiles sur le sol de l'OTAN ; au moins 8 morts en Ukraine",
-      "resume": "Page en anglais, titre traduit. Selon le ministre polonais de la Défense, deux missiles et un drone russes sont entrés dans le sud-est du pays, sans blessé ; le secrétaire général de l'OTAN parle de violations graves.",
-      "url": "https://www.cbsnews.com/news/ukraine-war-russia-intentional-provocation-poland-missiles-nato/"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-20",
-      "theme": "conflit",
-      "portee": "Pologne",
-      "autorite": "Euronews",
-      "titre": "Tusk dénonce une « provocation » russe après la chute de missiles en Pologne",
-      "resume": "Page en anglais, titre traduit. Selon le ministre polonais de la Défense, un missile russe est tombé près de Nowy Lipowiec (Lublin), à 60 km de l'Ukraine, un autre missile et un drone ailleurs, sans blessé signalé.",
-      "url": "https://www.euronews.com/2026/11/20/unidentified-object-falls-in-eastern-poland-amid-major-russian-attack-on-ukraine"
     },
     {
       "date": "2026-11-19",
