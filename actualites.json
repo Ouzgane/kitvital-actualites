@@ -1,6 +1,16 @@
 {
-  "maj": "2026-12-02T05:13:03Z",
+  "maj": "2026-12-02T13:05:12Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-02",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews (avec l'AFP)",
+      "titre": "Une attaque russe prive d'électricité toute la ville de Tchernihiv, dans le nord de l'Ukraine, selon les autorités",
+      "resume": "Page en anglais, titre traduit. Selon les autorités locales, une installation énergétique endommagée a privé toute la ville de courant, sous 0 °C ; à Kharkiv, une frappe sur la gare routière a fait six morts et huit blessés selon le maire.",
+      "url": "https://www.euronews.com/2026/12/02/russian-strike-on-bus-station-in-ukraines-kharkiv-kills-at-least-six-mayor-says"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-01",
@@ -447,16 +457,6 @@
       "resume": "Météo-France relève jusqu'à 70 mm de pluie entre la Somme et le Pas-de-Calais et des rafales jusqu'à 150 km/h en Corse ; après une accalmie samedi, pluie et vent reviennent dimanche sur la moitié nord, avec jusqu'à 1 m de neige dès 2000 m.",
       "url": "https://meteofrance.com/actualites/meteo-vent-fort-precipitations-soutenues-cette-semaine",
       "guide": "tempete"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-20",
-      "theme": "conflit",
-      "portee": "Danemark",
-      "autorite": "Euronews",
-      "titre": "Deux Danois soupçonnés d'un complot soutenu par la Russie pour tuer un rappeur ukrainien",
-      "resume": "Page en anglais, titre traduit. Selon la radio publique danoise DR, deux hommes détenus depuis septembre sont soupçonnés d'avoir été recrutés par le renseignement russe pour tuer le rappeur Kyivstoner ; ils auraient plaidé non coupable.",
-      "url": "https://www.euronews.com/2026/11/20/two-danes-suspected-of-russian-backed-plot-to-kill-ukrainian-rapper"
     },
     {
       "date": "2026-11-19",
