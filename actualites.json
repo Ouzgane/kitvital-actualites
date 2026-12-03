@@ -1,6 +1,45 @@
 {
-  "maj": "2026-12-02T13:05:12Z",
+  "maj": "2026-12-03T05:21:23Z",
   "entrees": [
+    {
+      "date": "2026-12-02",
+      "theme": "penurie",
+      "portee": "Union européenne",
+      "autorite": "Commission européenne",
+      "titre": "Préparer le système énergétique européen pour l'avenir",
+      "resume": "Page en anglais, titre traduit. La Commission propose de réviser la sécurité d'approvisionnement : plans nationaux de préparation aux risques pour le gaz et l'électricité, stocks d'urgence de carburants alignés sur les carburants clés.",
+      "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-02",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews (avec dpa)",
+      "titre": "Une attaque russe sur Kyiv fait au moins huit morts et 27 blessés et endommage l'ambassade d'Allemagne",
+      "resume": "Page en anglais, titre traduit. Selon l'agence dpa, une attaque de drones russes a fait au moins 8 morts et 27 blessés à Kyiv le 2 décembre ; un drone serait tombé devant l'ambassade d'Allemagne, légèrement endommagée selon des témoins.",
+      "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-02",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews (édition en persan)",
+      "titre": "Pétroliers en feu dans le détroit d'Ormuz : les Gardiens de la révolution et l'armée font état de plusieurs navires ayant heurté des mines",
+      "resume": "Page en persan, titre traduit. Selon la marine iranienne, un pétrolier a pris feu tôt le 2 décembre après avoir heurté une mine dans l'est du détroit ; les Gardiens de la révolution citent deux autres cas. Aucune confirmation indépendante.",
+      "url": "https://parsi.euronews.com/2026/12/02/iran-reports-tankers-on-fire-strait-of-hormuz-mine-strikes"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-02",
+      "theme": "conflit",
+      "portee": "Union européenne",
+      "autorite": "Euronews",
+      "titre": "Une frégate espagnole participe au premier arraisonnement par l'Union d'un pétrolier de la « flotte fantôme »",
+      "resume": "Page en anglais, titre traduit. Le 1er décembre en mer d'Arabie, l'opération européenne Atalanta a fait monter des forces espagnoles à bord du Soufia 1, pétrolier sous sanctions de l'UE et sans pavillon ; une première pour Atalanta.",
+      "url": "https://www.euronews.com/2026/12/02/spanish-frigate-joins-eus-first-boarding-of-shadow-fleet-tanker"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-02",
@@ -10,6 +49,15 @@
       "titre": "Une attaque russe prive d'électricité toute la ville de Tchernihiv, dans le nord de l'Ukraine, selon les autorités",
       "resume": "Page en anglais, titre traduit. Selon les autorités locales, une installation énergétique endommagée a privé toute la ville de courant, sous 0 °C ; à Kharkiv, une frappe sur la gare routière a fait six morts et huit blessés selon le maire.",
       "url": "https://www.euronews.com/2026/12/02/russian-strike-on-bus-station-in-ukraines-kharkiv-kills-at-least-six-mayor-says"
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "sante",
+      "portee": "Hauts-de-France",
+      "autorite": "Agence régionale de santé (ARS) Hauts-de-France",
+      "titre": "Grippe et covid-19 : se faire vacciner avant les fêtes de fin d'année",
+      "resume": "L'ARS appelle les personnes à risque à se faire vacciner sans attendre, la protection mettant une dizaine de jours à s'installer ; mi-novembre, 31,1 % des personnes ciblées étaient vaccinées. La région est en phase pré-épidémique de grippe.",
+      "url": "https://www.hauts-de-france.ars.sante.fr/grippe-et-covid-19-se-faire-vacciner-avant-les-fetes-de-fin-dannee-0"
     },
     {
       "nature": "evenement",
@@ -399,36 +447,6 @@
       "titre": "Une alerte aérienne retentit quelques heures après l'attaque d'un navire à destination de la Russie dans le golfe de Finlande",
       "resume": "Page en anglais, titre traduit. Le gouverneur de Kaliningrad signale un objet suspect venu de Lituanie, rare alerte aérienne sans dégât ; la Lituanie dément. L'équipage du cargo russe Sparta II, touché par des drones, a été évacué.",
       "url": "https://abcnews.com/International/wireStory/air-alert-sounds-kaliningrad-hours-after-attack-russia-138356879"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-22",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "15 personnes portées disparues après une frappe de drone russe sur la région de Kyiv",
-      "resume": "Page en anglais, titre traduit. À Dymer, au nord de Kyiv, une frappe détruit en partie un immeuble ; la police nationale compte 15 disparus, dont deux enfants, et l'administration régionale deux morts et au moins quatre blessés.",
-      "url": "https://www.euronews.com/2026/11/22/14-people-missing-after-russian-drone-strike-on-kyiv-region"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-21",
-      "theme": "conflit",
-      "portee": "Bahreïn",
-      "autorite": "Euronews",
-      "titre": "L'Iran attaque des bases américaines à Bahreïn alors que ses pétroliers se préparent à briser le blocus américain",
-      "resume": "Page en anglais, titre traduit. Le 21 novembre, selon les médias iraniens, l'Iran vise quatre bases américaines à Bahreïn, qui dit avoir intercepté plusieurs tirs, sans blessé ; l'UKMTO signale deux pétroliers touchés en quittant le Golfe.",
-      "url": "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-21",
-      "theme": "conflit",
-      "portee": "Finlande",
-      "autorite": "Euronews",
-      "titre": "Un cargo russe touché par des drones dans le golfe de Finlande",
-      "resume": "Page en anglais, titre traduit. Selon les autorités finlandaises, le Sparta II, touché le 21 novembre en eaux internationales, a pris feu puis dérivé dans les eaux finlandaises ; équipage à bord, pas de pollution. Auteur inconnu.",
-      "url": "https://www.euronews.com/2026/11/21/russian-cargo-ship-struck-by-drone-in-gulf-of-finland-finnish-authorities-say"
     },
     {
       "date": "2026-11-20",
