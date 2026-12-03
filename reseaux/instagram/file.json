@@ -76,8 +76,11 @@
    "signes": 770,
    "note": "Série « guerre et kit de survie » (pare-72h, reseaux/videos, legendes.md). Validée par le porteur le 29 novembre 2026. Page annoncée : /mon-kit, en ligne sur /liens. Conteneur d'essai accepté par Meta le 29 novembre (FINISHED, non publié).",
    "lot": 2,
-   "statut": "valide",
-   "valide_le": "2026-11-29"
+   "statut": "publie",
+   "valide_le": "2026-11-29",
+   "publie_le": "2026-12-03T12:17:09+01:00",
+   "lien": "https://www.instagram.com/reel/DgfAGvPNnVY/",
+   "media_id": "18118044571844695"
   },
   {
    "date": "2026-12-04",
