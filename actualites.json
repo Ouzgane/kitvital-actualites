@@ -1,6 +1,43 @@
 {
-  "maj": "2026-12-03T05:21:23Z",
+  "maj": "2026-12-03T13:00:12Z",
   "entrees": [
+    {
+      "date": "2026-12-03",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
+      "resume": "Bilan provisoire : température moyenne estimée à 15,0 °C, soit +2,0 °C par rapport à la normale 1991-2020, record depuis 1900 ; sécheresse des sols record le 27 septembre et plus de 100 700 ha brûlés selon l'ONF.",
+      "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Furosémide 20 mg et 40 mg : nouveau point de situation",
+      "resume": "Viatris annonce un retour à la normale fin juin 2027 : le 40 mg devrait s'améliorer en décembre et janvier, le 20 mg rester en tension au premier trimestre 2027 ; délivrance à l'unité dans la limite d'un mois de traitement.",
+      "url": "https://ansm.sante.fr/actualites/furosemide-20-mg-et-40-mg-nouveau-point-de-situation"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-03",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews (avec l'AFP)",
+      "titre": "Au moins 24 morts dans des frappes russes à travers l'Ukraine, et quatre autres dans l'attaque d'un centre commercial à Kyiv",
+      "resume": "Page en anglais, titre traduit. Les frappes russes du 2 décembre ont fait au moins 24 morts en Ukraine ; le 3 décembre, une frappe sur un centre commercial du quartier d'Obolon, à Kyiv, a fait quatre morts selon le maire.",
+      "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "sante",
+      "portee": "France",
+      "autorite": "Santé publique France",
+      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 2 décembre 2026.",
+      "resume": "Du 23 au 29 novembre : grippe en épidémie en Île-de-France et dans les Hauts-de-France, 8 régions en pré-épidémie ; bronchiolite en épidémie en Île-de-France et en Normandie ; covid-19 en légère hausse, surtout après 65 ans.",
+      "url": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261202.pdf"
+    },
     {
       "date": "2026-12-02",
       "theme": "penurie",
@@ -437,16 +474,6 @@
       "titre": "Incident « impliquant des forces militaires » signalé pour un pétrolier dans le détroit d'Ormuz",
       "resume": "Page en anglais, titre traduit. L'UKMTO signale le 22 novembre un pétrolier impliqué dans un incident avec des forces militaires dans le golfe d'Oman ; selon la marine iranienne, deux superpétroliers ont pris feu sur des mines.",
       "url": "https://www.euronews.com/2026/11/22/tanker-incident-involving-military-forces-reported-in-strait-of-hormuz"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-22",
-      "theme": "conflit",
-      "portee": "Pays baltes",
-      "autorite": "ABC News (avec l'AP)",
-      "titre": "Une alerte aérienne retentit quelques heures après l'attaque d'un navire à destination de la Russie dans le golfe de Finlande",
-      "resume": "Page en anglais, titre traduit. Le gouverneur de Kaliningrad signale un objet suspect venu de Lituanie, rare alerte aérienne sans dégât ; la Lituanie dément. L'équipage du cargo russe Sparta II, touché par des drones, a été évacué.",
-      "url": "https://abcnews.com/International/wireStory/air-alert-sounds-kaliningrad-hours-after-attack-russia-138356879"
     },
     {
       "date": "2026-11-20",
