@@ -100,8 +100,11 @@
    "empreinte": "0a88215c8250",
    "signes": 838,
    "lot": 2,
-   "statut": "valide",
-   "valide_le": "2026-12-01"
+   "statut": "publie",
+   "valide_le": "2026-12-01",
+   "publie_le": "2026-12-04T12:17:48+01:00",
+   "lien": "https://www.instagram.com/p/DghlBF4iPKy/",
+   "media_id": "17961057321298425"
   },
   {
    "date": "2026-12-05",
