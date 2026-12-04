@@ -1,6 +1,15 @@
 {
-  "maj": "2026-12-04T05:14:36Z",
+  "maj": "2026-12-04T13:09:48Z",
   "entrees": [
+    {
+      "date": "2026-12-04",
+      "theme": "preparation",
+      "portee": "France",
+      "autorite": "Service-Public.fr (Direction de l'information légale et administrative)",
+      "titre": "TrouveTaMission, un nouveau site pour trouver une mission bénévole, volontaire ou réserviste",
+      "resume": "Lancé le 4 décembre, TrouveTaMission.gouv.fr réunit l'offre publique d'engagement : bénévolat, service civique, réserves militaires, de la police et de la gendarmerie, sapeurs-pompiers volontaires, ouverte aux plus de 16 ans.",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19073"
+    },
     {
       "date": "2026-12-03",
       "theme": "meteo",
