@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-03T13:00:12Z",
+  "maj": "2026-12-04T05:14:36Z",
   "entrees": [
     {
       "date": "2026-12-03",
@@ -86,6 +86,16 @@
       "titre": "Une attaque russe prive d'électricité toute la ville de Tchernihiv, dans le nord de l'Ukraine, selon les autorités",
       "resume": "Page en anglais, titre traduit. Selon les autorités locales, une installation énergétique endommagée a privé toute la ville de courant, sous 0 °C ; à Kharkiv, une frappe sur la gare routière a fait six morts et huit blessés selon le maire.",
       "url": "https://www.euronews.com/2026/12/02/russian-strike-on-bus-station-in-ukraines-kharkiv-kills-at-least-six-mayor-says"
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Ministère de la Ville et du Logement",
+      "titre": "Vagues de froid : le gouvernement anticipe pour mettre à l’abri les plus vulnérables",
+      "resume": "Le ministre demande aux préfets d'activer sans délai la protection des personnes sans domicile, dès la vigilance verte si la situation locale le justifie : maraudes renforcées, places temporaires, renfort des écoutants du 115.",
+      "url": "https://www.ecologie.gouv.fr/presse/vagues-froid-gouvernement-anticipe-mettre-labri-plus-vulnerables",
+      "guide": "vague-de-froid"
     },
     {
       "date": "2026-12-01",
