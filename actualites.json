@@ -1,6 +1,34 @@
 {
-  "maj": "2026-12-05T05:04:56Z",
+  "maj": "2026-12-05T13:06:28Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-05",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "ABC News (dépêche AP)",
+      "titre": "La Russie pilonne Kyiv avec des missiles balistiques, faisant 2 morts et 17 blessés",
+      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, l'attaque de la nuit du 4 au 5 décembre fait 2 morts et au moins 17 blessés à Kyiv ; Moscou dit avoir visé des sites à Kyiv et Tcherkassy et l'énergie dans quatre régions.",
+      "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "infrastructures",
+      "portee": "Suisse",
+      "autorite": "Conseil fédéral suisse (Office fédéral de la protection de la population)",
+      "titre": "Le Conseil fédéral veut renforcer la protection des infrastructures critiques",
+      "resume": "Le Conseil fédéral fixe les principes d'une loi qui obligera les exploitants d'infrastructures critiques (électricité, rail, télécommunications) à renforcer leur résilience et à signaler les incidents ; avant-projet attendu début 2028.",
+      "url": "https://www.babs.admin.ch/fr/newnsb/2igXsftrC3ov"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Approvisionnement en stylos d’adrénaline Anapen : remise à disposition normale",
+      "resume": "Mise à jour du 4 décembre : selon l'ANSM, l'ensemble des auto-injecteurs d'adrénaline sont de nouveau normalement disponibles en pharmacie, y compris les stylos Anapen, en tension depuis 2024.",
+      "url": "https://ansm.sante.fr/actualites/tensions-dapprovisionnement-en-stylo-dadrenaline-anapen-recommandations-et-disponibilites-des-autres-stylos"
+    },
     {
       "date": "2026-12-04",
       "theme": "meteo",
@@ -28,6 +56,16 @@
       "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026",
       "resume": "Page en anglais, titre traduit. Point du 4 décembre : la RDC compte 12 484 cas confirmés, dont 6 162 décès, au 2 décembre ; l'ECDC juge toujours très faible la probabilité d'infection pour les personnes vivant dans l'UE et l'EEE.",
       "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "sante",
+      "portee": "Provence-Alpes-Côte d'Azur",
+      "autorite": "Agence régionale de santé (ARS) Provence-Alpes-Côte d'Azur",
+      "titre": "Monoxyde de carbone : un début de saison de chauffe préoccupant en Provence-Alpes-Côte d'Azur",
+      "resume": "L'ARS recense 29 épisodes d'intoxication au monoxyde de carbone, 191 personnes impliquées et 2 décès depuis le début de la saison de chauffe, déjà plus que toute la saison passée ; elle rappelle de faire entretenir ses appareils.",
+      "url": "https://www.paca.ars.sante.fr/monoxyde-de-carbone-un-debut-de-saison-de-chauffe-preoccupant-en-provence-alpes-cote-dazur",
+      "guide": "chauffage-monoxyde-de-carbone"
     },
     {
       "date": "2026-12-03",
@@ -493,16 +531,6 @@
       "titre": "L'Ukraine est responsable des frappes de drones contre deux navires russes au large de la Libye, selon Zelensky",
       "resume": "Page en anglais, titre traduit. Zelensky dit que la corvette Merkury a été coulée et un cargo touché à Benghazi ; selon les autorités de l'est libyen, l'équipage est secouru, avec des blessés légers. L'ONU demande une enquête indépendante.",
       "url": "https://www.euronews.com/2026/11/23/un-mission-in-libya-urges-probe-after-russian-ship-hit-by-drones-off-benghazi"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-22",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews",
-      "titre": "Incident « impliquant des forces militaires » signalé pour un pétrolier dans le détroit d'Ormuz",
-      "resume": "Page en anglais, titre traduit. L'UKMTO signale le 22 novembre un pétrolier impliqué dans un incident avec des forces militaires dans le golfe d'Oman ; selon la marine iranienne, deux superpétroliers ont pris feu sur des mines.",
-      "url": "https://www.euronews.com/2026/11/22/tanker-incident-involving-military-forces-reported-in-strait-of-hormuz"
     },
     {
       "date": "2026-11-20",
