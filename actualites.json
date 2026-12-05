@@ -1,6 +1,16 @@
 {
-  "maj": "2026-12-04T13:09:48Z",
+  "maj": "2026-12-05T05:04:56Z",
   "entrees": [
+    {
+      "date": "2026-12-04",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : une fin de semaine calme, mais plus fraîche et souvent grise",
+      "resume": "Météo-France annonce un temps anticyclonique de plus en plus froid : gelées sur presque toutes les régions en début de semaine, pic de froid mardi avec de fortes gelées dans le Nord-Est et des maximales à peine positives au nord.",
+      "url": "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise",
+      "guide": "vague-de-froid"
+    },
     {
       "date": "2026-12-04",
       "theme": "preparation",
@@ -9,6 +19,15 @@
       "titre": "TrouveTaMission, un nouveau site pour trouver une mission bénévole, volontaire ou réserviste",
       "resume": "Lancé le 4 décembre, TrouveTaMission.gouv.fr réunit l'offre publique d'engagement : bénévolat, service civique, réserves militaires, de la police et de la gendarmerie, sapeurs-pompiers volontaires, ouverte aux plus de 16 ans.",
       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19073"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "sante",
+      "portee": "Union européenne",
+      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
+      "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026",
+      "resume": "Page en anglais, titre traduit. Point du 4 décembre : la RDC compte 12 484 cas confirmés, dont 6 162 décès, au 2 décembre ; l'ECDC juge toujours très faible la probabilité d'infection pour les personnes vivant dans l'UE et l'EEE.",
+      "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
     },
     {
       "date": "2026-12-03",
@@ -270,15 +289,6 @@
       "titre": "L'Iran dément être responsable de la frappe de drones au Koweït qui a tué deux Italiens",
       "resume": "Page en anglais, titre traduit. Selon le ministre italien Antonio Tajani, des drones ont frappé des installations militaires koweïtiennes, tuant deux spécialistes italiens ; l'Iran dément et propose une enquête conjointe.",
       "url": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians"
-    },
-    {
-      "date": "2026-11-26",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
-      "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026",
-      "resume": "Page en anglais, titre traduit. Point du 26 novembre : la RDC compte 12 021 cas confirmés et 5 904 décès dans huit provinces ; l'ECDC juge très faible la probabilité d'infection pour les personnes vivant dans l'UE et l'EEE.",
-      "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
     },
     {
       "date": "2026-11-26",
