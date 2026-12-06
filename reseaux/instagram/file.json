@@ -144,8 +144,11 @@
    "empreinte": "d07a2c0f2bb8",
    "signes": 627,
    "lot": 2,
-   "statut": "valide",
-   "valide_le": "2026-12-01"
+   "statut": "publie",
+   "valide_le": "2026-12-01",
+   "publie_le": "2026-12-06T12:17:28+01:00",
+   "lien": "https://www.instagram.com/p/Dgmukc3iEC6/",
+   "media_id": "18112789162945975"
   },
   {
    "date": "2026-12-07",
