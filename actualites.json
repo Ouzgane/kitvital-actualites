@@ -1,6 +1,26 @@
 {
-  "maj": "2026-12-06T05:10:07Z",
+  "maj": "2026-12-06T13:09:38Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-06",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Cinq morts et 40 blessés dans des frappes russes sur le sud-est de l'Ukraine",
+      "resume": "Page en anglais, titre traduit. Selon les autorités régionales, 724 frappes russes en 24 heures sur 57 localités de la région de Zaporijjia ; le service d'urgence ukrainien compte 24 blessés, dont 4 enfants, dans la nuit à Zaporijjia.",
+      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-06",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews (édition en persan)",
+      "titre": "Les Gardiens de la révolution annoncent l'explosion de cinq pétroliers à l'est du détroit d'Ormuz ; Hegseth : l'Iran a été militairement détruit",
+      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution, cinq pétroliers ont explosé et pris feu le 5 décembre lors de transferts de brut ; l'UKMTO signale au moins trois pétroliers touchés par des projectiles, sans lien établi.",
+      "url": "https://parsi.euronews.com/2026/12/06/irgc-five-oil-tankers-explosion-east-strait-of-hormuz-hegseth-iran-militarily-destroyed"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-05",
@@ -10,6 +30,15 @@
       "titre": "La Russie pilonne Kyiv avec des missiles balistiques, faisant 2 morts et 17 blessés",
       "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, l'attaque de la nuit du 4 au 5 décembre fait 2 morts et au moins 17 blessés à Kyiv ; Moscou dit avoir visé des sites à Kyiv et Tcherkassy et l'énergie dans quatre régions.",
       "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "infrastructures",
+      "portee": "France",
+      "autorite": "Ministère de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique",
+      "titre": "Cybersécurité : l'État mobilise 200 millions d'euros pour renforcer la protection de la Nation et préparer les défis technologiques de demain",
+      "resume": "Plan du gouvernement financé par France 2030 : 130 millions d'euros pour l'IA au service de la cyberdéfense, 70 millions pour les technologies souveraines et la résilience des télécommunications ; dispositifs publiés d'ici début 2027.",
+      "url": "https://presse.economie.gouv.fr/cybersecurite-letat-mobilise-200-millions-deuros-pour-renforcer-la-protection-de-la-nation-et-preparer-les-defis-technologiques-de-demain"
     },
     {
       "date": "2026-12-04",
@@ -522,26 +551,6 @@
       "url": "https://www.euronews.com/2026/11/23/exclusive-china-backed-hackers-suspected-behind-ongoing-eu-commission-cyberattack"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-23",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Des frappes aériennes russes tuent au moins 15 personnes dans la région de Kyiv, selon l'Ukraine",
-      "resume": "Page en anglais, titre traduit. À Dymer, la frappe sur un immeuble a fait au moins 11 morts selon l'administration régionale ; à Vyshneve, le maire compte trois morts et 15 blessés dans un supermarché ; un mort est signalé à Bila Tserkva.",
-      "url": "https://www.euronews.com/2026/11/23/russian-air-strikes-kill-at-least-15-people-across-kyiv-region-ukraine-says"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-23",
-      "theme": "conflit",
-      "portee": "Méditerranée",
-      "autorite": "Euronews",
-      "titre": "L'Ukraine est responsable des frappes de drones contre deux navires russes au large de la Libye, selon Zelensky",
-      "resume": "Page en anglais, titre traduit. Zelensky dit que la corvette Merkury a été coulée et un cargo touché à Benghazi ; selon les autorités de l'est libyen, l'équipage est secouru, avec des blessés légers. L'ONU demande une enquête indépendante.",
-      "url": "https://www.euronews.com/2026/11/23/un-mission-in-libya-urges-probe-after-russian-ship-hit-by-drones-off-benghazi"
-    },
-    {
       "date": "2026-11-20",
       "theme": "sante",
       "portee": "Monde",
@@ -848,15 +857,6 @@
       "titre": "Renforcement des effectifs de la protection civile : le Conseil fédéral met en vigueur la loi et ses dispositions d'exécution pour 2027",
       "resume": "Le Conseil fédéral met en vigueur au 1er janvier 2027 la révision de la loi sur la protection civile : les civilistes pourront y être affectés. Effectif d'environ 57 000 personnes pour un objectif de 72 000.",
       "url": "https://www.admin.ch/fr/newnsb/qen4OeBmUdK4"
-    },
-    {
-      "date": "2026-10-13",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
-      "titre": "L'ANSM active le plan 2026-2027 de suivi des médicaments et des dispositifs médicaux de l'hiver",
-      "resume": "L'ANSM lance son plan hiver au niveau 1, « veille saisonnière » : 14 molécules sentinelles (environ 180 médicaments, dont paracétamol et amoxicilline) et 79 types de dispositifs médicaux suivis.",
-      "url": "https://ansm.sante.fr/actualites/lansm-active-le-plan-2026-2027-de-suivi-des-medicaments-et-des-dispositifs-medicaux-de-lhiver"
     }
   ]
 }
