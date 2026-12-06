@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-05T13:06:28Z",
+  "maj": "2026-12-06T05:10:07Z",
   "entrees": [
     {
       "nature": "evenement",
@@ -10,6 +10,15 @@
       "titre": "La Russie pilonne Kyiv avec des missiles balistiques, faisant 2 morts et 17 blessés",
       "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, l'attaque de la nuit du 4 au 5 décembre fait 2 morts et au moins 17 blessés à Kyiv ; Moscou dit avoir visé des sites à Kyiv et Tcherkassy et l'énergie dans quatre régions.",
       "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "sante",
+      "portee": "République démocratique du Congo",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Maladie à virus Ebola due au virus Bundibugyo : République démocratique du Congo",
+      "resume": "Page en anglais, titre traduit. Au 2 décembre, 12 550 cas confirmés et 6 209 décès en RDC, dans huit provinces ; risque jugé faible pour les pays sans cas. Un vaccin candidat est entré le 30 novembre dans l'essai clinique en cours.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
     },
     {
       "date": "2026-12-04",
