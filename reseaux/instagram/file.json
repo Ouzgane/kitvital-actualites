@@ -323,6 +323,23 @@
    "statut": "a_valider"
   },
   {
+   "date": "2026-12-16",
+   "id": "reel-semaine",
+   "titre": "Et si ça durait une semaine ?",
+   "format": "REELS",
+   "gabarit": "Reel",
+   "pilier": "Comprendre l'officiel (ailleurs en Europe)",
+   "video": "https://cdn.jsdelivr.net/gh/Ouzgane/kitvital-actualites@0443b8b22733c7f7e0f081c59d48fc44901317cc/reseaux/instagram/kitvital-reel-tenir-une-semaine-v1.mp4",
+   "thumb_offset": 0,
+   "share_to_feed": true,
+   "legende": "Et si ça durait une semaine ?\n\nLa liste officielle française prévoit au moins 72 heures, avec 6 litres d'eau par personne. La Norvège vise une semaine d'autonomie et recommande environ 20 litres d'eau par personne.\n\nPour y arriver sans tout acheter d'un coup, la Suisse conseille de stocker ce que vous mangez déjà, en un peu plus grande quantité, puis de consommer et de remplacer vos provisions au fil des courses. Gardez aussi des aliments qui se mangent froids.\n\nLe kit 72 h reste la base : commencez par lui.\n\nSources : DSB (Norvège), OFAE (Suisse), Géorisques.\n\nSe préparer, ce n'est pas prédire. Le guide pour tenir une semaine : lien en bio.\n\nEnvoyez cette vidéo à quelqu'un qui fait ses courses pour la semaine.\n\n#preparation #kit72h #reserves #europe #tousresponsables",
+   "empreinte": "48e081ffc654",
+   "signes": 778,
+   "note": "Lot 3, ajouté le 7 décembre 2026 : le porteur passe à 4 Reels et 3 carrousels par semaine et choisit un Reel sur le sujet du carrousel n° 20 (reporté au mardi 22). Animation faite par Claude (pare-72h, branche reseaux-lot3, commit 6a593f6, reseaux/videos/, légende dans legendes.md). Page annoncée : /guides/reserves-une-semaine (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 7 décembre (FINISHED en une minute environ, non publié).",
+   "lot": 3,
+   "statut": "a_valider"
+  },
+  {
    "date": "2026-12-22",
    "id": "20-tenir-une-semaine",
    "titre": "Tenir une semaine : 20 litres d'eau en Norvège",
