@@ -1,6 +1,26 @@
 {
-  "maj": "2026-12-06T13:09:38Z",
+  "maj": "2026-12-07T05:15:42Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-07",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews",
+      "titre": "Le chasseur abattu près d'Ormuz a été « visé par erreur » par son propre camp, selon l'armée américaine",
+      "resume": "Page en anglais, titre traduit. Selon l'armée américaine, le F-16 tombé le 4 décembre a sans doute été visé par erreur par un autre avion américain ; le 6, elle a neutralisé un pétrolier qui forçait le blocus des ports iraniens.",
+      "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-06",
+      "theme": "conflit",
+      "portee": "Pologne",
+      "autorite": "Euronews",
+      "titre": "La Pologne intercepte un avion de reconnaissance russe Il-20 au-dessus de la mer Baltique",
+      "resume": "Page en anglais, titre traduit. Selon le ministre polonais de la Défense, l'avion, intercepté à 20 km d'Ustka, n'a pas violé l'espace aérien polonais mais menaçait d'autres aéronefs. Trois autres interceptions depuis le 1er décembre.",
+      "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-06",
@@ -529,26 +549,6 @@
       "resume": "Météo-France annonce des cumuls de pluie importants des Cévennes à la Provence mardi, beaucoup de neige sur les Alpes, puis des pluies verglaçantes possibles mercredi au nord-est et une journée sans dégel jeudi par endroits.",
       "url": "https://meteofrance.com/actualites/meteo-nouvelles-pluies-dans-le-sud-est-et-arrivee-dun-temps-hivernal",
       "guide": "vague-de-froid"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-23",
-      "theme": "conflit",
-      "portee": "Finlande",
-      "autorite": "Euronews",
-      "titre": "La Finlande convoque l'ambassadeur de Russie et condamne ses « actions dangereuses et imprudentes » en Europe",
-      "resume": "Page en anglais, titre traduit. Un hélicoptère russe est soupçonné d'avoir violé l'espace aérien finlandais samedi au large de Loviisa, peut-être pour le cargo Sparta II, touché par des drones et remorqué par un navire russe.",
-      "url": "https://www.euronews.com/2026/11/23/finland-summons-russian-ambassador-as-it-condemns-russias-dangerous-and-reckless-actions-i"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-23",
-      "theme": "infrastructures",
-      "portee": "Union européenne",
-      "autorite": "Euronews",
-      "titre": "Exclusif : des pirates soutenus par la Chine soupçonnés d'être derrière la cyberattaque en cours contre la Commission européenne",
-      "resume": "Page en anglais, titre traduit. Brèche non contenue, fuite confirmée de noms et d'adresses d'utilisateurs de l'EU Academy ; selon deux sources, la Commission soupçonne un groupe lié à la Chine, qui nie soutenir le piratage.",
-      "url": "https://www.euronews.com/2026/11/23/exclusive-china-backed-hackers-suspected-behind-ongoing-eu-commission-cyberattack"
     },
     {
       "date": "2026-11-20",

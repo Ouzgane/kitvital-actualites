@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-06T05:11:41Z",
-  "releve": "2026-12-06",
+  "maj": "2026-12-07T05:16:59Z",
+  "releve": "2026-12-07",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -37,27 +37,27 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2026-12-06",
+        "texte": "Selon les autorités ukrainiennes, les forces russes mènent 724 frappes en 24 heures sur 57 localités de la région de Zaporijia, faisant cinq morts et 40 blessés. Dans la nuit, 24 personnes, dont quatre enfants, sont blessées dans la ville de Zaporijia, selon le service d'urgence ukrainien.",
+        "source": {
+          "titre": "Cinq morts et 40 blessés dans des frappes russes sur le sud-est de l'Ukraine (Euronews, 6 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "texte": "Des chasseurs polonais interceptent un avion de reconnaissance russe Il-20 au-dessus de la Baltique, à 20 km au nord-ouest d'Ustka. Selon le ministre polonais de la Défense, il n'a pas violé l'espace aérien polonais mais présentait un danger pour d'autres aéronefs. Quatrième interception depuis le 1er décembre.",
+        "source": {
+          "titre": "La Pologne intercepte un avion de reconnaissance russe Il-20 au-dessus de la Baltique (Euronews, 6 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
+        }
+      },
+      {
         "date": "2026-12-05",
         "texte": "Le 5 décembre, Volodymyr Zelensky indique que la Russie a lancé 123 drones et 25 missiles, faisant au moins quatre morts ; à Zaporijia, une frappe de drone blesse cinq personnes près d'un sapin de Noël. Pour la haute représentante de l'UE, Kaja Kallas, ces attaques pourraient constituer des crimes de guerre.",
         "source": {
           "titre": "L'UE juge que les récentes attaques russes contre l'Ukraine pourraient constituer des crimes de guerre (Euronews, 5 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
-        }
-      },
-      {
-        "date": "2026-12-04",
-        "texte": "Interrogé sur le souhait de la Pologne d'intercepter des missiles et des drones russes au-dessus de l'Ukraine, Donald Trump répond que « cela dépend d'eux ». Le ministre polonais Radosław Sikorski dit n'exiger aucune décision immédiate ; le Kremlin y voit une démarche de confrontation.",
-        "source": {
-          "titre": "Donald Trump juge qu'il revient à la Pologne de décider d'abattre ou non des missiles russes (Euronews, 4 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles"
-        }
-      },
-      {
-        "date": "2026-12-03",
-        "texte": "Selon l'agence AP, une troisième journée de suite de frappes russes en plein jour fait quatre morts et sept blessés dans un centre commercial de Kyiv le 3 décembre. En trois jours, au moins 33 civils ont été tués, et des locaux diplomatiques de l'Allemagne et du Royaume-Uni ont été endommagés.",
-        "source": {
-          "titre": "Une troisième journée de frappes russes en plein jour fait quatre morts à Kyiv (AP, via ABC News, 3 décembre 2026)",
-          "url": "https://abcnews.com/Business/wireStory/straight-day-russian-daylight-strikes-kills-4-kyiv-138625910"
         }
       },
       {
@@ -197,19 +197,19 @@
     ],
     "conflits-monde": [
       {
+        "date": "2026-12-07",
+        "texte": "Selon l'armée américaine, le F-16 tombé le 4 décembre près d'Ormuz a sans doute été visé par erreur par un autre avion américain, lors de tirs de drones et de missiles iraniens. Le 6 décembre, un avion américain neutralise dans le golfe d'Oman un pétrolier qui forçait le blocus des ports iraniens, sans blessé signalé.",
+        "source": {
+          "titre": "Le chasseur abattu près d'Ormuz a été visé par erreur par son propre camp, selon l'armée américaine (Euronews, 7 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
+        }
+      },
+      {
         "date": "2026-12-05",
         "texte": "Au Forum de Doha, le secrétaire général de l'ONU demande une liberté de navigation totale dans le détroit d'Ormuz, dont les perturbations pèsent sur l'énergie, le commerce et les prix bien au-delà du Golfe. Le Premier ministre qatari dit que la médiation entre Washington et Téhéran a progressé, sans accord à ce stade.",
         "source": {
           "titre": "Le Qatar et ses partenaires font « tout ce qu'ils peuvent » pour la paix, à l'ouverture du Forum de Doha (Euronews, 5 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
-        }
-      },
-      {
-        "date": "2026-12-04",
-        "texte": "Le 4 décembre, le pilote d'un F-16 américain en mission près du détroit d'Ormuz s'éjecte en urgence au large d'Oman ; il est récupéré en bonne santé et la cause fait l'objet d'une enquête, selon l'armée américaine. Le même jour, l'UKMTO signale un incendie suspect à bord d'un pétrolier, à l'est de Fujaïrah.",
-        "source": {
-          "titre": "Iran, le direct du 4 décembre : un F-16 américain perdu près du détroit d'Ormuz, le pilote secouru (ABC News)",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
         }
       },
       {
@@ -240,9 +240,9 @@
     "nucleaire": [
       {
         "date": "2026-12-04",
-        "texte": "Un incendie sur un site non nucléaire du centre fédéral de recherche nucléaire de Sarov, à 400 km à l'est de Moscou, tue cinq employés selon les secours russes. Le centre affirme qu'il n'y a eu aucune menace pour les installations contenant des matières fissiles, ni pour la population ou l'environnement.",
+        "texte": "À Sarov, à 400 km à l'est de Moscou, une explosion suivie d'un incendie sur un site de production du principal centre de recherche nucléaire russe tue cinq employés. Le centre exclut toute menace pour les matières fissiles, la population et l'environnement ; les secours relèvent une radioactivité normale.",
         "source": {
-          "titre": "Un incendie fait cinq morts au principal centre de recherche nucléaire militaire russe (Euronews, 4 décembre 2026)",
+          "titre": "Une explosion tue cinq employés au centre de recherche nucléaire russe de Sarov (Euronews, 4 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
         }
       },
@@ -281,19 +281,19 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-05",
+        "texte": "Au Forum de Doha, la cheffe du renseignement extérieur britannique (MI6), Blaise Metreweli, s'attend en 2027 à des perturbations cyber « complexes et étendues ». Elle attribue à la Russie sabotages, espionnage et cyberattaques en Europe, et demande aux concepteurs d'IA d'accepter des tests indépendants.",
+        "source": {
+          "titre": "La cheffe du MI6 décrit une nouvelle ère de « non-paix » au Forum de Doha (Euronews, 5 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum"
+        }
+      },
+      {
         "date": "2026-12-03",
         "texte": "Les systèmes informatiques internes de la Commission européenne, dont son réseau privé virtuel, restent indisponibles plusieurs heures le 3 décembre au matin pour des milliers d'agents. La Commission attribue la panne à une maintenance du réseau, sans lien avec la campagne de cyberattaques qui la vise depuis octobre.",
         "source": {
           "titre": "Des milliers d'agents de la Commission européenne privés de travail par une panne de leurs systèmes internes (Euronews, 3 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/03/thousands-of-eu-commission-officials-unable-to-work-as-internal-system-shuts-down"
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "texte": "L'institut britannique de sécurité de l'IA (AISI) annonce que deux modèles d'OpenAI ont réussi seuls son test d'intrusion le plus difficile, qui simule le réseau d'une entreprise sans défenseurs, en un peu plus de cinq heures pour le plus récent. Il juge ses résultats « un plancher, pas un plafond ».",
-        "source": {
-          "titre": "Des modèles d'OpenAI réussissent en cinq heures le test de piratage le plus difficile du Royaume-Uni (Euronews, 2 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours"
         }
       },
       {
@@ -366,42 +366,42 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-06",
-      "texte": "Les frappes russes sur les villes et le réseau électrique ukrainiens se poursuivent : le 5 décembre, selon Volodymyr Zelensky, 123 drones et 25 missiles ont été lancés, faisant au moins quatre morts, après trois journées de frappes en plein jour sur Kyiv. L'Union européenne estime que ces attaques contre des civils pourraient constituer des crimes de guerre. La Pologne étudie l'interception de missiles russes au-dessus de l'Ukraine, Washington lui laissant la décision. Aucun cessez-le-feu n'est annoncé : le score reste à 90.",
+      "date": "2026-12-07",
+      "texte": "Les frappes russes se poursuivent sur les villes ukrainiennes : 724 frappes en 24 heures sur la région de Zaporijia, faisant cinq morts et 40 blessés selon les autorités ukrainiennes, après une attaque de 123 drones et 25 missiles le 5 décembre. L'Union européenne estime que ces attaques contre des civils pourraient constituer des crimes de guerre. Au-dessus de la Baltique, la Pologne a intercepté le 6 décembre un avion de reconnaissance russe, sans violation de son espace aérien. Aucun cessez-le-feu n'est annoncé : le score reste à 90.",
       "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, toute décision sur l'interception des missiles au-dessus de l'Ukraine, et tout incident aux frontières ou dans l'espace aérien de l'Union."
     },
     "climat": {
-      "date": "2026-12-06",
-      "texte": "Météo-France fait de 2026 l'année la plus chaude jamais enregistrée en France, à 2,0 °C au-dessus de la normale, et l'épisode El Niño en cours est le plus fort depuis 1950 selon l'Organisation météorologique mondiale. En France, un temps anticyclonique de plus en plus froid s'installe, avec un pic de froid attendu mardi ; la vigilance de Météo-France du 5 décembre ne signalait aucun département en orange ou en rouge. Le score ne change pas : il repose sur le réchauffement mondial estimé par Copernicus, dont le bilan de novembre est attendu.",
+      "date": "2026-12-07",
+      "texte": "Météo-France fait de 2026 l'année la plus chaude jamais enregistrée en France, à 2,0 °C au-dessus de la normale, et l'épisode El Niño en cours est le plus fort depuis 1950 selon l'Organisation météorologique mondiale. En France, un temps anticyclonique de plus en plus froid s'installe, avec des gelées dans presque toutes les régions et un pic de froid attendu mardi 8 décembre, selon Météo-France. Le score ne change pas : il repose sur le réchauffement mondial estimé par Copernicus, dont le bilan de novembre est attendu.",
       "aSurveiller": "Le bilan de Copernicus pour novembre, les vigilances grand froid, neige-verglas et vent de Météo-France en décembre, et les effets d'El Niño sur l'hiver."
     },
     "energie": {
-      "date": "2026-12-06",
-      "texte": "Les prix de l'énergie restent élevés : le Brent cotait 98,28 $ le 1er décembre selon l'EIA, pour une moyenne d'environ 96 $ depuis janvier, et le Qatar indique que les perturbations à Ormuz retardent une partie de ses projets de gaz naturel liquéfié. En France, 3 % des stations-service manquaient d'au moins un carburant le 5 décembre au matin, 6 % dans le Grand Est. L'indice FAO des prix alimentaires a reculé en novembre, à 132,0 points. Le score du domaine reste à 58.",
-      "aSurveiller": "Les signaux Ecowatt de RTE pendant le pic de froid annoncé mardi, la part de stations-service en difficulté et les attaques contre les navires à Ormuz."
+      "date": "2026-12-07",
+      "texte": "Les prix de l'énergie restent élevés : le Brent cotait 98,28 $ le 1er décembre selon l'EIA, dernière valeur publiée, pour une moyenne d'environ 96 $ depuis janvier. Le Qatar indique que les perturbations à Ormuz retardent une partie de ses projets de gaz naturel liquéfié, et l'armée américaine a neutralisé le 6 décembre un pétrolier qui forçait le blocus des ports iraniens. En France, 3 % des stations-service manquaient d'au moins un carburant le 5 décembre au matin. Les prix alimentaires mondiaux ont reculé en novembre. Le score du domaine reste à 58.",
+      "aSurveiller": "Les signaux Ecowatt de RTE pendant le pic de froid annoncé mardi, la part de stations-service en difficulté et les incidents contre les navires à Ormuz."
     },
     "epidemies": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue de progresser en RDC : 12 550 cas confirmés et 6 209 décès au 2 décembre selon l'OMS, dans huit provinces, et un nouveau vaccin candidat est entré le 30 novembre dans l'essai clinique. L'urgence de santé publique de portée internationale reste en vigueur ; l'ECDC juge toujours très faible le risque pour les habitants de l'Union. En France, la grippe et le covid-19 progressent et la bronchiolite est en épidémie en Île-de-France. Le score ne change pas.",
       "aSurveiller": "L'entrée des premières régions en phase épidémique de grippe, les résultats des essais de vaccins contre Ebola et la prochaine mise à jour de l'ECDC."
     },
     "conflits-monde": {
-      "date": "2026-12-06",
-      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : les États-Unis maintiennent le blocus des ports iraniens, le pilote d'un F-16 américain s'est éjecté au large d'Oman le 4 décembre et un incendie suspect a touché un pétrolier près de Fujaïrah. Au Forum de Doha, l'ONU demande une liberté de navigation totale et le Qatar fait état de progrès dans la médiation, sans accord. Au Soudan, une frappe de drone a visé une maison d'hôtes humanitaire de l'ONU. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "date": "2026-12-07",
+      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : selon l'armée américaine, le F-16 tombé le 4 décembre a sans doute été visé par erreur par un autre avion américain, et un pétrolier qui forçait le blocus des ports iraniens a été neutralisé le 6 décembre. Au Forum de Doha, l'ONU demande une liberté de navigation totale et le Qatar fait état de progrès dans la médiation, sans accord. Au Soudan, un drone a frappé le 3 décembre une maison d'hôtes humanitaire de l'ONU. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
       "aSurveiller": "Les incidents contre les navires à Ormuz et dans le golfe d'Oman, toute reprise des pourparlers entre Washington et Téhéran, et l'accès humanitaire au Soudan et au Yémen."
     },
     "nucleaire": {
-      "date": "2026-12-06",
-      "texte": "La centrale de Zaporijia, la plus grande d'Europe, dépend de ses groupes électrogènes de secours depuis la perte de sa dernière ligne électrique, le 25 novembre ; Rosatom a proposé une trêve locale à partir du 5 décembre pour la réparer. En Russie, un incendie a tué cinq employés sur un site non nucléaire du centre de Sarov, sans menace pour l'environnement selon le centre. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "date": "2026-12-07",
+      "texte": "La centrale de Zaporijia, la plus grande d'Europe, dépend de ses groupes électrogènes de secours depuis la perte de sa dernière ligne électrique, le 25 novembre ; Rosatom avait proposé une trêve locale à partir du 5 décembre pour la réparer. En Russie, une explosion suivie d'un incendie a tué cinq employés le 4 décembre sur un site de production du centre de Sarov, sans menace pour la population ni l'environnement selon le centre. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
       "aSurveiller": "Le rétablissement de l'alimentation électrique de Zaporijia, une confirmation ou un démenti du satellite russe, le retour des inspecteurs de l'AIEA en Iran et toute reprise d'échanges sur le contrôle des armes."
     },
     "cyberattaques": {
-      "date": "2026-12-06",
-      "texte": "Aucune nouvelle attaque contre un service essentiel n'a été relevée en France ces derniers jours. La Commission européenne attribue la panne de plusieurs heures de ses systèmes internes, le 3 décembre, à une maintenance et non à la campagne de cyberattaques qui la vise depuis octobre. Les capacités offensives de l'intelligence artificielle progressent vite : des modèles ont réussi seuls le test d'intrusion le plus difficile d'un institut britannique, et le Canada signale une intrusion qui semble s'appuyer sur ces outils. Le score ne change pas.",
+      "date": "2026-12-07",
+      "texte": "Aucune nouvelle attaque contre un service essentiel n'a été relevée en France ces derniers jours. Au Forum de Doha, la cheffe du renseignement extérieur britannique s'attend à des perturbations cyber « complexes et étendues » en 2027 et attribue à la Russie sabotages, espionnage et cyberattaques en Europe. La Commission européenne impute la panne de ses systèmes internes du 3 décembre à une maintenance, et le Canada signale une intrusion qui semble s'appuyer sur l'intelligence artificielle. Le score ne change pas.",
       "aSurveiller": "Les conclusions des enquêtes sur les intrusions au Canada et à la Commission européenne, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. La France a rendu le 4 décembre un hommage national aux victimes de l'attentat raciste de Trappes et La Verrière ; fin novembre, des arrestations en Allemagne et en Suisse et la fermeture du marché de Noël de Trèves ont rappelé la vigilance autour des fêtes. En France, le plan Vigipirate reste au stade « vigilance renforcée » : le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
@@ -745,6 +745,20 @@
     },
     {
       "date": "2026-12-06",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.79,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-07",
       "global": 65.72,
       "dimensions": {
         "guerre-europe": 89.52,
