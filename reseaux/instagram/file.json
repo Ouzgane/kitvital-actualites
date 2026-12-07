@@ -1,5 +1,5 @@
 {
- "description": "File d'attente de la publication quotidienne Instagram de KitVital (@kitvital.fr, 17841476012641007). Une publication par jour à 12 h 15 (heure de Paris), 4 carrousels et 3 Reels par semaine, lots de 7 validés par le porteur. Grille fixe (décision du porteur du 1er décembre 2026) : Reels le jeudi, le samedi et le lundi ; carrousels le mardi, le mercredi, le vendredi et le dimanche ; chaque publication est datée du jour de son format. La tâche quotidienne publie la plus ancienne publication au statut « valide » dont la date est passée ou du jour, jamais plus d'une par jour, et rien si une publication est déjà sortie ce jour-là. Jamais deux Reels de suite : le lendemain d'un Reel, si la candidate est un Reel, la tâche prend à sa place la plus ancienne publication « valide » au format carrousel dont la date est passée ou du jour ; s'il n'y en a aucune, elle publie le Reel (choix du porteur du 1er décembre 2026). Une publication marquée « theme »: « guerre » ne part pas le jour d'un événement militaire grave en Europe (elle passerait pour un commentaire).",
+ "description": "File d'attente de la publication quotidienne Instagram de KitVital (@kitvital.fr, 17841476012641007). Une publication par jour à 12 h 15 (heure de Paris), 4 Reels et 3 carrousels par semaine (décision du porteur du 7 décembre 2026, à partir du lot 3 ; avant : 4 carrousels et 3 Reels), lots de 7 validés par le porteur. Grille fixe (décision du porteur du 7 décembre 2026, qui remplace celle du 1er décembre) : Reels le jeudi, le samedi, le lundi et le mercredi ; carrousels le vendredi, le dimanche et le mardi ; chaque publication est datée du jour de son format. La tâche quotidienne publie la plus ancienne publication au statut « valide » dont la date est passée ou du jour, jamais plus d'une par jour, et rien si une publication est déjà sortie ce jour-là. Deux Reels de suite seulement le mercredi et le jeudi, comme le prévoit la grille : les autres jours, le lendemain d'un Reel, si la candidate est un Reel, la tâche prend à sa place la plus ancienne publication « valide » au format carrousel dont la date est passée ou du jour ; s'il n'y en a aucune, elle publie le Reel (choix du porteur du 1er décembre 2026). Une publication marquée « theme »: « guerre » ne part pas le jour d'un événement militaire grave en Europe (elle passerait pour un commentaire).",
  "heure": "12:15",
  "fuseau": "Europe/Paris",
  "publications": [
@@ -58,8 +58,11 @@
     "https://raw.githubusercontent.com/Ouzgane/kitvital-actualites/main/reseaux/instagram/06-premier-mercredi-3.jpg"
    ],
    "lot": 1,
-   "statut": "tache_dediee",
-   "note": "Validée le 15 novembre ; publiée à 11 h 30 par la tâche trig_01HLb1jcETFdxCEtaRD8Cbar, avant le test des sirènes de midi."
+   "statut": "publie",
+   "note": "Validée le 15 novembre ; publiée le 2 décembre à 11 h 32 par la tâche dédiée trig_01HLb1jcETFdxCEtaRD8Cbar, avant le test des sirènes de midi.",
+   "publie_le": "2026-12-02T11:32:16+01:00",
+   "lien": "https://www.instagram.com/p/DgcWOJQFP4u/",
+   "media_id": "18052592954821297"
   },
   {
    "date": "2026-12-03",
@@ -320,7 +323,7 @@
    "statut": "a_valider"
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-22",
    "id": "20-tenir-une-semaine",
    "titre": "Tenir une semaine : 20 litres d'eau en Norvège",
    "format": "CAROUSEL",
@@ -335,7 +338,8 @@
    "legende": "20 litres d'eau par personne : c'est ce que recommande la Norvège, qui vise une semaine d'autonomie. La France demande au moins 72 heures, avec 6 litres d'eau par personne.\n\nPour tenir une semaine sans tout acheter d'un coup, la Suisse a une méthode simple : acheter un peu plus de ce que vous mangez déjà, à chaque course, jusqu'à avoir de l'avance. Gardez des aliments qui se mangent froids, datez-les et faites-les tourner.\n\nLe kit 72 h reste la base : commencez par lui si ce n'est pas fait.\n\nSources : DSB (Norvège), OFAE (Suisse), Géorisques.\n\nSe préparer, ce n'est pas prédire. Le guide pour tenir une semaine : lien en bio.\n\n#preparation #kit72h #europe #reserves #tousresponsables",
    "empreinte": "c317b877e510",
    "signes": 689,
-   "lot": 3,
+   "note": "Prévu le mercredi 16 décembre (lot 3). Reporté au lot 4 le 7 décembre 2026 : le porteur passe à 4 Reels et 3 carrousels par semaine, le mercredi devient un jour de Reel, avec un Reel sur le même sujet le 16 ; daté du mardi 22, jour de carrousel du lot 4, pour l'éloigner de ce Reel.",
+   "lot": 4,
    "statut": "a_valider"
   }
  ]
