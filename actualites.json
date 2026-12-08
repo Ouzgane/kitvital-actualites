@@ -1,6 +1,45 @@
 {
-  "maj": "2026-12-07T05:15:42Z",
+  "maj": "2026-12-08T05:15:57Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-08",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews (édition en persan)",
+      "titre": "L'Iran annonce que quatre pétroliers ont heurté des mines dans le détroit d'Ormuz ; Vance : nous ne sommes pas dans une phase d'opérations de combat majeures",
+      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution et l'armée iraniennes, quatre pétroliers ont heurté des mines ; aucune autorité ne l'a confirmé. L'UKMTO signale un méthanier en feu, touché par un projectile.",
+      "url": "https://parsi.euronews.com/2026/12/08/iran-four-oil-tankers-hit-mines-strait-of-hormuz-vance-not-in-major-combat-operations"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : temps frais et gris, risque de phénomènes glissants mercredi",
+      "resume": "Météo-France annonce un temps froid et gris lundi et mardi, puis mercredi de faibles pluies, parfois verglaçantes ou neigeuses tôt le matin de la Lorraine et de l'Alsace au nord de Rhône-Alpes, avant un radoucissement par l'ouest.",
+      "url": "https://meteofrance.com/actualites/meteo-temps-frais-et-gris-risque-de-phenomenes-glissants-mercredi",
+      "guide": "vague-de-froid"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature",
+      "titre": "Plan d’accélération de l'adaptation de la France au changement climatique",
+      "resume": "La ministre Monique Barbut présente un plan pour mieux préparer le pays aux effets du changement climatique dès l'été prochain, après un été de canicules, sécheresses et grands feux, puis accélérer l'adaptation à tous les risques.",
+      "url": "https://www.ecologie.gouv.fr/presse/plan-dacceleration-ladaptation-france-changement-climatique"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-07",
+      "theme": "meteo",
+      "portee": "Portugal",
+      "autorite": "Euronews",
+      "titre": "Des dizaines de déplacés et 18 blessés après des crues soudaines sur les îles portugaises des Açores",
+      "resume": "Page en anglais, titre traduit. Sur l'île de São Miguel, des crues soudaines ont fait 18 blessés légers samedi et 90 déplacés à Lagoa ; la protection civile a recensé 123 incidents. De nouvelles fortes pluies sont prévues mardi.",
+      "url": "https://www.euronews.com/2026/12/07/dozens-displaced-and-18-injured-after-flash-floods-hit-portugals-azores-islands"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-07",
@@ -502,26 +541,6 @@
       "url": "https://meteofrance.com/actualites/intensification-des-pluies-en-novembre-2026-des-niveaux-de-secheresse-differents"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-24",
-      "theme": "conflit",
-      "portee": "Royaume-Uni",
-      "autorite": "Euronews",
-      "titre": "Le Royaume-Uni met en garde les fournisseurs de défense de l'Ukraine contre les sabotages russes",
-      "resume": "Page en anglais, titre traduit. Une alerte de l'agence britannique de sécurité protectrice (NPSA) et du ministère de la Défense, publiée mardi, signale plus de tentatives de sabotage russes contre des sites liés à la défense en Europe.",
-      "url": "https://www.euronews.com/2026/11/24/uk-warns-defence-suppliers-to-ukraine-over-russian-sabotage"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-24",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews",
-      "titre": "L'Iran ordonne de fermer Ormuz « davantage, jour après jour » alors que le Qatar cherche à relancer les pourparlers de paix",
-      "resume": "Page en anglais, titre traduit. Le chef de l'armée iranienne a ordonné lundi à la marine de fermer davantage le détroit ; les Gardiens de la révolution affirment que trois pétroliers ont heurté des mines, fait non confirmé selon le JMIC.",
-      "url": "https://www.euronews.com/2026/11/24/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"
-    },
-    {
       "date": "2026-11-23",
       "theme": "sante",
       "portee": "France",
@@ -839,24 +858,6 @@
       "titre": "Le mécanisme de protection civile de l'Union européenne a 25 ans",
       "resume": "Page en anglais, titre traduit. La Commission rappelle que le mécanisme européen de protection civile a été activé plus de 900 fois depuis 2001.",
       "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-civil-protection-mechanism-turns-25-2026-10-23_en"
-    },
-    {
-      "date": "2026-10-21",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Retour sur l'épisode méditerranéen violent des 19 et 20 octobre 2026",
-      "resume": "Météo-France publie le bilan de l'épisode méditerranéen : Haute-Corse en vigilance rouge pluie-inondation le 20 octobre, 640,5 mm à Solenzara dont 538,5 mm en 6 heures, sept départements en orange.",
-      "url": "https://meteofrance.com/retour-sur-lepisode-mediterraneen-violent-des-19-et-20-octobre-2026"
-    },
-    {
-      "date": "2026-10-21",
-      "theme": "preparation",
-      "portee": "Suisse",
-      "autorite": "Conseil fédéral suisse (Office fédéral de la protection de la population)",
-      "titre": "Renforcement des effectifs de la protection civile : le Conseil fédéral met en vigueur la loi et ses dispositions d'exécution pour 2027",
-      "resume": "Le Conseil fédéral met en vigueur au 1er janvier 2027 la révision de la loi sur la protection civile : les civilistes pourront y être affectés. Effectif d'environ 57 000 personnes pour un objectif de 72 000.",
-      "url": "https://www.admin.ch/fr/newnsb/qen4OeBmUdK4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-07T05:16:59Z",
-  "releve": "2026-12-07",
+  "maj": "2026-12-08T05:17:35Z",
+  "releve": "2026-12-08",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -37,6 +37,14 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2026-12-07",
+        "texte": "La Commission européenne appelle la Russie à fixer une date et à négocier sérieusement ; l'Union accepte désormais de discuter de l'architecture de sécurité européenne avant un cessez-le-feu en Ukraine. Le Kremlin dit ne prévoir aucun nouveau cycle de pourparlers avant le Nouvel An.",
+        "source": {
+          "titre": "L'Union fait miroiter une architecture de sécurité pour attirer la Russie dans des pourparlers de paix (Euronews, 7 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks"
+        }
+      },
+      {
         "date": "2026-12-06",
         "texte": "Selon les autorités ukrainiennes, les forces russes mènent 724 frappes en 24 heures sur 57 localités de la région de Zaporijia, faisant cinq morts et 40 blessés. Dans la nuit, 24 personnes, dont quatre enfants, sont blessées dans la ville de Zaporijia, selon le service d'urgence ukrainien.",
         "source": {
@@ -61,14 +69,6 @@
         }
       },
       {
-        "date": "2026-11-30",
-        "texte": "L'Estonie ferme le 30 novembre au soir, pour au moins six mois, ses postes-frontières routiers et piétons avec la Russie, après une tentative d'incendie déjouée contre une usine de drones près de Tallinn qu'elle attribue à Moscou. La Russie dément. Seule une liaison ferroviaire de fret reste ouverte.",
-        "source": {
-          "titre": "L'Estonie ferme ses postes-frontières avec la Russie après une tentative présumée de sabotage (Euronews, 30 novembre 2026)",
-          "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
-        }
-      },
-      {
         "date": "2026-11-16",
         "texte": "Selon la mission de l'ONU, 2 957 civils ont été tués et 17 218 blessés en Ukraine de janvier à octobre 2026, 63 % de victimes de plus que sur la même période de 2025. En octobre, au moins 372 civils ont été tués et 1 981 blessés.",
         "source": {
@@ -79,11 +79,27 @@
     ],
     "climat": [
       {
-        "date": "2026-12-04",
-        "texte": "Météo-France annonce un temps anticyclonique de plus en plus froid : les gelées gagnent presque toutes les régions en début de semaine prochaine, avec un pic de froid mardi, de fortes gelées dans le Nord-Est et des températures l'après-midi souvent à peine positives au nord.",
+        "date": "2026-12-07",
+        "texte": "La ministre de la Transition écologique, Monique Barbut, présente un plan d'accélération de l'adaptation de la France au changement climatique, pour mieux préparer le pays dès l'été prochain après un été de canicules, de sécheresses et de grands feux de forêt.",
         "source": {
-          "titre": "Météo : une fin de semaine calme, mais plus fraîche et souvent grise (Météo-France, 4 décembre 2026)",
-          "url": "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise"
+          "titre": "Plan d'accélération de l'adaptation de la France au changement climatique (ministère de la Transition écologique, 7 décembre 2026)",
+          "url": "https://www.ecologie.gouv.fr/presse/plan-dacceleration-ladaptation-france-changement-climatique"
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "texte": "Météo-France annonce un temps froid et gris jusqu'au 8 décembre, puis mercredi de faibles pluies, parfois verglaçantes ou neigeuses tôt le matin de la Lorraine et de l'Alsace au nord de Rhône-Alpes, avant un radoucissement par l'ouest qui culmine jeudi.",
+        "source": {
+          "titre": "Météo : temps frais et gris, risque de phénomènes glissants mercredi (Météo-France, 7 décembre 2026)",
+          "url": "https://meteofrance.com/actualites/meteo-temps-frais-et-gris-risque-de-phenomenes-glissants-mercredi"
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "texte": "Aux Açores, des crues soudaines frappent samedi l'île de São Miguel après de fortes pluies : 18 blessés légers et 90 personnes déplacées à Lagoa, 123 incidents recensés par la protection civile. Le gouvernement régional estime à plus de 2 millions d'euros les dégâts sur les routes et infrastructures publiques.",
+        "source": {
+          "titre": "Des dizaines de déplacés et 18 blessés après des crues soudaines aux Açores (Euronews, 7 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/07/dozens-displaced-and-18-injured-after-flash-floods-hit-portugals-azores-islands"
         }
       },
       {
@@ -92,22 +108,6 @@
         "source": {
           "titre": "Bilan climatique de l'année 2026, année la plus chaude jamais enregistrée en France (Météo-France, 3 décembre 2026)",
           "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
-        }
-      },
-      {
-        "date": "2026-12-03",
-        "texte": "L'Organisation météorologique mondiale juge l'épisode El Niño en cours le plus fort depuis le début des mesures modernes, en 1950. Il devrait culminer en décembre ou janvier et durer presque certainement jusqu'en mars 2027 ; Copernicus a relevé dix jours d'affilée à plus de 2 °C au-dessus de l'époque préindustrielle.",
-        "source": {
-          "titre": "El Niño le plus fort jamais mesuré : les températures en territoire inconnu, selon l'ONU (ONU Info, 3 décembre 2026)",
-          "url": "https://news.un.org/en/story/2026/12/1168922"
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "texte": "Un froid venu de Sibérie s'abat sur les Balkans : jusqu'à -20 °C par endroits, et -11 °C à Sarajevo le matin du 2 décembre. Les autorités demandent aux habitants de rester à l'intérieur et d'éviter les sorties inutiles, surtout tôt le matin et en soirée.",
-        "source": {
-          "titre": "Le froid sibérien s'abat sur les Balkans, jusqu'à -20 °C (Euronews, 2 décembre 2026)",
-          "url": "https://www.euronews.com/video/2026/12/02/siberian-cold-grips-the-balkans-as-temperatures-plunge-to-20c"
         }
       },
       {
@@ -121,10 +121,18 @@
     ],
     "energie": [
       {
-        "date": "2026-12-05",
-        "texte": "Le 5 décembre à 9 h, 3 % des stations-service de France manquent d'au moins un carburant. Les parts les plus élevées sont relevées dans le Grand Est (6 %) et les Pays de la Loire (5 %), puis en Centre-Val de Loire et en Île-de-France (4 %).",
+        "date": "2026-12-08",
+        "texte": "Le centre conjoint d'information maritime relève à « élevé » le niveau de menace dans le golfe d'Oman, où au moins cinq pétroliers ont été attaqués du 4 au 6 décembre, et le maintient à « sévère » dans le détroit d'Ormuz. Un méthanier touché par un projectile a pris feu au nord-est de Khasab, selon l'UKMTO.",
         "source": {
-          "titre": "Disponibilités carburants : relevé du 5 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
+          "titre": "L'Iran annonce que quatre pétroliers ont heurté des mines dans le détroit d'Ormuz (Euronews en persan, 8 décembre 2026)",
+          "url": "https://parsi.euronews.com/2026/12/08/iran-four-oil-tankers-hit-mines-strait-of-hormuz-vance-not-in-major-combat-operations"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "texte": "Le 6 décembre à 9 h, environ 4 % des stations-service de France manquent d'au moins un carburant. Les parts les plus élevées sont relevées dans le Grand Est (9 %), les Pays de la Loire (6 %) et l'Île-de-France (5 %), puis en Centre-Val de Loire et en Bourgogne-Franche-Comté (4 %).",
+        "source": {
+          "titre": "Disponibilités carburants : relevé du 6 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
         }
       },
@@ -145,14 +153,6 @@
         }
       },
       {
-        "date": "2026-12-02",
-        "texte": "La Commission européenne propose de supprimer l'objectif obligatoire de remplissage des stockages de gaz à 90 %, au profit d'un système fondé sur les besoins réels d'approvisionnement. Selon Euronews, les stocks allemands oscillent entre 51 et 52,1 % de fin novembre à début décembre.",
-        "source": {
-          "titre": "L'Union veut supprimer les objectifs obligatoires de stockage de gaz dans la refonte de sa sécurité énergétique (Euronews, 2 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
-        }
-      },
-      {
         "date": "2026-12-01",
         "texte": "Selon les prix quotidiens de l'EIA publiés par la Réserve fédérale de Saint-Louis, le Brent cote 98,28 $ le 1er décembre, entre 96,11 et 99,91 $ depuis le 25 novembre. Du 2 janvier au 1er décembre 2026, sa moyenne reste d'environ 96,3 $.",
         "source": {
@@ -162,6 +162,14 @@
       }
     ],
     "epidemies": [
+      {
+        "date": "2026-12-07",
+        "texte": "En Syrie, la polio a paralysé trois enfants non vaccinés à Deir ez-Zor et infecté trois autres personnes, selon l'OMS, qui confirme une transmission dans la population ; Damas a déclaré une urgence sanitaire nationale. Au Liban voisin, la couverture vaccinale reste inférieure aux objectifs nationaux.",
+        "source": {
+          "titre": "L'épidémie de polio en Syrie ravive la crainte d'épidémies transfrontalières dans le nord du Liban (Euronews, 7 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon"
+        }
+      },
       {
         "date": "2026-12-04",
         "texte": "Selon l'OMS, la RDC compte 12 550 cas confirmés d'Ebola, dont 6 209 décès, au 2 décembre, dans huit provinces ; la transmission reste active dans 44 zones de santé. Le Kenya et le Nigeria ont des cas sans transmission locale. Le vaccin candidat ChAdOx1 BDBV est entré le 30 novembre dans l'essai clinique mené en RDC.",
@@ -197,6 +205,14 @@
     ],
     "conflits-monde": [
       {
+        "date": "2026-12-08",
+        "texte": "Selon les Gardiens de la révolution et l'armée iraniennes, quatre pétroliers ont heurté des mines dans le détroit d'Ormuz, sans confirmation officielle selon le centre conjoint d'information maritime. L'UKMTO britannique signale un méthanier en feu, touché par un projectile au large d'Oman, équipage sain et sauf.",
+        "source": {
+          "titre": "L'Iran annonce que quatre pétroliers ont heurté des mines dans le détroit d'Ormuz (Euronews en persan, 8 décembre 2026)",
+          "url": "https://parsi.euronews.com/2026/12/08/iran-four-oil-tankers-hit-mines-strait-of-hormuz-vance-not-in-major-combat-operations"
+        }
+      },
+      {
         "date": "2026-12-07",
         "texte": "Selon l'armée américaine, le F-16 tombé le 4 décembre près d'Ormuz a sans doute été visé par erreur par un autre avion américain, lors de tirs de drones et de missiles iraniens. Le 6 décembre, un avion américain neutralise dans le golfe d'Oman un pétrolier qui forçait le blocus des ports iraniens, sans blessé signalé.",
         "source": {
@@ -210,14 +226,6 @@
         "source": {
           "titre": "Le Qatar et ses partenaires font « tout ce qu'ils peuvent » pour la paix, à l'ouverture du Forum de Doha (Euronews, 5 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
-        }
-      },
-      {
-        "date": "2026-12-04",
-        "texte": "Selon le commandement central américain, cité par Euronews en arabe, 163 navires marchands ont été contraints de changer de cap jusqu'au 3 décembre dans le cadre du blocus des ports iraniens. Les Gardiens de la révolution affirment que les forces iraniennes gardent le contrôle du détroit d'Ormuz.",
-        "source": {
-          "titre": "Direct du 4 décembre : Washington poursuit son blocus de l'Iran, Téhéran affirme contrôler Ormuz (Euronews en arabe, 4 décembre 2026)",
-          "url": "https://arabic.euronews.com/2026/12/04/middle-east-fronts-heat-up-washington-continues-its-siege-on-iran-while-tehran-asserts-i"
         }
       },
       {
@@ -323,6 +331,14 @@
     ],
     "terrorisme": [
       {
+        "date": "2026-12-07",
+        "texte": "Au Royaume-Uni, la police antiterroriste enquête sur un colis suspect envoyé à la caserne Vauxhall de Didcot (Oxfordshire) ; des riverains ont été évacués puis ont pu rentrer chez eux. Aucun blessé ni aucune arrestation n'est signalé.",
+        "source": {
+          "titre": "La police antiterroriste enquête après l'envoi d'un « colis suspect » à une caserne britannique (Euronews, 7 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/07/counter-terror-police-investigating-after-suspicious-package-sent-to-uk-military-barracks"
+        }
+      },
+      {
         "date": "2026-12-04",
         "texte": "Le Premier ministre, Sébastien Lecornu, préside aux Invalides l'hommage national aux victimes de l'attentat raciste du 23 octobre à Trappes et La Verrière : un jeune homme de 26 ans, Pengo Bossio Wangi, tué, et sept blessés. Sa famille reçoit la médaille nationale de reconnaissance aux victimes du terrorisme.",
         "source": {
@@ -336,14 +352,6 @@
         "source": {
           "titre": "Un homme de 22 ans arrêté après une alerte de sécurité qui a fermé un marché de Noël allemand (Euronews, 30 novembre 2026)",
           "url": "https://www.euronews.com/2026/11/30/man-22-arrested-as-security-scare-shuts-german-christmas-market"
-        }
-      },
-      {
-        "date": "2026-11-30",
-        "texte": "En Suisse, six personnes de 26 à 35 ans sont arrêtées le 30 novembre à Neuhausen, soupçonnées selon le Ministère public de la Confédération d'avoir soutenu Al-Qaïda et l'État islamique, notamment par de la propagande. La police de Schaffhouse ferme la mosquée de la ville pour écarter un danger.",
-        "source": {
-          "titre": "Six arrestations et une mosquée fermée lors d'une opération antiterroriste dans le nord de la Suisse (Euronews, 30 novembre 2026)",
-          "url": "https://www.euronews.com/2026/11/30/six-arrested-and-mosque-closed-in-counter-terror-operation-in-northern-switzerland"
         }
       },
       {
@@ -366,43 +374,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-07",
-      "texte": "Les frappes russes se poursuivent sur les villes ukrainiennes : 724 frappes en 24 heures sur la région de Zaporijia, faisant cinq morts et 40 blessés selon les autorités ukrainiennes, après une attaque de 123 drones et 25 missiles le 5 décembre. L'Union européenne estime que ces attaques contre des civils pourraient constituer des crimes de guerre. Au-dessus de la Baltique, la Pologne a intercepté le 6 décembre un avion de reconnaissance russe, sans violation de son espace aérien. Aucun cessez-le-feu n'est annoncé : le score reste à 90.",
-      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, toute décision sur l'interception des missiles au-dessus de l'Ukraine, et tout incident aux frontières ou dans l'espace aérien de l'Union."
+      "date": "2026-12-08",
+      "texte": "Aucun cessez-le-feu n'est en vue en Ukraine : l'Union européenne appelle la Russie à fixer une date de négociations et accepte désormais de parler de sécurité européenne avant un arrêt des combats, mais le Kremlin ne prévoit pas de nouveau cycle de pourparlers avant le Nouvel An. Les frappes russes se poursuivent sur les villes ukrainiennes, et la Pologne a intercepté le 6 décembre un avion de reconnaissance russe au-dessus de la Baltique, sans violation de son espace aérien. Le score reste à 90.",
+      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, une date de négociations acceptée par Moscou, et tout incident aux frontières ou dans l'espace aérien de l'Union."
     },
     "climat": {
-      "date": "2026-12-07",
-      "texte": "Météo-France fait de 2026 l'année la plus chaude jamais enregistrée en France, à 2,0 °C au-dessus de la normale, et l'épisode El Niño en cours est le plus fort depuis 1950 selon l'Organisation météorologique mondiale. En France, un temps anticyclonique de plus en plus froid s'installe, avec des gelées dans presque toutes les régions et un pic de froid attendu mardi 8 décembre, selon Météo-France. Le score ne change pas : il repose sur le réchauffement mondial estimé par Copernicus, dont le bilan de novembre est attendu.",
-      "aSurveiller": "Le bilan de Copernicus pour novembre, les vigilances grand froid, neige-verglas et vent de Météo-France en décembre, et les effets d'El Niño sur l'hiver."
+      "date": "2026-12-08",
+      "texte": "Le gouvernement a présenté le 7 décembre un plan pour accélérer l'adaptation de la France au changement climatique dès l'été prochain, après une année 2026 la plus chaude jamais enregistrée dans le pays selon Météo-France. Après le froid sec, Météo-France annonce un radoucissement à partir de mercredi, précédé de faibles pluies parfois verglaçantes tôt le matin dans le Nord-Est. Aux Açores, des crues soudaines ont fait 18 blessés légers. Le score ne change pas, en attendant le bilan de Copernicus pour novembre.",
+      "aSurveiller": "Le bilan de Copernicus pour novembre, les vigilances neige-verglas, vent et pluie-inondation de Météo-France en décembre, et le détail des mesures du plan d'adaptation."
     },
     "energie": {
-      "date": "2026-12-07",
-      "texte": "Les prix de l'énergie restent élevés : le Brent cotait 98,28 $ le 1er décembre selon l'EIA, dernière valeur publiée, pour une moyenne d'environ 96 $ depuis janvier. Le Qatar indique que les perturbations à Ormuz retardent une partie de ses projets de gaz naturel liquéfié, et l'armée américaine a neutralisé le 6 décembre un pétrolier qui forçait le blocus des ports iraniens. En France, 3 % des stations-service manquaient d'au moins un carburant le 5 décembre au matin. Les prix alimentaires mondiaux ont reculé en novembre. Le score du domaine reste à 58.",
-      "aSurveiller": "Les signaux Ecowatt de RTE pendant le pic de froid annoncé mardi, la part de stations-service en difficulté et les incidents contre les navires à Ormuz."
+      "date": "2026-12-08",
+      "texte": "Le golfe d'Oman et le détroit d'Ormuz restent dangereux pour les navires : le niveau de menace y est relevé, et un méthanier a été touché par un projectile au large d'Oman. Le Brent cotait 98,28 $ le 1er décembre selon l'EIA, pour une moyenne d'environ 96 $ depuis janvier. En France, 4 % des stations-service manquaient d'au moins un carburant le 6 décembre au matin, 9 % dans le Grand Est. Le score du domaine reste à 58.",
+      "aSurveiller": "Les prix du Brent que publiera l'EIA à partir du 9 décembre, la part de stations-service en difficulté et les incidents contre les navires à Ormuz."
     },
     "epidemies": {
-      "date": "2026-12-07",
-      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue de progresser en RDC : 12 550 cas confirmés et 6 209 décès au 2 décembre selon l'OMS, dans huit provinces, et un nouveau vaccin candidat est entré le 30 novembre dans l'essai clinique. L'urgence de santé publique de portée internationale reste en vigueur ; l'ECDC juge toujours très faible le risque pour les habitants de l'Union. En France, la grippe et le covid-19 progressent et la bronchiolite est en épidémie en Île-de-France. Le score ne change pas.",
-      "aSurveiller": "L'entrée des premières régions en phase épidémique de grippe, les résultats des essais de vaccins contre Ebola et la prochaine mise à jour de l'ECDC."
+      "date": "2026-12-08",
+      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC, avec 12 550 cas confirmés et 6 209 décès au 2 décembre selon l'OMS ; l'urgence de santé publique de portée internationale reste en vigueur et l'ECDC juge très faible le risque pour les habitants de l'Union. En Syrie, l'OMS confirme une transmission de la polio, qui a paralysé trois enfants non vaccinés. En France, la grippe et le covid-19 progressent. Le score ne change pas.",
+      "aSurveiller": "Le prochain bulletin de Santé publique France sur la grippe, attendu mercredi, les résultats des essais de vaccins contre Ebola et la prochaine mise à jour de l'ECDC."
     },
     "conflits-monde": {
-      "date": "2026-12-07",
-      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : selon l'armée américaine, le F-16 tombé le 4 décembre a sans doute été visé par erreur par un autre avion américain, et un pétrolier qui forçait le blocus des ports iraniens a été neutralisé le 6 décembre. Au Forum de Doha, l'ONU demande une liberté de navigation totale et le Qatar fait état de progrès dans la médiation, sans accord. Au Soudan, un drone a frappé le 3 décembre une maison d'hôtes humanitaire de l'ONU. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Les incidents contre les navires à Ormuz et dans le golfe d'Oman, toute reprise des pourparlers entre Washington et Téhéran, et l'accès humanitaire au Soudan et au Yémen."
+      "date": "2026-12-08",
+      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : l'Iran affirme que quatre pétroliers ont heurté des mines, sans confirmation officielle, et un méthanier a été touché par un projectile au large d'Oman selon le centre britannique UKMTO. Le vice-président américain affirme que les États-Unis ne sont pas engagés dans des opérations de combat majeures contre l'Iran. Au Soudan, l'ONU demande l'arrêt des hostilités. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "Les incidents contre les navires à Ormuz et dans le golfe d'Oman, toute reprise de la médiation entre Washington et Téhéran, et l'accès humanitaire au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-07",
-      "texte": "La centrale de Zaporijia, la plus grande d'Europe, dépend de ses groupes électrogènes de secours depuis la perte de sa dernière ligne électrique, le 25 novembre ; Rosatom avait proposé une trêve locale à partir du 5 décembre pour la réparer. En Russie, une explosion suivie d'un incendie a tué cinq employés le 4 décembre sur un site de production du centre de Sarov, sans menace pour la population ni l'environnement selon le centre. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "Le rétablissement de l'alimentation électrique de Zaporijia, une confirmation ou un démenti du satellite russe, le retour des inspecteurs de l'AIEA en Iran et toute reprise d'échanges sur le contrôle des armes."
+      "date": "2026-12-08",
+      "texte": "La centrale de Zaporijia, la plus grande d'Europe, a retrouvé le 5 décembre son alimentation électrique externe, après onze jours sur ses groupes électrogènes de secours, grâce à un cessez-le-feu local négocié par l'AIEA pour réparer une ligne. En Russie, l'explosion du 4 décembre sur un site du centre de Sarov n'a pas menacé la population selon le centre. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "La tenue de l'alimentation électrique de Zaporijia, une confirmation ou un démenti du satellite russe, le retour des inspecteurs de l'AIEA en Iran et toute reprise d'échanges sur le contrôle des armes."
     },
     "cyberattaques": {
-      "date": "2026-12-07",
-      "texte": "Aucune nouvelle attaque contre un service essentiel n'a été relevée en France ces derniers jours. Au Forum de Doha, la cheffe du renseignement extérieur britannique s'attend à des perturbations cyber « complexes et étendues » en 2027 et attribue à la Russie sabotages, espionnage et cyberattaques en Europe. La Commission européenne impute la panne de ses systèmes internes du 3 décembre à une maintenance, et le Canada signale une intrusion qui semble s'appuyer sur l'intelligence artificielle. Le score ne change pas.",
-      "aSurveiller": "Les conclusions des enquêtes sur les intrusions au Canada et à la Commission européenne, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-08",
+      "texte": "La menace reste élevée et touche désormais des équipements bien réels autant que des données. Au Forum de Doha, la cheffe du renseignement extérieur britannique s'attend à des perturbations cyber « complexes et étendues » en 2027, et le Canada enquête sur une intrusion qui semble s'appuyer sur l'intelligence artificielle. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025, en attendant son Panorama 2026, début 2027.",
+      "aSurveiller": "Les conclusions de l'enquête sur l'intrusion au Canada, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-07",
-      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. La France a rendu le 4 décembre un hommage national aux victimes de l'attentat raciste de Trappes et La Verrière ; fin novembre, des arrestations en Allemagne et en Suisse et la fermeture du marché de Noël de Trèves ont rappelé la vigilance autour des fêtes. En France, le plan Vigipirate reste au stade « vigilance renforcée » : le score ne change pas.",
+      "date": "2026-12-08",
+      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. Au Royaume-Uni, la police antiterroriste enquête sur un colis suspect envoyé à une caserne de l'Oxfordshire, sans blessé. En France, le plan Vigipirate reste au stade « vigilance renforcée » à l'approche des fêtes, après l'hommage national du 4 décembre aux victimes de l'attentat raciste de Trappes : le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -759,6 +767,20 @@
     },
     {
       "date": "2026-12-07",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.79,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-08",
       "global": 65.72,
       "dimensions": {
         "guerre-europe": 89.52,
