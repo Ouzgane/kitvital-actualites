@@ -190,8 +190,11 @@
    "empreinte": "047abc80f3d2",
    "signes": 727,
    "lot": 2,
-   "statut": "valide",
-   "valide_le": "2026-12-01"
+   "statut": "publie",
+   "valide_le": "2026-12-01",
+   "publie_le": "2026-12-08T12:39:48+01:00",
+   "lien": "https://www.instagram.com/p/Dgr6ts1iC5_/",
+   "media_id": "17915170071581701"
   },
   {
    "date": "2026-12-09",
