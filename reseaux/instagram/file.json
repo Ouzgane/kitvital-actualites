@@ -229,7 +229,8 @@
    "signes": 756,
    "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/stocker-eau-potable (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 1er décembre (FINISHED en 26 à 37 secondes, non publié).",
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-11",
@@ -249,7 +250,8 @@
    "empreinte": "16c9dae52c86",
    "signes": 936,
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-12",
@@ -266,7 +268,8 @@
    "signes": 779,
    "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/etre-alerte (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 1er décembre (FINISHED en 26 à 37 secondes, non publié).",
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-13",
@@ -285,7 +288,8 @@
    "empreinte": "0f063d42bd77",
    "signes": 752,
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-14",
@@ -302,7 +306,8 @@
    "signes": 765,
    "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/sac-evacuation (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 1er décembre (FINISHED en 26 à 37 secondes, non publié).",
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-15",
@@ -323,7 +328,8 @@
    "empreinte": "a2170caa4982",
    "signes": 705,
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-16",
@@ -340,7 +346,8 @@
    "signes": 778,
    "note": "Lot 3, ajouté le 7 décembre 2026 : le porteur passe à 4 Reels et 3 carrousels par semaine et choisit un Reel sur le sujet du carrousel n° 20 (reporté au mardi 22). Animation faite par Claude (pare-72h, branche reseaux-lot3, commit 6a593f6, reseaux/videos/, légende dans legendes.md). Page annoncée : /guides/reserves-une-semaine (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 7 décembre (FINISHED en une minute environ, non publié).",
    "lot": 3,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-08"
   },
   {
    "date": "2026-12-22",
