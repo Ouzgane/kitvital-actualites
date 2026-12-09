@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-08T05:17:35Z",
-  "releve": "2026-12-08",
+  "maj": "2026-12-09T05:18:52Z",
+  "releve": "2026-12-09",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -37,6 +37,22 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2026-12-08",
+        "texte": "Une frappe russe sur une infrastructure civile près de Vinnytsia, dans le centre-ouest de l'Ukraine, fait au moins trois morts et 13 blessés, selon les autorités régionales. Dans la nuit, onze régions ont été visées, dont des sites de production d'électricité à Kherson et Zaporijia, selon le gouvernement ukrainien.",
+        "source": {
+          "titre": "Trois morts et 13 blessés dans une frappe russe sur le centre de l'Ukraine (Euronews, 8 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine"
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "texte": "La Commission européenne débloque 37 millions d'euros pour protéger les Ukrainiens cet hiver : 12 millions d'aide humanitaire (kits d'hiver, repas chauds, réseaux d'eau, abris dans les écoles) et 25 millions de subventions pour construire des abris dans des écoles, des hôpitaux et des bâtiments publics.",
+        "source": {
+          "titre": "L'Union débloque 37 millions d'euros supplémentaires pour protéger les Ukrainiens (Commission européenne, 8 décembre 2026)",
+          "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur37-million-grants-and-humanitarian-aid-protect-ukrainians-2026-12-08_en"
+        }
+      },
+      {
         "date": "2026-12-07",
         "texte": "La Commission européenne appelle la Russie à fixer une date et à négocier sérieusement ; l'Union accepte désormais de discuter de l'architecture de sécurité européenne avant un cessez-le-feu en Ukraine. Le Kremlin dit ne prévoir aucun nouveau cycle de pourparlers avant le Nouvel An.",
         "source": {
@@ -46,26 +62,10 @@
       },
       {
         "date": "2026-12-06",
-        "texte": "Selon les autorités ukrainiennes, les forces russes mènent 724 frappes en 24 heures sur 57 localités de la région de Zaporijia, faisant cinq morts et 40 blessés. Dans la nuit, 24 personnes, dont quatre enfants, sont blessées dans la ville de Zaporijia, selon le service d'urgence ukrainien.",
-        "source": {
-          "titre": "Cinq morts et 40 blessés dans des frappes russes sur le sud-est de l'Ukraine (Euronews, 6 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
-        }
-      },
-      {
-        "date": "2026-12-06",
         "texte": "Des chasseurs polonais interceptent un avion de reconnaissance russe Il-20 au-dessus de la Baltique, à 20 km au nord-ouest d'Ustka. Selon le ministre polonais de la Défense, il n'a pas violé l'espace aérien polonais mais présentait un danger pour d'autres aéronefs. Quatrième interception depuis le 1er décembre.",
         "source": {
           "titre": "La Pologne intercepte un avion de reconnaissance russe Il-20 au-dessus de la Baltique (Euronews, 6 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
-        }
-      },
-      {
-        "date": "2026-12-05",
-        "texte": "Le 5 décembre, Volodymyr Zelensky indique que la Russie a lancé 123 drones et 25 missiles, faisant au moins quatre morts ; à Zaporijia, une frappe de drone blesse cinq personnes près d'un sapin de Noël. Pour la haute représentante de l'UE, Kaja Kallas, ces attaques pourraient constituer des crimes de guerre.",
-        "source": {
-          "titre": "L'UE juge que les récentes attaques russes contre l'Ukraine pourraient constituer des crimes de guerre (Euronews, 5 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
         }
       },
       {
@@ -122,6 +122,14 @@
     "energie": [
       {
         "date": "2026-12-08",
+        "texte": "QatarEnergy veut acheter 7 à 10 millions de tonnes de gaz naturel liquéfié américain de plus dans les prochains mois, en plus d'environ 7 millions déjà contractés. Deux unités endommagées de Ras Laffan, 17 % de la production qatarie de GNL, ne devraient pas redémarrer avant mi ou fin 2029.",
+        "source": {
+          "titre": "QatarEnergy se tourne vers le GNL américain, la crise d'Ormuz pesant sur les marchés de l'énergie (Euronews, 8 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"
+        }
+      },
+      {
+        "date": "2026-12-08",
         "texte": "Le centre conjoint d'information maritime relève à « élevé » le niveau de menace dans le golfe d'Oman, où au moins cinq pétroliers ont été attaqués du 4 au 6 décembre, et le maintient à « sévère » dans le détroit d'Ormuz. Un méthanier touché par un projectile a pris feu au nord-est de Khasab, selon l'UKMTO.",
         "source": {
           "titre": "L'Iran annonce que quatre pétroliers ont heurté des mines dans le détroit d'Ormuz (Euronews en persan, 8 décembre 2026)",
@@ -134,14 +142,6 @@
         "source": {
           "titre": "Disponibilités carburants : relevé du 6 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
-        }
-      },
-      {
-        "date": "2026-12-05",
-        "texte": "Au Forum de Doha, le ministre qatari de l'Énergie évoque des pertes de « milliards et milliards » de dollars : les perturbations à Ormuz retardent une partie des projets d'extension de gaz naturel liquéfié North Field South et North Field West, faute de matériel. North Field East reste attendu au premier semestre 2027.",
-        "source": {
-          "titre": "Le ministre qatari de l'Énergie voudrait effacer 2026 de sa mémoire, après des « milliards et milliards » de pertes (Euronews, 5 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"
         }
       },
       {
@@ -162,6 +162,14 @@
       }
     ],
     "epidemies": [
+      {
+        "date": "2026-12-08",
+        "texte": "Le Nigeria déclare terminée l'épidémie d'Ebola liée à un unique cas importé de virus Bundibugyo, confirmé le 20 octobre dans le territoire de la capitale fédérale et évacué le 26 : aucune infection secondaire n'a été relevée pendant les 42 jours d'observation, selon l'OMS.",
+        "source": {
+          "titre": "Le Nigeria met fin à l'épidémie d'Ebola après avoir stoppé toute nouvelle transmission (OMS Afrique, 8 décembre 2026)",
+          "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
+        }
+      },
       {
         "date": "2026-12-07",
         "texte": "En Syrie, la polio a paralysé trois enfants non vaccinés à Deir ez-Zor et infecté trois autres personnes, selon l'OMS, qui confirme une transmission dans la population ; Damas a déclaré une urgence sanitaire nationale. Au Liban voisin, la couverture vaccinale reste inférieure aux objectifs nationaux.",
@@ -193,17 +201,17 @@
           "titre": "Infections respiratoires aiguës, bulletin du 2 décembre 2026 (Santé publique France, page en anglais)",
           "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-2-2026"
         }
-      },
-      {
-        "date": "2026-11-27",
-        "texte": "L'OMS publie des recommandations temporaires actualisées : l'épidémie d'Ebola reste une urgence de santé publique de portée internationale, avec plus de 12 000 cas et 5 900 décès en RDC au 24 novembre. Les autres pays doivent repérer les voyageurs exposés sans entraver inutilement les vols.",
-        "source": {
-          "titre": "L'OMS publie des recommandations actualisées pour la riposte à Ebola (OMS, 27 novembre 2026)",
-          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
-        }
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-12-08",
+        "texte": "Selon la Compagnie qatarie de transport de gaz, un objet non identifié a frappé lundi soir le méthanier Umm Slal dans le Golfe, sans blessé parmi l'équipage. Le ministère qatari des Affaires étrangères demande à l'Iran de cesser immédiatement tout acte hostile visant les pays voisins.",
+        "source": {
+          "titre": "L'Iran frappe un méthanier qatari, alors que les pays du Golfe affichent une nouvelle réalité sécuritaire (Euronews, 8 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+        }
+      },
       {
         "date": "2026-12-08",
         "texte": "Selon les Gardiens de la révolution et l'armée iraniennes, quatre pétroliers ont heurté des mines dans le détroit d'Ormuz, sans confirmation officielle selon le centre conjoint d'information maritime. L'UKMTO britannique signale un méthanier en feu, touché par un projectile au large d'Oman, équipage sain et sauf.",
@@ -218,14 +226,6 @@
         "source": {
           "titre": "Le chasseur abattu près d'Ormuz a été visé par erreur par son propre camp, selon l'armée américaine (Euronews, 7 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
-        }
-      },
-      {
-        "date": "2026-12-05",
-        "texte": "Au Forum de Doha, le secrétaire général de l'ONU demande une liberté de navigation totale dans le détroit d'Ormuz, dont les perturbations pèsent sur l'énergie, le commerce et les prix bien au-delà du Golfe. Le Premier ministre qatari dit que la médiation entre Washington et Téhéran a progressé, sans accord à ce stade.",
-        "source": {
-          "titre": "Le Qatar et ses partenaires font « tout ce qu'ils peuvent » pour la paix, à l'ouverture du Forum de Doha (Euronews, 5 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
         }
       },
       {
@@ -289,19 +289,19 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-07",
+        "texte": "Le fabricant sud-coréen de batteries LG Energy Solution, visé le 6 décembre par une cyberattaque, a relancé 7 de ses 15 sites de production, situés en Corée du Sud, aux États-Unis, en Chine et en Pologne ; les autres doivent redémarrer par étapes. Aucune fuite de données personnelles n'est confirmée.",
+        "source": {
+          "titre": "LG Energy Solution relance la production de sept usines après une cyberattaque (Euronews avec l'AFP, 7 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack"
+        }
+      },
+      {
         "date": "2026-12-05",
         "texte": "Au Forum de Doha, la cheffe du renseignement extérieur britannique (MI6), Blaise Metreweli, s'attend en 2027 à des perturbations cyber « complexes et étendues ». Elle attribue à la Russie sabotages, espionnage et cyberattaques en Europe, et demande aux concepteurs d'IA d'accepter des tests indépendants.",
         "source": {
           "titre": "La cheffe du MI6 décrit une nouvelle ère de « non-paix » au Forum de Doha (Euronews, 5 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum"
-        }
-      },
-      {
-        "date": "2026-12-03",
-        "texte": "Les systèmes informatiques internes de la Commission européenne, dont son réseau privé virtuel, restent indisponibles plusieurs heures le 3 décembre au matin pour des milliers d'agents. La Commission attribue la panne à une maintenance du réseau, sans lien avec la campagne de cyberattaques qui la vise depuis octobre.",
-        "source": {
-          "titre": "Des milliers d'agents de la Commission européenne privés de travail par une panne de leurs systèmes internes (Euronews, 3 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/03/thousands-of-eu-commission-officials-unable-to-work-as-internal-system-shuts-down"
         }
       },
       {
@@ -374,42 +374,42 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-08",
-      "texte": "Aucun cessez-le-feu n'est en vue en Ukraine : l'Union européenne appelle la Russie à fixer une date de négociations et accepte désormais de parler de sécurité européenne avant un arrêt des combats, mais le Kremlin ne prévoit pas de nouveau cycle de pourparlers avant le Nouvel An. Les frappes russes se poursuivent sur les villes ukrainiennes, et la Pologne a intercepté le 6 décembre un avion de reconnaissance russe au-dessus de la Baltique, sans violation de son espace aérien. Le score reste à 90.",
+      "date": "2026-12-09",
+      "texte": "Aucun cessez-le-feu n'est en vue en Ukraine et les frappes russes continuent : le 8 décembre, une frappe sur une infrastructure civile près de Vinnytsia a fait au moins trois morts, et onze régions ont été visées dans la nuit, dont des sites énergétiques. L'Union débloque 37 millions d'euros pour protéger les Ukrainiens cet hiver, surtout pour construire des abris. Le Kremlin ne prévoit pas de nouveau cycle de pourparlers avant le Nouvel An. Le score reste à 90.",
       "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, attendu mi-décembre, une date de négociations acceptée par Moscou, et tout incident aux frontières ou dans l'espace aérien de l'Union."
     },
     "climat": {
-      "date": "2026-12-08",
-      "texte": "Le gouvernement a présenté le 7 décembre un plan pour accélérer l'adaptation de la France au changement climatique dès l'été prochain, après une année 2026 la plus chaude jamais enregistrée dans le pays selon Météo-France. Après le froid sec, Météo-France annonce un radoucissement à partir de mercredi, précédé de faibles pluies parfois verglaçantes tôt le matin dans le Nord-Est. Aux Açores, des crues soudaines ont fait 18 blessés légers. Le score ne change pas, en attendant le bilan de Copernicus pour novembre.",
+      "date": "2026-12-09",
+      "texte": "Après plusieurs jours de froid sec, Météo-France annonçait pour ce mercredi matin de faibles pluies, parfois verglaçantes, ou de faibles neiges dans le Nord-Est, de la Lorraine et de l'Alsace à la Franche-Comté, avant un radoucissement par l'ouest. Le gouvernement a présenté le 7 décembre un plan pour accélérer l'adaptation de la France au changement climatique, après une année 2026 la plus chaude jamais enregistrée dans le pays. Le score ne change pas, en attendant le bilan de Copernicus pour novembre.",
       "aSurveiller": "Le bilan de Copernicus pour novembre, les vigilances neige-verglas, vent et pluie-inondation de Météo-France en décembre, et le détail des mesures du plan d'adaptation."
     },
     "energie": {
-      "date": "2026-12-08",
-      "texte": "Le golfe d'Oman et le détroit d'Ormuz restent dangereux pour les navires : le niveau de menace y est relevé, et un méthanier a été touché par un projectile au large d'Oman. Le Brent cotait 98,28 $ le 1er décembre selon l'EIA, pour une moyenne d'environ 96 $ depuis janvier. En France, 4 % des stations-service manquaient d'au moins un carburant le 6 décembre au matin, 9 % dans le Grand Est. Le score du domaine reste à 58.",
-      "aSurveiller": "Les prix du Brent que publiera l'EIA à partir du 9 décembre, la part de stations-service en difficulté et les incidents contre les navires à Ormuz."
+      "date": "2026-12-09",
+      "texte": "Le Golfe et le détroit d'Ormuz restent dangereux pour les navires : un méthanier qatari a été touché lundi soir, sans blessé. QatarEnergy veut acheter 7 à 10 millions de tonnes de gaz naturel liquéfié américain de plus et ne prévoit pas de relancer avant 2029 deux unités endommagées de Ras Laffan, 17 % de sa production. Le Brent reste autour de 96 $ en moyenne depuis janvier, en attendant les prix que l'EIA publie ce mercredi. Le score du domaine reste à 58.",
+      "aSurveiller": "Les prix du Brent publiés par l'EIA à partir du 9 décembre, la part de stations-service en difficulté en France et les incidents contre les navires à Ormuz."
     },
     "epidemies": {
-      "date": "2026-12-08",
-      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC, avec 12 550 cas confirmés et 6 209 décès au 2 décembre selon l'OMS ; l'urgence de santé publique de portée internationale reste en vigueur et l'ECDC juge très faible le risque pour les habitants de l'Union. En Syrie, l'OMS confirme une transmission de la polio, qui a paralysé trois enfants non vaccinés. En France, la grippe et le covid-19 progressent. Le score ne change pas.",
-      "aSurveiller": "Le prochain bulletin de Santé publique France sur la grippe, attendu mercredi, les résultats des essais de vaccins contre Ebola et la prochaine mise à jour de l'ECDC."
+      "date": "2026-12-09",
+      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC, avec 12 550 cas confirmés et 6 209 décès au 2 décembre selon l'OMS, et l'urgence de santé publique de portée internationale reste en vigueur. Le Nigeria a déclaré terminée le 8 décembre l'épidémie liée à son unique cas, importé. L'ECDC juge très faible le risque pour les habitants de l'Union. En France, la grippe et le covid-19 progressent. Le score ne change pas.",
+      "aSurveiller": "Le bulletin de Santé publique France sur la grippe, attendu ce mercredi, les résultats des essais de vaccins contre Ebola et la prochaine mise à jour de l'ECDC."
     },
     "conflits-monde": {
-      "date": "2026-12-08",
-      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : l'Iran affirme que quatre pétroliers ont heurté des mines, sans confirmation officielle, et un méthanier a été touché par un projectile au large d'Oman selon le centre britannique UKMTO. Le vice-président américain affirme que les États-Unis ne sont pas engagés dans des opérations de combat majeures contre l'Iran. Au Soudan, l'ONU demande l'arrêt des hostilités. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "date": "2026-12-09",
+      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : le méthanier touché lundi soir est le qatari Umm Slal, sans blessé, et le Qatar demande à l'Iran de cesser tout acte hostile envers ses voisins. L'Iran affirme par ailleurs que quatre pétroliers ont heurté des mines, sans confirmation officielle. Au Soudan, l'ONU demande l'arrêt des hostilités. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
       "aSurveiller": "Les incidents contre les navires à Ormuz et dans le golfe d'Oman, toute reprise de la médiation entre Washington et Téhéran, et l'accès humanitaire au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-08",
-      "texte": "La centrale de Zaporijia, la plus grande d'Europe, a retrouvé le 5 décembre son alimentation électrique externe, après onze jours sur ses groupes électrogènes de secours, grâce à un cessez-le-feu local négocié par l'AIEA pour réparer une ligne. En Russie, l'explosion du 4 décembre sur un site du centre de Sarov n'a pas menacé la population selon le centre. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "date": "2026-12-09",
+      "texte": "Aucun fait nouveau depuis le 5 décembre, quand la centrale de Zaporijia, la plus grande d'Europe, a retrouvé son alimentation électrique externe après onze jours sur ses groupes électrogènes de secours, grâce à un cessez-le-feu local négocié par l'AIEA. Cette alimentation, que l'AIEA jugeait début décembre « extrêmement peu fiable », reste à surveiller. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
       "aSurveiller": "La tenue de l'alimentation électrique de Zaporijia, une confirmation ou un démenti du satellite russe, le retour des inspecteurs de l'AIEA en Iran et toute reprise d'échanges sur le contrôle des armes."
     },
     "cyberattaques": {
-      "date": "2026-12-08",
-      "texte": "La menace reste élevée et touche désormais des équipements bien réels autant que des données. Au Forum de Doha, la cheffe du renseignement extérieur britannique s'attend à des perturbations cyber « complexes et étendues » en 2027, et le Canada enquête sur une intrusion qui semble s'appuyer sur l'intelligence artificielle. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025, en attendant son Panorama 2026, début 2027.",
-      "aSurveiller": "Les conclusions de l'enquête sur l'intrusion au Canada, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-09",
+      "texte": "La menace reste élevée et vise des équipements bien réels autant que des données. Le fabricant sud-coréen de batteries LG Energy Solution, qui produit aussi en Pologne, a relancé 7 de ses 15 sites après une cyberattaque le 6 décembre, sans fuite de données personnelles confirmée. Au Forum de Doha, la cheffe du renseignement extérieur britannique s'attend à des perturbations cyber « complexes et étendues » en 2027. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
+      "aSurveiller": "Le redémarrage des autres sites de LG Energy Solution, toute attaque contre un service essentiel en France, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. Au Royaume-Uni, la police antiterroriste enquête sur un colis suspect envoyé à une caserne de l'Oxfordshire, sans blessé. En France, le plan Vigipirate reste au stade « vigilance renforcée » à l'approche des fêtes, après l'hommage national du 4 décembre aux victimes de l'attentat raciste de Trappes : le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
@@ -781,6 +781,20 @@
     },
     {
       "date": "2026-12-08",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.79,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-09",
       "global": 65.72,
       "dimensions": {
         "guerre-europe": 89.52,

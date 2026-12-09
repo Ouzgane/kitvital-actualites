@@ -1,6 +1,44 @@
 {
-  "maj": "2026-12-08T05:15:57Z",
+  "maj": "2026-12-09T05:17:59Z",
   "entrees": [
+    {
+      "date": "2026-12-08",
+      "theme": "sante",
+      "portee": "Nigeria",
+      "autorite": "Organisation mondiale de la santé (OMS), bureau régional de l'Afrique",
+      "titre": "Le Nigeria met fin à l'épidémie d'Ebola après avoir stoppé toute nouvelle transmission",
+      "resume": "Page en anglais, titre traduit. Le Nigeria déclare terminée le 8 décembre l'épidémie due à un cas importé de virus Bundibugyo, confirmé le 20 octobre : aucune infection secondaire après 42 jours d'observation.",
+      "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "meteo",
+      "portee": "Royaume-Uni (Angleterre)",
+      "autorite": "Agence de l'environnement (Environment Agency, Angleterre)",
+      "titre": "Une nouvelle stratégie contre les inondations et le recul du littoral pour placer les populations au cœur des plans climat",
+      "resume": "Page en anglais, titre traduit. Environ 6,2 millions de biens sont exposés aux inondations et au recul du littoral en Angleterre, jusqu'à 8 millions, un sur quatre, vers le milieu du siècle ; consultation jusqu'au 12 janvier 2027.",
+      "url": "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
+      "guide": "inondation"
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "conflit",
+      "portee": "Union européenne",
+      "autorite": "Commission européenne (protection civile et aide humanitaire, DG ECHO)",
+      "titre": "L'Union débloque 37 millions d'euros supplémentaires en subventions et en aide humanitaire pour protéger les Ukrainiens",
+      "resume": "Page en anglais, titre traduit. 12 millions d'euros d'aide humanitaire pour l'hiver (kits, repas chauds, réseaux d'eau, abris scolaires) et 25 millions pour construire des abris dans des écoles, hôpitaux et bâtiments publics en Ukraine.",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur37-million-grants-and-humanitarian-aid-protect-ukrainians-2026-12-08_en"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-08",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Trois morts et 13 blessés dans une frappe russe sur le centre de l'Ukraine",
+      "resume": "Page en anglais, titre traduit. Une frappe russe sur une infrastructure civile près de Vinnytsia fait au moins 3 morts et 13 blessés, selon les autorités régionales ; 11 régions visées dans la nuit, dont des sites énergétiques.",
+      "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-08",
@@ -504,16 +542,6 @@
       "url": "https://www.euronews.com/2026/11/25/russian-strikes-kill-seven-in-ukraine-as-kyiv-hits-three-refineries"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-25",
-      "theme": "conflit",
-      "portee": "Iran",
-      "autorite": "Euronews",
-      "titre": "Les États-Unis demandent à leurs ressortissants de quitter l'Iran et avertissent que les hostilités pourraient s'intensifier rapidement",
-      "resume": "Page en anglais, titre traduit. Une alerte de l'ambassade virtuelle des États-Unis en Iran, publiée mercredi, demande aux Américains de quitter le pays immédiatement et de se préparer à des annulations de vols et fermetures d'espace aérien.",
-      "url": "https://www.euronews.com/2026/11/25/us-tells-citizens-to-leave-iran-warns-hostilities-could-escalate-fast"
-    },
-    {
       "date": "2026-11-24",
       "theme": "penurie",
       "portee": "Suisse",
@@ -829,35 +857,6 @@
       "titre": "Semaine de la préparation individuelle 2026 : où trouver l'information quand le réseau est coupé ?",
       "resume": "Page en norvégien, titre traduit. Pour la semaine nationale de préparation, les communes sont invitées à ouvrir des points d'information, et chacun à garder une radio à piles, à manivelle ou solaire.",
       "url": "https://www.statsforvalteren.no/nb/nordland/nyheter/2026/10/egenberedskapsuka-2026/"
-    },
-    {
-      "date": "2026-10-24",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Retour sur la tempête Austen du 22 au 23 octobre 2026",
-      "resume": "Météo-France publie le bilan de la tempête Austen : rafale maximale de 161 km/h au sémaphore de la pointe du Raz, 135 km/h à Saint-Cast-le-Guildo, 122 km/h dans les terres à Saint-Ségal.",
-      "url": "https://meteofrance.com/actualites/retour-sur-la-tempete-austen-du-22-au-23-octobre-2026",
-      "guide": "tempete"
-    },
-    {
-      "date": "2026-10-23",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Tempête Austen, vents violents et pluies sur le nord du pays",
-      "resume": "Météo-France annonce des rafales de 80 à 90 km/h sur le nord-ouest, jusqu'à 120 à 130 km/h sur les côtes de la Manche, et rappelle les consignes de vigilance orange vent : limiter les déplacements, ne pas monter sur les toits.",
-      "url": "https://meteofrance.com/actualites/tempete-austen-vents-violents-ce-vendredi-sur-le-nord-ouest-du-pays",
-      "guide": "tempete"
-    },
-    {
-      "date": "2026-10-23",
-      "theme": "preparation",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (protection civile, DG ECHO)",
-      "titre": "Le mécanisme de protection civile de l'Union européenne a 25 ans",
-      "resume": "Page en anglais, titre traduit. La Commission rappelle que le mécanisme européen de protection civile a été activé plus de 900 fois depuis 2001.",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-civil-protection-mechanism-turns-25-2026-10-23_en"
     }
   ]
 }
