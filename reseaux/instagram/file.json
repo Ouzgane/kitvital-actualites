@@ -214,8 +214,11 @@
    "signes": 834,
    "note": "Chiffre du mois : indice du coût du kit 72 h, relevé du 1er décembre 2026 (pare-72h, PR n° 40, en ligne depuis le 1er décembre). Préparé le 1er décembre à la demande du porteur ; contenu et générateur dans generateur-visuels-reseaux.md. Page annoncée : /indice-cout-kit-72h (depuis /liens : « Préparer son kit 72 h », rubrique « Combien ça coûte »).",
    "lot": 2,
-   "statut": "valide",
-   "valide_le": "2026-12-01"
+   "statut": "publie",
+   "valide_le": "2026-12-01",
+   "publie_le": "2026-12-09T12:17:25+01:00",
+   "lien": "https://www.instagram.com/p/Dguc8YkiAxD/",
+   "media_id": "17893108254476638"
   },
   {
    "date": "2026-12-10",
