@@ -1,6 +1,73 @@
 {
-  "maj": "2026-12-09T05:17:59Z",
+  "maj": "2026-12-10T05:11:22Z",
   "entrees": [
+    {
+      "date": "2026-12-10",
+      "theme": "preparation",
+      "portee": "Union européenne",
+      "autorite": "Conseil de l'Union européenne",
+      "titre": "Paquet sur la monnaie unique : le Conseil et le Parlement concluent un accord sur l'euro numérique et la protection des espèces",
+      "resume": "Page en anglais, titre traduit. Accord provisoire : les commerces devront accepter billets et pièces en euros, sauf exceptions, et chaque État prévoir un plan de résilience en cas de panne grave et étendue des paiements électroniques.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+      "guide": "dossier-papiers-argent"
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : temps frais et gris, risque de phénomènes glissants ce mercredi",
+      "resume": "Neige puis pluies verglaçantes mercredi matin de la Lorraine à l'Alsace, première vigilance neige-verglas de la saison ; radoucissement jeudi, températures au-dessus des normales et temps perturbé jusqu'au milieu de la semaine suivante.",
+      "url": "https://meteofrance.com/actualites/meteo-temps-frais-et-gris-risque-de-phenomenes-glissants-ce-mercredi",
+      "guide": "vague-de-froid"
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "sante",
+      "portee": "France",
+      "autorite": "Santé publique France",
+      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 9 décembre 2026.",
+      "resume": "Page en anglais, titre traduit. La grippe progresse dans toutes les classes d'âge et huit régions de métropole sont en épidémie ; la bronchiolite est en épidémie dans trois régions ; tous les indicateurs du covid-19 augmentent.",
+      "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-9-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "sante",
+      "portee": "République démocratique du Congo",
+      "autorite": "Organisation mondiale de la santé (OMS), bureau régional de l'Afrique",
+      "titre": "L'essai d'un vaccin contre Ebola renforce la riposte à l'épidémie en République démocratique du Congo",
+      "resume": "Page en anglais, titre traduit. 12 800 cas confirmés et près de 6 400 décès en RDC au 6 décembre ; l'essai Tumaini teste le vaccin candidat ChAdOx1 BDBV, rejoint le 7 décembre par un second candidat, à ARN messager.",
+      "url": "https://afro.who.int/countries/democratic-republic-of-congo/news/ebola-vaccine-trial-bolsters-democratic-republic-congo-outbreak-response"
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "infrastructures",
+      "portee": "Royaume-Uni",
+      "autorite": "Gouvernement britannique (Cabinet Office)",
+      "titre": "Le ministre de la Sécurité lance un appel à l'action face à une « prise de conscience nationale » sur la cybersécurité, avec le plan national d'action cyber",
+      "resume": "Page en anglais, titre traduit. Plus de 40 mesures, dont l'interdiction de payer une rançon dans le secteur public et les infrastructures critiques, et le signalement obligatoire des rançongiciels par les moyennes et grandes entreprises.",
+      "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-09",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews (avec AP)",
+      "titre": "Quatre morts lors de frappes russes « massives » de nuit sur deux régions ukrainiennes",
+      "resume": "Page en anglais, titre traduit. Au moins 4 morts et 41 blessés dans les régions de Zaporijia et de Kyiv ; Moscou dit avoir visé des sites liés à l'armée, dont une aciérie, et le maire de Brovary signale des sites industriels endommagés.",
+      "url": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-09",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Haut-Commissariat des Nations unies aux droits de l'homme (HCDH)",
+      "titre": "En Ukraine, les dommages aux civils au plus haut depuis 2022, selon un nouveau rapport de l'ONU sur les droits de l'homme",
+      "resume": "Page en anglais, titre traduit. Du 1er juin au 30 novembre 2026, au moins 2 087 civils tués et 12 390 blessés vérifiés en territoire contrôlé par le gouvernement ukrainien, 76 % de plus qu'à la même période de 2025.",
+      "url": "https://ukraine.ohchr.org/en/In-Ukraine-Civilian-Harm-Highest-since-2022-New-UN-Human-Rights-Report-Finds"
+    },
     {
       "date": "2026-12-08",
       "theme": "sante",
@@ -504,16 +571,6 @@
       "url": "https://www.euronews.com/2026/11/26/new-danish-data-breach-hits-11000-despite-security-upgrades"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-26",
-      "theme": "conflit",
-      "portee": "Moyen-Orient",
-      "autorite": "Euronews (édition en persan)",
-      "titre": "Explosion d'un « projectile non identifié » près d'un pétrolier à l'ouest de Dubaï, au moment où s'intensifient les attaques houthies et saoudiennes",
-      "resume": "Page en persan, titre traduit. Selon l'UKMTO, l'équipage est sain et sauf, sans dégât signalé ; les Houthis disent avoir visé Riyad et la raffinerie de Ras Tanura, l'Arabie saoudite dit avoir intercepté deux missiles visant la capitale.",
-      "url": "https://parsi.euronews.com/2026/11/26/unknown-projectile-explosion-near-tanker-west-dubai-houthi-saudi-attacks"
-    },
-    {
       "date": "2026-11-25",
       "theme": "sante",
       "portee": "Monde",
@@ -530,16 +587,6 @@
       "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 25 novembre 2026.",
       "resume": "Page en anglais, titre traduit. La grippe progresse et la plupart des régions de métropole sont en phase pré-épidémique ; la bronchiolite est en épidémie en Île-de-France ; le covid-19 augmente, avec un impact limité sur les soins.",
       "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-november-25-2026"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-25",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Les frappes russes tuent sept personnes en Ukraine, Kyiv frappe trois raffineries",
-      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, une attaque russe de drones a tué au moins 7 personnes dans six régions et touché un site gazier et une centrale thermique ; Kyiv dit avoir frappé trois raffineries russes.",
-      "url": "https://www.euronews.com/2026/11/25/russian-strikes-kill-seven-in-ukraine-as-kyiv-hits-three-refineries"
     },
     {
       "date": "2026-11-24",
@@ -810,53 +857,6 @@
       "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 4 novembre 2026",
       "resume": "Santé publique France indique une faible circulation de la grippe, du VRS et du covid-19 : indicateurs au niveau de base, sauf la Martinique en épidémie de bronchiolite et l'Île-de-France en phase pré-épidémique.",
       "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-4-novembre-2026"
-    },
-    {
-      "date": "2026-11-03",
-      "theme": "preparation",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (protection civile, DG ECHO)",
-      "titre": "La Commission prend de nouvelles mesures pour préparer les Européens à des risques de crise croissants",
-      "resume": "Page en anglais, titre traduit. La Commission publie des lignes directrices non contraignantes pour aider chacun à tenir seul les trois premiers jours d'une crise, et propose une Journée de la préparation chaque 23 octobre dès 2027.",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-takes-new-steps-prepare-europeans-growing-crisis-risks-2026-11-03_en",
-      "guide": "kit-urgence-72h"
-    },
-    {
-      "date": "2026-10-30",
-      "theme": "preparation",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (protection civile, DG ECHO)",
-      "titre": "Les Européens soutiennent massivement une coopération européenne renforcée en matière de protection civile, selon un nouvel Eurobaromètre",
-      "resume": "Page en anglais, titre traduit. Selon l'Eurobaromètre publié par la Commission, 94 % des Européens estiment que les États membres doivent s'entraider lors d'une catastrophe.",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/europeans-overwhelmingly-support-stronger-eu-civil-protection-cooperation-new-eurobarometer-shows-2026-10-30_en"
-    },
-    {
-      "date": "2026-10-29",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Ministère de la Transition écologique",
-      "titre": "Prix du carburant : un soutien renforcé pour les entreprises de travaux forestiers",
-      "resume": "Le ministère rappelle la mise sur le marché de 10 millions de barils de gazole des stocks stratégiques de l'État, annoncée le 7 octobre, et une aide de 15 centimes par litre de gazole non routier aux entreprises forestières.",
-      "url": "https://www.ecologie.gouv.fr/actualites/prix-du-carburant-soutien-renforce-entreprises-travaux-forestiers"
-    },
-    {
-      "date": "2026-10-28",
-      "theme": "preparation",
-      "portee": "Suisse",
-      "autorite": "Conseil fédéral suisse (Office fédéral de la protection de la population)",
-      "titre": "Transmission moderne de l'alarme à la population : adoption du message par le Conseil fédéral",
-      "resume": "Le Conseil fédéral veut moderniser l'alerte (application Alertswiss, alerte par diffusion cellulaire sur les mobiles, sirènes confiées aux cantons) et demande au Parlement un crédit de 165,4 millions de francs.",
-      "url": "https://www.admin.ch/fr/newnsb/9WlL9j-84f1I",
-      "guide": "etre-alerte"
-    },
-    {
-      "date": "2026-10-26",
-      "theme": "preparation",
-      "portee": "Norvège",
-      "autorite": "Statsforvalteren i Nordland (représentation régionale de l'État norvégien)",
-      "titre": "Semaine de la préparation individuelle 2026 : où trouver l'information quand le réseau est coupé ?",
-      "resume": "Page en norvégien, titre traduit. Pour la semaine nationale de préparation, les communes sont invitées à ouvrir des points d'information, et chacun à garder une radio à piles, à manivelle ou solaire.",
-      "url": "https://www.statsforvalteren.no/nb/nordland/nyheter/2026/10/egenberedskapsuka-2026/"
     }
   ]
 }
