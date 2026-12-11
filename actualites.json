@@ -1,6 +1,35 @@
 {
-  "maj": "2026-12-10T05:11:22Z",
+  "maj": "2026-12-11T05:07:58Z",
   "entrees": [
+    {
+      "date": "2026-12-10",
+      "theme": "penurie",
+      "portee": "Union européenne",
+      "autorite": "Conseil de l'Union européenne",
+      "titre": "Règlement sur le méthane : le Conseil donne son feu vert à des règles d'importation actualisées pour préserver la sécurité d'approvisionnement",
+      "resume": "Page en anglais, titre traduit. Accord final du Conseil : certaines règles sur le méthane visant les importations de pétrole brut, de gaz naturel et de charbon sont reportées de deux ans ; entrée en vigueur avant la fin de l'année.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-10",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Ukraine : une femme retrouvée morte sous les décombres d'un centre commercial de Tchernihiv",
+      "resume": "Page en anglais, titre traduit. Une frappe russe a détruit un centre commercial de Tchernihiv : une femme retrouvée morte après plus de quatre heures de recherches, au moins 33 blessés dans la ville selon les autorités locales.",
+      "url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-10",
+      "theme": "infrastructures",
+      "portee": "Europe",
+      "autorite": "Euronews (avec l'AFP)",
+      "titre": "Nestlé enquête sur une fuite de données, les pirates réclament une rançon de 80 millions de dollars en cryptomonnaie",
+      "resume": "Page en anglais, titre traduit. Nestlé confirme que des tiers non autorisés ont eu accès à des données de salariés, de consommateurs et de partenaires ; le groupe dit que ses activités ne sont pas touchées et ne commente pas la rançon.",
+      "url": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto"
+    },
     {
       "date": "2026-12-10",
       "theme": "preparation",
@@ -71,6 +100,15 @@
     {
       "date": "2026-12-08",
       "theme": "sante",
+      "portee": "Union européenne",
+      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
+      "titre": "Point sur la grippe aviaire, septembre à novembre 2026",
+      "resume": "Page en anglais, titre traduit. 419 détections de grippe aviaire A(H5) chez des oiseaux dans 27 pays européens du 29 août au 20 novembre ; risque faible pour la population générale de l'Union, faible à modéré pour les personnes exposées.",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026"
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "sante",
       "portee": "Nigeria",
       "autorite": "Organisation mondiale de la santé (OMS), bureau régional de l'Afrique",
       "titre": "Le Nigeria met fin à l'épidémie d'Ebola après avoir stoppé toute nouvelle transmission",
@@ -115,6 +153,16 @@
       "titre": "L'Iran annonce que quatre pétroliers ont heurté des mines dans le détroit d'Ormuz ; Vance : nous ne sommes pas dans une phase d'opérations de combat majeures",
       "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution et l'armée iraniennes, quatre pétroliers ont heurté des mines ; aucune autorité ne l'a confirmé. L'UKMTO signale un méthanier en feu, touché par un projectile.",
       "url": "https://parsi.euronews.com/2026/12/08/iran-four-oil-tankers-hit-mines-strait-of-hormuz-vance-not-in-major-combat-operations"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "preparation",
+      "portee": "France",
+      "autorite": "Gouvernement (info.gouv.fr), entretien avec le directeur général de la Sécurité civile et de la gestion des crises",
+      "titre": "Sécurité civile : comment mieux se préparer aux crises ?",
+      "resume": "Le directeur général de la Sécurité civile invite chacun à connaître les risques de sa commune sur Géorisques, à avoir un kit pour tenir 72 heures et à suivre les consignes de FR-Alert, déjà déclenché plus de 170 fois.",
+      "url": "https://www.info.gouv.fr/actualite/il-faut-renforcer-notre-resilience-face-aux-crises",
+      "guide": "kit-urgence-72h"
     },
     {
       "date": "2026-12-07",
@@ -551,26 +599,6 @@
       "url": "https://www.euronews.com/2026/11/26/civilian-flights-diverted-as-kuwait-army-intercepts-iranian-drone-attack"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-26",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews (édition en russe)",
-      "titre": "Morts et blessés sous les frappes russes sur Kharkiv, Kyiv et la région de Donetsk",
-      "resume": "Page en russe, titre traduit. Selon Euronews, une frappe russe a tué 2 personnes dans un immeuble de Kharkiv le 26 novembre au matin et une frappe de missile a blessé 7 personnes à Kyiv ; 1 mort et 3 blessés dans la région de Donetsk.",
-      "url": "https://ru.euronews.com/2026/11/26/ru-killed-and-injured-in-russian-attacks-on-kharkiv-kyiv-and-the-donetsk-region"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-26",
-      "theme": "infrastructures",
-      "portee": "Danemark",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Nouvelle fuite de données au Danemark : 11 000 personnes touchées malgré le renforcement de la sécurité",
-      "resume": "Page en anglais, titre traduit. Le ministère danois du Numérique indique que des tiers non autorisés ont consulté les données du registre national (CPR) de 11 000 personnes ; l'accès a été stoppé par un nouveau système de surveillance.",
-      "url": "https://www.euronews.com/2026/11/26/new-danish-data-breach-hits-11000-despite-security-upgrades"
-    },
-    {
       "date": "2026-11-25",
       "theme": "sante",
       "portee": "Monde",
@@ -829,34 +857,6 @@
       "titre": "Allocution d'ouverture du directeur général de l'OMS au point d'information des États membres sur l'épidémie d'Ebola en République démocratique du Congo",
       "resume": "Page en anglais, titre traduit. L'OMS compte près de 11 000 cas confirmés et plus de 5 300 décès en RDC, dans huit provinces ; l'épidémie reste une urgence de santé publique de portée internationale.",
       "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026"
-    },
-    {
-      "date": "2026-11-10",
-      "theme": "preparation",
-      "portee": "Belgique",
-      "autorite": "Centre de crise National (Belgique)",
-      "titre": "\"Prêts. Ensemble\" : comment se mettre à l'abri pendant une situation d'urgence",
-      "resume": "Le Centre de crise consacre les prochaines semaines à la mise à l'abri : rester à l'intérieur jusqu'à l'avis des autorités, fermer portes et fenêtres, couper la ventilation reliée à l'air extérieur, s'installer dans une pièce centrale.",
-      "url": "https://centredecrise.be/fr/newsroom/prets-ensemble-comment-se-mettre-labri-pendant-une-situation-durgence",
-      "guide": "etre-alerte"
-    },
-    {
-      "date": "2026-11-10",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Service-Public.fr (Direction de l'information légale et administrative)",
-      "titre": "Le prix repère de vente de gaz va augmenter de 5,8 % en décembre",
-      "resume": "Le prix repère de vente de gaz augmentera en moyenne de 5,8 % TTC au 1er décembre 2026, à 206,26 € TTC le mégawattheure ; les ménages qui ont une offre à prix fixe ne sont pas concernés.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17956"
-    },
-    {
-      "date": "2026-11-04",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 4 novembre 2026",
-      "resume": "Santé publique France indique une faible circulation de la grippe, du VRS et du covid-19 : indicateurs au niveau de base, sauf la Martinique en épidémie de bronchiolite et l'Île-de-France en phase pré-épidémique.",
-      "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-4-novembre-2026"
     }
   ]
 }

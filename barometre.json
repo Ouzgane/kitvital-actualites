@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-10T05:14:01Z",
-  "releve": "2026-12-10",
+  "maj": "2026-12-11T05:09:17Z",
+  "releve": "2026-12-11",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -32,40 +32,40 @@
   "contexte": {
     "energie": "Guerre en Iran et détroit d'Ormuz bloqué : baril autour de 96 $ en moyenne depuis janvier, stocks de gaz au plus bas depuis plus de dix ans.",
     "guerre-europe": "Négociations sans cessez-le-feu. De janvier à octobre, 2 957 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025. Le 20 novembre, des missiles russes entrent dans l'espace aérien polonais.",
-    "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne, octobre le plus chaud jamais mesuré. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat."
+    "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne. Novembre est le premier mois au-dessus de +2 °C selon Copernicus. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat."
   },
   "actus": {
     "guerre-europe": [
+      {
+        "date": "2026-12-10",
+        "texte": "À sa conférence de presse annuelle, Vladimir Poutine affirme que la guerre ne prendra fin qu'avec la prise complète du Donbass et promet de renforcer les forces russes à Kaliningrad. Les pourparlers menés sous médiation américaine sont au point mort.",
+        "source": {
+          "titre": "Poutine : la guerre en Ukraine ne prendra fin qu'avec la prise du Donbass (ABC News, 10 décembre 2026)",
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "texte": "Citant le renseignement militaire ukrainien, Volodymyr Zelensky affirme que la Russie prépare de nouvelles opérations de déstabilisation en Europe et veut porter ses forces à Kaliningrad d'environ 3 000 à plus de 40 000 militaires. Ces affirmations n'ont pas pu être vérifiées de façon indépendante.",
+        "source": {
+          "titre": "Zelensky : la Russie prépare de nouvelles perturbations en Europe et renforce ses forces à Kaliningrad (ABC News, AP, 10 décembre 2026)",
+          "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "texte": "Une frappe russe détruit un centre commercial de Tchernihiv, dans le nord de l'Ukraine : une femme est retrouvée morte sous les décombres après plus de quatre heures de recherches, et au moins 33 personnes sont blessées dans les attaques sur la ville, selon les autorités locales.",
+        "source": {
+          "titre": "Ukraine : une femme retrouvée morte sous les décombres d'un centre commercial de Tchernihiv (Euronews, 10 décembre 2026)",
+          "url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
+        }
+      },
       {
         "date": "2026-12-09",
         "texte": "Selon un rapport du Haut-Commissariat de l'ONU aux droits de l'homme, au moins 2 087 civils ont été tués et 12 390 blessés du 1er juin au 30 novembre 2026 en territoire contrôlé par le gouvernement ukrainien, 76 % de plus qu'un an plus tôt. Seuls les premiers mois de l'invasion de 2022 avaient été plus meurtriers.",
         "source": {
           "titre": "En Ukraine, les dommages aux civils au plus haut depuis 2022, selon un nouveau rapport de l'ONU (HCDH, 9 décembre 2026)",
           "url": "https://ukraine.ohchr.org/en/In-Ukraine-Civilian-Harm-Highest-since-2022-New-UN-Human-Rights-Report-Finds"
-        }
-      },
-      {
-        "date": "2026-12-09",
-        "texte": "Des frappes russes de nuit sur les régions de Zaporijia et de Kyiv font au moins quatre morts et 41 blessés. Moscou dit avoir visé des sites liés à l'armée ; le maire de Brovary, près de Kyiv, signale des sites industriels endommagés, sans blessé.",
-        "source": {
-          "titre": "Quatre morts lors de frappes russes « massives » de nuit sur deux régions ukrainiennes (Euronews, 9 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
-        }
-      },
-      {
-        "date": "2026-12-09",
-        "texte": "Vladimir Poutine affirme que Moscou entend prendre toute la région de Zaporijia, alors que Washington pousse à des pourparlers de paix. Le directeur de la CIA juge peu probable que Moscou envisage sérieusement un règlement négocié avant le printemps 2027.",
-        "source": {
-          "titre": "La Russie promet de prendre toute la région de Zaporijia, les États-Unis poussent aux pourparlers (Euronews, 9 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks"
-        }
-      },
-      {
-        "date": "2026-12-08",
-        "texte": "La Commission européenne débloque 37 millions d'euros pour protéger les Ukrainiens cet hiver : 12 millions d'aide humanitaire (kits d'hiver, repas chauds, réseaux d'eau, abris dans les écoles) et 25 millions de subventions pour construire des abris dans des écoles, des hôpitaux et des bâtiments publics.",
-        "source": {
-          "titre": "L'Union débloque 37 millions d'euros supplémentaires pour protéger les Ukrainiens (Commission européenne, 8 décembre 2026)",
-          "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur37-million-grants-and-humanitarian-aid-protect-ukrainians-2026-12-08_en"
         }
       },
       {
@@ -78,6 +78,14 @@
       }
     ],
     "climat": [
+      {
+        "date": "2026-12-09",
+        "texte": "Copernicus : novembre 2026 est le premier mois jamais mesuré à plus de 2 °C au-dessus de l'époque préindustrielle, à +2,05 °C. Sur les onze premiers mois, 2026 est la deuxième année la plus chaude, et elle dépassera presque certainement +1,5 °C.",
+        "source": {
+          "titre": "Copernicus : novembre 2026, premier mois au-dessus de +2 °C par rapport à l'époque préindustrielle (9 décembre 2026)",
+          "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+        }
+      },
       {
         "date": "2026-12-09",
         "texte": "Météo-France relève mercredi matin de faibles chutes de neige puis des pluies verglaçantes dans le Nord-Est, de la Lorraine à l'Alsace, qui ont justifié la première vigilance neige-verglas de la saison, avant un net radoucissement : jeudi, les températures repassent au-dessus des normales presque partout.",
@@ -109,23 +117,23 @@
           "titre": "Bilan climatique de l'année 2026, année la plus chaude jamais enregistrée en France (Météo-France, 3 décembre 2026)",
           "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
         }
-      },
-      {
-        "date": "2026-11-06",
-        "texte": "Copernicus : octobre 2026 est le mois d'octobre le plus chaud jamais mesuré, à 1,75 °C au-dessus de l'époque préindustrielle. 2026 sera très probablement la première année au-dessus de 1,5 °C.",
-        "source": {
-          "titre": "Octobre 2026, le plus chaud jamais mesuré ; 2026 au-dessus de 1,5 °C (Copernicus)",
-          "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc"
-        }
       }
     ],
     "energie": [
       {
-        "date": "2026-12-09",
-        "texte": "Le 9 décembre à 7 h, environ 4 % des stations-service de France manquent d'au moins un carburant. Les parts les plus élevées sont relevées dans le Grand Est (9 %), en Île-de-France et dans les Pays de la Loire (6 %), puis en Bourgogne-Franche-Comté (5 %).",
+        "date": "2026-12-10",
+        "texte": "Le 10 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; environ 3 % manquent d'au moins un carburant, avec les parts les plus élevées dans le Grand Est (8 %), puis en Île-de-France, dans les Hauts-de-France, le Centre-Val de Loire et les Pays de la Loire (4 %).",
         "source": {
-          "titre": "Disponibilités carburants : relevé du 9 décembre 2026 à 7 h (prix-carburants.gouv.fr)",
+          "titre": "Disponibilité des carburants dans les stations-service, 10 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "texte": "Le Conseil de l'Union adopte définitivement le report de deux ans de certaines règles sur le méthane applicables aux importations de pétrole brut, de gaz naturel et de charbon, pour préserver la sécurité d'approvisionnement. Le texte entrera en vigueur avant la fin de l'année.",
+        "source": {
+          "titre": "Règlement sur le méthane : feu vert du Conseil à des règles d'importation actualisées pour la sécurité d'approvisionnement (Conseil de l'UE, 10 décembre 2026)",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
         }
       },
       {
@@ -142,14 +150,6 @@
         "source": {
           "titre": "Prix quotidiens du Brent, du 2 janvier au 8 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-        }
-      },
-      {
-        "date": "2026-12-08",
-        "texte": "QatarEnergy veut acheter 7 à 10 millions de tonnes de gaz naturel liquéfié américain de plus dans les prochains mois, en plus d'environ 7 millions déjà contractés. Deux unités endommagées de Ras Laffan, 17 % de la production qatarie de GNL, ne devraient pas redémarrer avant mi ou fin 2029.",
-        "source": {
-          "titre": "QatarEnergy se tourne vers le GNL américain, la crise d'Ormuz pesant sur les marchés de l'énergie (Euronews, 8 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"
         }
       },
       {
@@ -188,22 +188,38 @@
       },
       {
         "date": "2026-12-08",
+        "texte": "Selon l'ECDC, 419 détections de grippe aviaire A(H5) ont été signalées chez des oiseaux dans 27 pays européens du 29 août au 20 novembre. Dans le monde, 16 infections humaines ont été rapportées, toutes hors d'Europe ; le risque reste faible pour la population générale de l'Union.",
+        "source": {
+          "titre": "Point sur la grippe aviaire, septembre à novembre 2026 (ECDC, 8 décembre 2026)",
+          "url": "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026"
+        }
+      },
+      {
+        "date": "2026-12-08",
         "texte": "Le Nigeria déclare terminée l'épidémie d'Ebola liée à un unique cas importé de virus Bundibugyo, confirmé le 20 octobre dans le territoire de la capitale fédérale et évacué le 26 : aucune infection secondaire n'a été relevée pendant les 42 jours d'observation, selon l'OMS.",
         "source": {
           "titre": "Le Nigeria met fin à l'épidémie d'Ebola après avoir stoppé toute nouvelle transmission (OMS Afrique, 8 décembre 2026)",
           "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
         }
-      },
-      {
-        "date": "2026-12-04",
-        "texte": "Selon l'ECDC, la RDC compte 12 484 cas confirmés d'Ebola, dont 6 162 décès, au 2 décembre. L'épidémie est terminée en Ouganda (20 cas) ; 9 cas ont été signalés au Kenya et 1 au Nigeria. Le risque d'infection reste jugé très faible pour les habitants de l'Union.",
-        "source": {
-          "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026, mise à jour du 4 décembre (ECDC)",
-          "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
-        }
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-12-10",
+        "texte": "Selon les médias houthis, la coalition menée par l'Arabie saoudite frappe Sanaa, le port de Hodeïda et les provinces de Taëz et de Dhamar, au lendemain de l'attaque contre un gratte-ciel de Riyad. Les deux camps échangent des tirs presque chaque jour depuis la rupture de la trêve, en juillet.",
+        "source": {
+          "titre": "Yémen : la coalition menée par l'Arabie saoudite lance des frappes étendues (Euronews, 10 décembre 2026)",
+          "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "texte": "Une attaque aérienne revendiquée par les Houthis du Yémen touche la Kingdom Tower de Riyad, deuxième gratte-ciel de la capitale saoudienne visé en moins d'une semaine : au moins 13 blessés, selon les autorités et le propriétaire de l'immeuble.",
+        "source": {
+          "titre": "Les Houthis frappent un deuxième gratte-ciel de la capitale saoudienne (ABC News, AP, 9 décembre 2026)",
+          "url": "https://abcnews.com/Business/wireStory/yemens-iran-backed-houthi-rebels-strike-skyscraper-saudi-138784670"
+        }
+      },
       {
         "date": "2026-12-08",
         "texte": "Selon la Compagnie qatarie de transport de gaz, un objet non identifié a frappé lundi soir le méthanier Umm Slal dans le Golfe, sans blessé parmi l'équipage. Le ministère qatari des Affaires étrangères demande à l'Iran de cesser immédiatement tout acte hostile visant les pays voisins.",
@@ -213,27 +229,11 @@
         }
       },
       {
-        "date": "2026-12-08",
-        "texte": "Selon les Gardiens de la révolution et l'armée iraniennes, quatre pétroliers ont heurté des mines dans le détroit d'Ormuz, sans confirmation officielle selon le centre conjoint d'information maritime. L'UKMTO britannique signale un méthanier en feu, touché par un projectile au large d'Oman, équipage sain et sauf.",
-        "source": {
-          "titre": "L'Iran annonce que quatre pétroliers ont heurté des mines dans le détroit d'Ormuz (Euronews en persan, 8 décembre 2026)",
-          "url": "https://parsi.euronews.com/2026/12/08/iran-four-oil-tankers-hit-mines-strait-of-hormuz-vance-not-in-major-combat-operations"
-        }
-      },
-      {
         "date": "2026-12-07",
         "texte": "Au Soudan, selon le bureau humanitaire de l'ONU, deux frappes à Al Dibab et An Nuhud, au Kordofan-Occidental, ont tué ou blessé des dizaines de civils, dont des femmes et des enfants. Le plan humanitaire de 2026 pour le pays n'est financé qu'à un peu plus de 51 %.",
         "source": {
           "titre": "L'actualité en bref : fortes pluies à Gaza, la faim s'aggrave au Yémen, attaques de drones au Soudan (ONU Info, 7 décembre 2026)",
           "url": "https://news.un.org/en/story/2026/12/1168951"
-        }
-      },
-      {
-        "date": "2026-12-07",
-        "texte": "Selon l'armée américaine, le F-16 tombé le 4 décembre près d'Ormuz a sans doute été visé par erreur par un autre avion américain, lors de tirs de drones et de missiles iraniens. Le 6 décembre, un avion américain neutralise dans le golfe d'Oman un pétrolier qui forçait le blocus des ports iraniens, sans blessé signalé.",
-        "source": {
-          "titre": "Le chasseur abattu près d'Ormuz a été visé par erreur par son propre camp, selon l'armée américaine (Euronews, 7 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
         }
       },
       {
@@ -246,6 +246,14 @@
       }
     ],
     "nucleaire": [
+      {
+        "date": "2026-12-10",
+        "texte": "À sa conférence de presse annuelle, Vladimir Poutine présente l'arsenal nucléaire russe comme d'une très grande modernité, met en doute la capacité de la France à étendre un parapluie nucléaire à l'Europe et promet de renforcer le dispositif militaire russe à Kaliningrad.",
+        "source": {
+          "titre": "Poutine ne donne aucun calendrier pour la fin de la guerre en Ukraine lors de sa conférence de fin d'année (Euronews, 10 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+        }
+      },
       {
         "date": "2026-12-07",
         "texte": "Le président de l'Organisation iranienne de l'énergie atomique affirme que le Guide suprême n'a pas autorisé de négociations nucléaires et qu'aucun inspecteur de l'AIEA ne se trouve en Iran ; selon lui, l'accès aux installations endommagées n'est pas à l'ordre du jour.",
@@ -271,14 +279,6 @@
         }
       },
       {
-        "date": "2026-11-30",
-        "texte": "Trois médias allemands, citant des sources militaires et du renseignement anonymes, prêtent à Moscou un satellite à charge nucléaire, « Sputnik-S », qui pourrait être lancé d'ici quelques mois. Aucun lancement n'est confirmé et le Kremlin dément ; le chancelier Merz juge ces informations « choquantes ».",
-        "source": {
-          "titre": "Quelle est la probabilité que la Russie dispose d'un satellite nucléaire, et l'Europe peut-elle s'en défendre ? (Euronews, 30 novembre 2026)",
-          "url": "https://www.euronews.com/2026/11/30/how-likely-is-it-that-russia-has-a-nuclear-satellite-and-can-europe-defend-against-it"
-        }
-      },
-      {
         "date": "2026-01-27",
         "texte": "L'horloge de l'Apocalypse est réglée à 85 secondes avant minuit, quatre secondes de moins qu'en 2025 : jamais elle n'avait été aussi proche.",
         "source": {
@@ -289,6 +289,22 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-10",
+        "texte": "Nestlé confirme que des tiers non autorisés ont eu accès à des données de salariés, de consommateurs et de partenaires. Selon des sites de veille, des pirates revendiquent le vol d'environ 360 000 fichiers et réclament 80 millions de dollars ; le groupe dit que ses activités ne sont pas touchées.",
+        "source": {
+          "titre": "Nestlé enquête sur une fuite de données, les pirates réclament 80 millions de dollars (Euronews, avec l'AFP, 10 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "texte": "Au Portugal, le Centre national de cybersécurité vérifie l'annonce, sur un forum criminel, de la vente de données sur 11 millions de personnes (noms, téléphones, numéros de santé et fiscaux). Il n'a trouvé à ce stade aucun indice que l'annonce soit authentique.",
+        "source": {
+          "titre": "Le Portugal vérifie l'annonce d'un pirate qui met en vente des données sur 11 millions de personnes (Euronews, 10 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/10/portugal-investigates-claim-hacker-has-put-data-on-11-million-people-up-for-sale"
+        }
+      },
+      {
         "date": "2026-12-09",
         "texte": "Le Royaume-Uni lance un plan national d'action cyber de plus de 40 mesures, dont l'interdiction des rançons dans le secteur public et les infrastructures critiques. Son ministre de la Sécurité impute très probablement à l'Iran une attaque de juillet contre des équipements industriels.",
         "source": {
@@ -297,27 +313,11 @@
         }
       },
       {
-        "date": "2026-12-07",
-        "texte": "Le fabricant sud-coréen de batteries LG Energy Solution, visé le 6 décembre par une cyberattaque, a relancé 7 de ses 15 sites de production, situés en Corée du Sud, aux États-Unis, en Chine et en Pologne ; les autres doivent redémarrer par étapes. Aucune fuite de données personnelles n'est confirmée.",
-        "source": {
-          "titre": "LG Energy Solution relance la production de sept usines après une cyberattaque (Euronews avec l'AFP, 7 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack"
-        }
-      },
-      {
         "date": "2026-12-05",
         "texte": "Au Forum de Doha, la cheffe du renseignement extérieur britannique (MI6), Blaise Metreweli, s'attend en 2027 à des perturbations cyber « complexes et étendues ». Elle attribue à la Russie sabotages, espionnage et cyberattaques en Europe, et demande aux concepteurs d'IA d'accepter des tests indépendants.",
         "source": {
           "titre": "La cheffe du MI6 décrit une nouvelle ère de « non-paix » au Forum de Doha (Euronews, 5 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum"
-        }
-      },
-      {
-        "date": "2026-12-01",
-        "texte": "Le gouvernement du Canada dit avoir détecté, sur plusieurs semaines, une activité non autorisée dans ses réseaux, qui semble impliquer des outils d'intelligence artificielle. Certains sites et services publics peuvent être temporairement hors ligne ; il ne dit pas si des données ont été volées.",
-        "source": {
-          "titre": "Le gouvernement canadien dit avoir été visé par une cyberattaque « rendue possible par l'IA » (Euronews, 1er décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack"
         }
       },
       {
@@ -374,43 +374,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-10",
-      "texte": "Selon un rapport de l'ONU publié le 9 décembre, les civils ukrainiens n'avaient plus été aussi touchés depuis les premiers mois de l'invasion : 2 087 tués de juin à novembre en zone contrôlée par Kyiv, 76 % de plus qu'un an plus tôt. Les frappes russes continuent, avec au moins quatre morts dans la nuit du 8 au 9 décembre, et aucune date de pourparlers n'est fixée. Le score reste à 90 : le repère des civils tués attend le point mensuel de novembre de la mission de l'ONU.",
-      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, une date de pourparlers acceptée par Moscou, et tout incident aux frontières ou dans l'espace aérien de l'Union."
+      "date": "2026-12-11",
+      "texte": "À sa conférence de presse annuelle du 10 décembre, Vladimir Poutine n'a donné aucun calendrier pour la fin de la guerre : il dit qu'elle ne cessera qu'avec la prise complète du Donbass, et les pourparlers menés sous médiation américaine sont au point mort. Les frappes continuent, comme à Tchernihiv, où un centre commercial a été détruit. Kyiv affirme que Moscou renforce ses forces à Kaliningrad, sans vérification indépendante. Le score reste à 90 : le repère des civils tués attend le point de l'ONU pour novembre.",
+      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, une reprise effective des pourparlers, et tout incident aux frontières ou dans l'espace aérien de l'Union, notamment autour de Kaliningrad."
     },
     "climat": {
-      "date": "2026-12-10",
-      "texte": "Après la première vigilance neige-verglas de la saison, mercredi dans le Nord-Est, Météo-France annonce un net radoucissement et un temps perturbé, avec de la pluie et de la neige en montagne, jusqu'au milieu de la semaine prochaine. Le gouvernement a présenté le 7 décembre un plan pour accélérer l'adaptation de la France au changement climatique, après une année 2026 la plus chaude jamais enregistrée dans le pays. Le score ne change pas, en attendant le bilan de Copernicus pour novembre.",
-      "aSurveiller": "Le bilan de Copernicus pour novembre, les vigilances vent, pluie-inondation et neige-verglas de Météo-France en décembre, et le détail des mesures du plan d'adaptation."
+      "date": "2026-12-11",
+      "texte": "Selon Copernicus, novembre 2026 est le premier mois jamais mesuré à plus de 2 °C au-dessus de l'époque préindustrielle, et 2026 dépassera presque certainement +1,5 °C, ce que le score prend déjà en compte. En France, après la première vigilance neige-verglas de la saison le 9 décembre dans le Nord-Est, aucun département n'est en vigilance orange jeudi 10 et vendredi 11 décembre ; seules des vigilances jaunes sont en cours, surtout pour les avalanches dans les Alpes. Le score ne change pas.",
+      "aSurveiller": "Le bilan annuel 2026 de Copernicus, et les vigilances vent, pluie-inondation et neige-verglas de Météo-France en décembre."
     },
     "energie": {
-      "date": "2026-12-10",
-      "texte": "Le Brent est remonté à 101,36 $ le 8 décembre et sa moyenne depuis janvier passe à environ 96,4 $, ce qui ne fait presque pas bouger le score du domaine. En France, environ 4 % des stations-service manquaient d'au moins un carburant le 9 décembre au matin, jusqu'à 9 % dans le Grand Est. L'ONU alerte sur les engrais : le Golfe fournit près d'un quart des exportations mondiales d'engrais azotés, et une perturbation durable à Ormuz pèserait sur les récoltes.",
+      "date": "2026-12-11",
+      "texte": "La situation des stations-service s'améliore un peu : le 10 décembre au matin, environ 3 % manquaient d'au moins un carburant, contre 4 % la veille, jusqu'à 8 % dans le Grand Est. Le Conseil de l'Union a adopté le report de deux ans de règles sur le méthane visant les importations d'énergie, pour préserver la sécurité d'approvisionnement. La dernière cotation du Brent publiée par l'EIA date du 8 décembre : sa moyenne depuis janvier reste d'environ 96,4 $ et le score ne change pas.",
       "aSurveiller": "Les prix du Brent publiés par l'EIA, la part de stations-service en difficulté en France, l'indice FAO de décembre, attendu début janvier, et les incidents contre les navires à Ormuz."
     },
     "epidemies": {
-      "date": "2026-12-10",
-      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC, avec 12 800 cas confirmés et près de 6 400 décès au 6 décembre selon l'OMS, qui demande une trêve humanitaire de six mois pour atteindre les zones de violence. Un second vaccin candidat est entré le 7 décembre dans l'essai clinique mené dans le pays. L'ECDC juge très faible le risque pour les habitants de l'Union. En France, la grippe est en épidémie dans huit régions de métropole. Le score ne change pas.",
-      "aSurveiller": "Le prochain bulletin de Santé publique France, la réponse du Conseil de sécurité à la demande de trêve, et la prochaine mise à jour de l'ECDC."
+      "date": "2026-12-11",
+      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC, avec 12 800 cas confirmés et près de 6 400 décès au 6 décembre selon l'OMS, qui demande une trêve humanitaire de six mois pour atteindre les zones de violence. Pour la grippe aviaire, l'ECDC juge le risque faible pour la population de l'Union. En France, la grippe est en épidémie dans huit régions de métropole. Le score ne change pas.",
+      "aSurveiller": "Le prochain bulletin de Santé publique France, la réponse du Conseil de sécurité à la demande de trêve, et la prochaine mise à jour de l'ECDC sur Ebola."
     },
     "conflits-monde": {
-      "date": "2026-12-10",
-      "texte": "Le détroit d'Ormuz reste le principal point de tension pour l'Europe : après le méthanier qatari Umm Slal, touché le 7 décembre au soir, le Qatar demande à l'Iran de cesser tout acte hostile envers ses voisins, et l'Iran affirme que quatre pétroliers ont heurté des mines, sans confirmation officielle. Au Soudan, de nouvelles frappes touchent des civils au Kordofan. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Les incidents contre les navires à Ormuz et dans le golfe d'Oman, toute reprise de la médiation entre Washington et Téhéran, et l'accès humanitaire au Soudan."
+      "date": "2026-12-11",
+      "texte": "Les échanges de frappes entre les Houthis du Yémen et l'Arabie saoudite s'intensifient : après l'attaque contre la Kingdom Tower de Riyad le 9 décembre, la coalition menée par Riyad a frappé plusieurs villes yéménites le lendemain, selon les médias houthis. À Ormuz, les attaques contre les navires se poursuivent, comme contre le méthanier qatari Umm Slal le 7 décembre. Au Soudan, les civils du Kordofan restent exposés aux frappes. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "Les incidents contre les navires à Ormuz et en mer Rouge, les échanges de frappes entre les Houthis et l'Arabie saoudite, toute reprise de la médiation entre Washington et Téhéran, et l'accès humanitaire au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-10",
-      "texte": "La centrale de Zaporijia a retrouvé le 5 décembre son alimentation électrique externe, que l'AIEA jugeait début décembre « extrêmement peu fiable ». En Iran, le chef du programme nucléaire affirme qu'aucune négociation n'est autorisée et qu'aucun inspecteur de l'AIEA n'est présent dans le pays. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "La tenue de l'alimentation électrique de Zaporijia, le retour des inspecteurs de l'AIEA en Iran, une confirmation ou un démenti du satellite russe, et toute reprise d'échanges sur le contrôle des armes."
+      "date": "2026-12-11",
+      "texte": "Lors de sa conférence de presse annuelle, Vladimir Poutine a vanté la modernité de l'arsenal nucléaire russe et promis de renforcer le dispositif militaire à Kaliningrad. La centrale de Zaporijia est de nouveau alimentée par le réseau depuis le 5 décembre, après dix jours sur ses groupes électrogènes. En Iran, aucun inspecteur de l'AIEA n'est présent, selon le chef du programme nucléaire. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "La tenue de l'alimentation électrique de Zaporijia, le retour des inspecteurs de l'AIEA en Iran, et toute reprise d'échanges sur le contrôle des armes nucléaires."
     },
     "cyberattaques": {
-      "date": "2026-12-10",
-      "texte": "La menace reste élevée et vise des équipements bien réels autant que des données. Le Royaume-Uni lance un plan national d'action cyber qui interdit le paiement de rançons dans le secteur public et les infrastructures critiques ; son ministre de la Sécurité attribue très probablement à l'Iran une attaque de juillet contre des équipements industriels. LG Energy Solution relance par étapes ses usines après l'attaque du 6 décembre. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
-      "aSurveiller": "Toute attaque contre un service essentiel en France, le redémarrage complet des sites de LG Energy Solution, et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-11",
+      "texte": "Deux affaires de données personnelles en Europe : Nestlé confirme un accès non autorisé à des données de salariés et de consommateurs, avec une demande de rançon de 80 millions de dollars, et le Portugal vérifie l'annonce de la vente de données sur 11 millions de personnes, sans indice d'authenticité à ce stade. Le Royaume-Uni a lancé son plan national d'action cyber. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
+      "aSurveiller": "Toute attaque contre un service essentiel en France, les suites de la fuite de données chez Nestlé, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-10",
-      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. Au Royaume-Uni, l'enquête antiterroriste sur le colis suspect envoyé à une caserne de l'Oxfordshire n'a fait état d'aucun blessé. En France, le plan Vigipirate reste au stade « vigilance renforcée » à l'approche des fêtes, sans changement annoncé : le score ne change pas.",
+      "date": "2026-12-11",
+      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. Fin novembre, le marché de Noël de Trèves, en Allemagne, a été fermé temporairement après des informations sur un projet d'attaque. En France, le plan Vigipirate reste au stade « vigilance renforcée » ; le ministère de l'Intérieur demande une attention particulière aux sites touristiques et aux lieux très fréquentés pendant les vacances de Noël. Le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -809,6 +809,20 @@
     },
     {
       "date": "2026-12-10",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.82,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-11",
       "global": 65.72,
       "dimensions": {
         "guerre-europe": 89.52,
