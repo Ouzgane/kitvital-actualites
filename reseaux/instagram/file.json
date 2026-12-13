@@ -373,7 +373,8 @@
    "signes": 689,
    "note": "Prévu le mercredi 16 décembre (lot 3). Reporté au lot 4 le 7 décembre 2026 : le porteur passe à 4 Reels et 3 carrousels par semaine, le mercredi devient un jour de Reel, avec un Reel sur le même sujet le 16 ; daté du mardi 22, jour de carrousel du lot 4, pour l'éloigner de ce Reel.",
    "lot": 4,
-   "statut": "a_valider"
+   "statut": "valide",
+   "valide_le": "2026-12-13"
   }
  ]
 }
