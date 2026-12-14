@@ -235,8 +235,11 @@
    "signes": 756,
    "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/stocker-eau-potable (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 1er décembre (FINISHED en 26 à 37 secondes, non publié).",
    "lot": 3,
-   "statut": "valide",
-   "valide_le": "2026-12-08"
+   "statut": "publie",
+   "valide_le": "2026-12-08",
+   "publie_le": "2026-12-14T12:17:27+01:00",
+   "lien": "https://www.instagram.com/reel/Dg7U4rhKT2u/",
+   "media_id": "18142613989724544"
   },
   {
    "date": "2026-12-11",
