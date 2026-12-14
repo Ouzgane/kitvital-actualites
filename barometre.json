@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-11T05:09:17Z",
-  "releve": "2026-12-11",
+  "maj": "2026-12-14T05:14:35Z",
+  "releve": "2026-12-14",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -31,33 +31,41 @@
   },
   "contexte": {
     "energie": "Guerre en Iran et détroit d'Ormuz bloqué : baril autour de 96 $ en moyenne depuis janvier, stocks de gaz au plus bas depuis plus de dix ans.",
-    "guerre-europe": "Négociations sans cessez-le-feu. De janvier à octobre, 2 957 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025. Le 20 novembre, des missiles russes entrent dans l'espace aérien polonais.",
+    "guerre-europe": "Pas de cessez-le-feu durable ; le 11 décembre, Moscou et Kyiv se disent favorables à des trêves pendant les fêtes. De janvier à octobre, 2 957 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025.",
     "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne. Novembre est le premier mois au-dessus de +2 °C selon Copernicus. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat."
   },
   "actus": {
     "guerre-europe": [
+      {
+        "date": "2026-12-13",
+        "texte": "À Zaporijia, une frappe de drone russe touche l'enceinte d'un hôpital : six blessés et 29 patients transférés vers d'autres établissements. Dans la région de Tchernihiv, une autre frappe provoque un important incendie sur un site industriel, sans victime signalée.",
+        "source": {
+          "titre": "Ukraine : des frappes russes touchent un hôpital de Zaporijia et un site industriel de la région de Tchernihiv (Euronews, 13 décembre 2026)",
+          "url": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "texte": "Donald Trump annonce que Vladimir Poutine accepte des trêves du 31 décembre au 2 janvier et du 6 au 8 janvier ; le Kremlin confirme et Volodymyr Zelensky soutient la proposition. Une trêve du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers est prévu.",
+        "source": {
+          "titre": "Trump affirme que Poutine a accepté une trêve des fêtes en Ukraine (ABC News, 11 décembre 2026)",
+          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "texte": "Des frappes russes font au moins 32 morts à travers l'Ukraine, selon les autorités régionales. À Zaporijia, un missile frappe un bus, faisant 20 morts et 11 blessés, et une autre frappe touche un minibus, faisant 5 morts et 7 blessés.",
+        "source": {
+          "titre": "Les frappes russes font au moins 32 morts et des dizaines de blessés à travers l'Ukraine (Euronews, 11 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
+        }
+      },
       {
         "date": "2026-12-10",
         "texte": "À sa conférence de presse annuelle, Vladimir Poutine affirme que la guerre ne prendra fin qu'avec la prise complète du Donbass et promet de renforcer les forces russes à Kaliningrad. Les pourparlers menés sous médiation américaine sont au point mort.",
         "source": {
           "titre": "Poutine : la guerre en Ukraine ne prendra fin qu'avec la prise du Donbass (ABC News, 10 décembre 2026)",
           "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
-        }
-      },
-      {
-        "date": "2026-12-10",
-        "texte": "Citant le renseignement militaire ukrainien, Volodymyr Zelensky affirme que la Russie prépare de nouvelles opérations de déstabilisation en Europe et veut porter ses forces à Kaliningrad d'environ 3 000 à plus de 40 000 militaires. Ces affirmations n'ont pas pu être vérifiées de façon indépendante.",
-        "source": {
-          "titre": "Zelensky : la Russie prépare de nouvelles perturbations en Europe et renforce ses forces à Kaliningrad (ABC News, AP, 10 décembre 2026)",
-          "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540"
-        }
-      },
-      {
-        "date": "2026-12-10",
-        "texte": "Une frappe russe détruit un centre commercial de Tchernihiv, dans le nord de l'Ukraine : une femme est retrouvée morte sous les décombres après plus de quatre heures de recherches, et au moins 33 personnes sont blessées dans les attaques sur la ville, selon les autorités locales.",
-        "source": {
-          "titre": "Ukraine : une femme retrouvée morte sous les décombres d'un centre commercial de Tchernihiv (Euronews, 10 décembre 2026)",
-          "url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
         }
       },
       {
@@ -121,11 +129,19 @@
     ],
     "energie": [
       {
-        "date": "2026-12-10",
-        "texte": "Le 10 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; environ 3 % manquent d'au moins un carburant, avec les parts les plus élevées dans le Grand Est (8 %), puis en Île-de-France, dans les Hauts-de-France, le Centre-Val de Loire et les Pays de la Loire (4 %).",
+        "date": "2026-12-13",
+        "texte": "Le 13 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; environ 3 % manquent d'au moins un carburant, avec les parts les plus élevées dans le Grand Est (8 %), en Centre-Val de Loire et en Île-de-France (5 %), puis dans les Pays de la Loire (4 %).",
         "source": {
-          "titre": "Disponibilité des carburants dans les stations-service, 10 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
+          "titre": "Disponibilités des carburants dans les stations-service, relevé du 13 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "texte": "Sur la semaine close le 12 décembre, le Brent pour livraison en février recule de 7,5 %, à 84,77 $ le baril, son plus bas niveau depuis août. L'Agence internationale de l'énergie prévoit désormais un excédent d'environ 2,5 millions de barils par jour en 2027.",
+        "source": {
+          "titre": "Les tensions dans le détroit d'Ormuz peuvent-elles inverser la baisse des prix du pétrole ? (Euronews en persan, 13 décembre 2026)",
+          "url": "https://parsi.euronews.com/2026/12/13/tensions-in-the-strait-of-hormuz-could-reverse-the-downward-trend-in-oil-prices"
         }
       },
       {
@@ -163,6 +179,22 @@
     ],
     "epidemies": [
       {
+        "date": "2026-12-11",
+        "texte": "Selon les autorités sanitaires congolaises, l'épidémie d'Ebola due au virus Bundibugyo compte 13 037 cas confirmés et 6 495 décès depuis mai, soit une létalité de près de 50 %. L'Ituri et le Nord-Kivu concentrent 98 % des nouvelles infections ; les combats près d'un camp de déplacés en Ituri entravent la riposte.",
+        "source": {
+          "titre": "RD Congo : plus de 13 000 cas d'Ebola, les combats entravent la riposte (ONU Info, 11 décembre 2026)",
+          "url": "https://news.un.org/en/story/2026/12/1168991"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "texte": "L'ECDC compte 12 956 cas confirmés et 6 445 décès liés à Ebola en RDC au 9 décembre, dans huit provinces. Il juge le risque très faible pour les habitants de l'Union, l'importation du virus et sa transmission secondaire étant très peu probables.",
+        "source": {
+          "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026, mise à jour du 10 décembre (ECDC)",
+          "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+        }
+      },
+      {
         "date": "2026-12-09",
         "texte": "Santé publique France, bulletin du 9 décembre : la grippe progresse dans toutes les classes d'âge et huit régions de métropole sont en épidémie ; la bronchiolite est en épidémie dans trois régions ; tous les indicateurs du covid-19 sont en hausse.",
         "source": {
@@ -179,31 +211,23 @@
         }
       },
       {
-        "date": "2026-12-09",
-        "texte": "Selon l'OMS, la RDC compte 12 800 cas confirmés d'Ebola et près de 6 400 décès au 6 décembre, dans huit provinces. Un second vaccin candidat contre le virus Bundibugyo, à ARN messager, a rejoint le 7 décembre l'essai clinique Tumaini, mené en Ituri.",
-        "source": {
-          "titre": "L'essai d'un vaccin contre Ebola renforce la riposte en République démocratique du Congo (OMS Afrique, 9 décembre 2026)",
-          "url": "https://afro.who.int/countries/democratic-republic-of-congo/news/ebola-vaccine-trial-bolsters-democratic-republic-congo-outbreak-response"
-        }
-      },
-      {
         "date": "2026-12-08",
         "texte": "Selon l'ECDC, 419 détections de grippe aviaire A(H5) ont été signalées chez des oiseaux dans 27 pays européens du 29 août au 20 novembre. Dans le monde, 16 infections humaines ont été rapportées, toutes hors d'Europe ; le risque reste faible pour la population générale de l'Union.",
         "source": {
           "titre": "Point sur la grippe aviaire, septembre à novembre 2026 (ECDC, 8 décembre 2026)",
           "url": "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026"
         }
-      },
-      {
-        "date": "2026-12-08",
-        "texte": "Le Nigeria déclare terminée l'épidémie d'Ebola liée à un unique cas importé de virus Bundibugyo, confirmé le 20 octobre dans le territoire de la capitale fédérale et évacué le 26 : aucune infection secondaire n'a été relevée pendant les 42 jours d'observation, selon l'OMS.",
-        "source": {
-          "titre": "Le Nigeria met fin à l'épidémie d'Ebola après avoir stoppé toute nouvelle transmission (OMS Afrique, 8 décembre 2026)",
-          "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
-        }
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-12-10",
+        "texte": "Au Yémen, les partenaires humanitaires de l'ONU alertent sur un risque persistant de famine à Taëz : depuis début octobre, les entrées de camions dans la ville ont chuté de 80 % et le prix du panier alimentaire de base a augmenté de 75 %. Près de 400 000 personnes ont été déplacées dans l'ouest du pays depuis août.",
+        "source": {
+          "titre": "Inondations meurtrières à Gaza, droits humains attaqués, risque de famine au Yémen (ONU Info, 10 décembre 2026)",
+          "url": "https://news.un.org/en/story/2026/12/1168981"
+        }
+      },
       {
         "date": "2026-12-10",
         "texte": "Selon les médias houthis, la coalition menée par l'Arabie saoudite frappe Sanaa, le port de Hodeïda et les provinces de Taëz et de Dhamar, au lendemain de l'attaque contre un gratte-ciel de Riyad. Les deux camps échangent des tirs presque chaque jour depuis la rupture de la trêve, en juillet.",
@@ -374,43 +398,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-11",
-      "texte": "À sa conférence de presse annuelle du 10 décembre, Vladimir Poutine n'a donné aucun calendrier pour la fin de la guerre : il dit qu'elle ne cessera qu'avec la prise complète du Donbass, et les pourparlers menés sous médiation américaine sont au point mort. Les frappes continuent, comme à Tchernihiv, où un centre commercial a été détruit. Kyiv affirme que Moscou renforce ses forces à Kaliningrad, sans vérification indépendante. Le score reste à 90 : le repère des civils tués attend le point de l'ONU pour novembre.",
-      "aSurveiller": "Le point de l'ONU sur les civils tués en novembre, une reprise effective des pourparlers, et tout incident aux frontières ou dans l'espace aérien de l'Union, notamment autour de Kaliningrad."
+      "date": "2026-12-14",
+      "texte": "Le 11 décembre, Moscou et Kyiv se sont dits favorables à des trêves pour le Nouvel An, du 31 décembre au 2 janvier, et pour le Noël orthodoxe, du 6 au 8 janvier, annoncées par Donald Trump ; une trêve du 24 au 26 décembre reste à l'étude. Les frappes continuent : au moins 32 morts le 11 décembre, dont 25 dans deux bus à Zaporijia, et un hôpital touché dans la même ville le 13. Ces trêves courtes n'ont pas commencé et ne changent pas le score : seul un cessez-le-feu effectif changerait le palier du repère.",
+      "aSurveiller": "Le respect des trêves annoncées pour les fêtes, l'échange de 3 404 prisonniers, le point de l'ONU sur les civils tués en novembre et tout incident aux frontières de l'Union."
     },
     "climat": {
-      "date": "2026-12-11",
-      "texte": "Selon Copernicus, novembre 2026 est le premier mois jamais mesuré à plus de 2 °C au-dessus de l'époque préindustrielle, et 2026 dépassera presque certainement +1,5 °C, ce que le score prend déjà en compte. En France, après la première vigilance neige-verglas de la saison le 9 décembre dans le Nord-Est, aucun département n'est en vigilance orange jeudi 10 et vendredi 11 décembre ; seules des vigilances jaunes sont en cours, surtout pour les avalanches dans les Alpes. Le score ne change pas.",
-      "aSurveiller": "Le bilan annuel 2026 de Copernicus, et les vigilances vent, pluie-inondation et neige-verglas de Météo-France en décembre."
+      "date": "2026-12-14",
+      "texte": "Selon Copernicus, novembre 2026 est le premier mois jamais mesuré à plus de 2 °C au-dessus de l'époque préindustrielle, et 2026 dépassera presque certainement +1,5 °C, ce que le score prend déjà en compte. En France, aucun département n'est en vigilance orange dimanche 13 et lundi 14 décembre ; seules des vigilances jaunes sont en cours. Le score ne change pas.",
+      "aSurveiller": "Les vigilances vent, pluie-inondation et neige-verglas de Météo-France à l'approche de Noël, et le bilan annuel 2026 de Copernicus, attendu en janvier."
     },
     "energie": {
-      "date": "2026-12-11",
-      "texte": "La situation des stations-service s'améliore un peu : le 10 décembre au matin, environ 3 % manquaient d'au moins un carburant, contre 4 % la veille, jusqu'à 8 % dans le Grand Est. Le Conseil de l'Union a adopté le report de deux ans de règles sur le méthane visant les importations d'énergie, pour préserver la sécurité d'approvisionnement. La dernière cotation du Brent publiée par l'EIA date du 8 décembre : sa moyenne depuis janvier reste d'environ 96,4 $ et le score ne change pas.",
-      "aSurveiller": "Les prix du Brent publiés par l'EIA, la part de stations-service en difficulté en France, l'indice FAO de décembre, attendu début janvier, et les incidents contre les navires à Ormuz."
+      "date": "2026-12-14",
+      "texte": "Sur la semaine close le 12 décembre, le Brent a reculé de 7,5 % sur le marché à terme, à son plus bas niveau depuis août, alors que les attaques contre les navires se poursuivent autour d'Ormuz. En France, la situation des stations-service reste stable : le 13 décembre au matin, environ 3 % manquaient d'au moins un carburant, jusqu'à 8 % dans le Grand Est. La dernière cotation quotidienne du Brent publiée par l'EIA date du 8 décembre : la moyenne depuis janvier reste d'environ 96,4 $ et le score ne change pas.",
+      "aSurveiller": "Les prix quotidiens du Brent publiés par l'EIA, la part de stations-service en difficulté en France, l'indice FAO de décembre, attendu début janvier, et les incidents contre les navires à Ormuz."
     },
     "epidemies": {
-      "date": "2026-12-11",
-      "texte": "L'épidémie d'Ebola due au virus Bundibugyo continue en RDC, avec 12 800 cas confirmés et près de 6 400 décès au 6 décembre selon l'OMS, qui demande une trêve humanitaire de six mois pour atteindre les zones de violence. Pour la grippe aviaire, l'ECDC juge le risque faible pour la population de l'Union. En France, la grippe est en épidémie dans huit régions de métropole. Le score ne change pas.",
-      "aSurveiller": "Le prochain bulletin de Santé publique France, la réponse du Conseil de sécurité à la demande de trêve, et la prochaine mise à jour de l'ECDC sur Ebola."
+      "date": "2026-12-14",
+      "texte": "L'épidémie d'Ebola due au virus Bundibugyo dépasse 13 000 cas confirmés en RDC, avec près de 6 500 décès, et les combats en Ituri entravent la riposte ; l'ECDC juge toujours le risque très faible pour les habitants de l'Union. Le groupe d'experts de l'OMS sur la vaccination se réunit le 15 décembre pour examiner si le vaccin Ervebo peut protéger contre ce virus. En France, la grippe est en épidémie dans huit régions de métropole. Le score ne change pas.",
+      "aSurveiller": "L'avis des experts de l'OMS sur le vaccin Ervebo, le bulletin de Santé publique France du 16 décembre et la prochaine mise à jour de l'ECDC sur Ebola."
     },
     "conflits-monde": {
-      "date": "2026-12-11",
-      "texte": "Les échanges de frappes entre les Houthis du Yémen et l'Arabie saoudite s'intensifient : après l'attaque contre la Kingdom Tower de Riyad le 9 décembre, la coalition menée par Riyad a frappé plusieurs villes yéménites le lendemain, selon les médias houthis. À Ormuz, les attaques contre les navires se poursuivent, comme contre le méthanier qatari Umm Slal le 7 décembre. Au Soudan, les civils du Kordofan restent exposés aux frappes. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Les incidents contre les navires à Ormuz et en mer Rouge, les échanges de frappes entre les Houthis et l'Arabie saoudite, toute reprise de la médiation entre Washington et Téhéran, et l'accès humanitaire au Soudan."
+      "date": "2026-12-14",
+      "texte": "Au Yémen, la reprise de la guerre aggrave la crise humanitaire : l'ONU alerte sur un risque persistant de famine à Taëz, où les entrées de camions ont chuté de 80 % depuis octobre, tandis que les échanges de frappes avec l'Arabie saoudite se poursuivent. À Ormuz, les attaques contre les navires continuent, comme contre le méthanier qatari Umm Slal le 7 décembre. Au Soudan, les civils du Kordofan restent exposés aux frappes. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "Les incidents contre les navires à Ormuz et en mer Rouge, les échanges de frappes entre les Houthis et l'Arabie saoudite, l'accès humanitaire à Taëz et au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-11",
-      "texte": "Lors de sa conférence de presse annuelle, Vladimir Poutine a vanté la modernité de l'arsenal nucléaire russe et promis de renforcer le dispositif militaire à Kaliningrad. La centrale de Zaporijia est de nouveau alimentée par le réseau depuis le 5 décembre, après dix jours sur ses groupes électrogènes. En Iran, aucun inspecteur de l'AIEA n'est présent, selon le chef du programme nucléaire. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "La tenue de l'alimentation électrique de Zaporijia, le retour des inspecteurs de l'AIEA en Iran, et toute reprise d'échanges sur le contrôle des armes nucléaires."
+      "date": "2026-12-14",
+      "texte": "Aucun fait nouveau majeur n'a été relevé depuis le 11 décembre. Le 10 décembre, Vladimir Poutine a vanté la modernité de l'arsenal nucléaire russe, et le chef du programme nucléaire iranien affirme qu'aucun inspecteur de l'AIEA ne se trouve en Iran. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran et toute reprise d'échanges sur le contrôle des armes nucléaires."
     },
     "cyberattaques": {
-      "date": "2026-12-11",
-      "texte": "Deux affaires de données personnelles en Europe : Nestlé confirme un accès non autorisé à des données de salariés et de consommateurs, avec une demande de rançon de 80 millions de dollars, et le Portugal vérifie l'annonce de la vente de données sur 11 millions de personnes, sans indice d'authenticité à ce stade. Le Royaume-Uni a lancé son plan national d'action cyber. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
+      "date": "2026-12-14",
+      "texte": "Aucun fait nouveau n'a été retenu depuis le 11 décembre dans les sources de référence. Les affaires de données personnelles se poursuivent en Europe, avec la fuite confirmée par Nestlé et l'annonce, non authentifiée à ce stade, de la vente de données de 11 millions de personnes au Portugal. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
       "aSurveiller": "Toute attaque contre un service essentiel en France, les suites de la fuite de données chez Nestlé, et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-11",
-      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. Fin novembre, le marché de Noël de Trèves, en Allemagne, a été fermé temporairement après des informations sur un projet d'attaque. En France, le plan Vigipirate reste au stade « vigilance renforcée » ; le ministère de l'Intérieur demande une attention particulière aux sites touristiques et aux lieux très fréquentés pendant les vacances de Noël. Le score ne change pas.",
+      "date": "2026-12-14",
+      "texte": "Aucun nouvel attentat n'a été relevé dans l'Union depuis la fusillade du 7 novembre à Cracovie. Les marchés de Noël restent sous surveillance en Europe, après la fermeture temporaire de celui de Trèves fin novembre. En France, le plan Vigipirate reste au stade « vigilance renforcée », avec une attention particulière aux lieux très fréquentés pendant les fêtes. Le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -823,6 +847,20 @@
     },
     {
       "date": "2026-12-11",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.82,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-14",
       "global": 65.72,
       "dimensions": {
         "guerre-europe": 89.52,

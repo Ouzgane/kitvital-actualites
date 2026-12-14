@@ -1,6 +1,55 @@
 {
-  "maj": "2026-12-11T05:07:58Z",
+  "maj": "2026-12-14T05:13:44Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-13",
+      "theme": "infrastructures",
+      "portee": "Serbie",
+      "autorite": "Euronews (avec AP et l'AFP)",
+      "titre": "La Serbie entame un deuil national après l'explosion meurtrière d'une usine",
+      "resume": "Page en anglais, titre traduit. L'explosion de l'usine d'explosifs Prva Iskra, à Barič, le 12 décembre vers 3 h, fait 13 morts ; plus de 1 770 personnes ont demandé des soins et 6 000 habitants ont été évacués. Cause non établie.",
+      "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-13",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Ukraine : des frappes russes touchent un hôpital de Zaporijia et un site industriel de la région de Tchernihiv",
+      "resume": "Page en anglais, titre traduit. À Zaporijia, une frappe de drone sur l'enceinte d'un hôpital fait six blessés et oblige à transférer 29 patients ; près de Tchernihiv, un site industriel prend feu, sans victime signalée.",
+      "url": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-11",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "ABC News",
+      "titre": "Trump affirme que Poutine a accepté une trêve des fêtes en Ukraine",
+      "resume": "Page en anglais, titre traduit. Trêves annoncées du 31 décembre au 2 janvier et du 6 au 8 janvier, avec l'accord du Kremlin ; Kyiv soutient la proposition, une trêve du 24 au 26 décembre reste à l'étude. Échange de 3 404 prisonniers prévu.",
+      "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-11",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Les frappes russes font au moins 32 morts et des dizaines de blessés à travers l'Ukraine",
+      "resume": "Page en anglais, titre traduit. Au moins 32 morts selon les autorités régionales ; à Zaporijia, un missile frappe un bus (20 morts, 11 blessés) et une autre frappe un minibus (5 morts, 7 blessés).",
+      "url": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "infrastructures",
+      "portee": "Suisse",
+      "autorite": "Administration fédérale suisse, avec l'Office fédéral de la cybersécurité (OFCS)",
+      "titre": "Le secteur énergétique suisse crée un centre de cybersécurité",
+      "resume": "Une trentaine d'entreprises d'approvisionnement en énergie fondent à Aarau, avec l'OFCS, l'Energy Cyber Security Center : échange rapide d'informations, détection précoce des menaces et réponse coordonnée aux incidents.",
+      "url": "https://www.admin.ch/fr/newnsb/E66TOLtw-BMI"
+    },
     {
       "date": "2026-12-10",
       "theme": "penurie",
@@ -549,36 +598,6 @@
       "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-27",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Des frappes de drones russes touchent l'énergie, le rail et des infrastructures civiles en Ukraine et font des morts",
-      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, 155 drones d'attaque lancés depuis le soir du 26 novembre, dont 110 abattus ; neuf régions touchées, des coupures de courant, quatre morts à Nijyn, Izioum et Kryvyï Rih.",
-      "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-27",
-      "theme": "conflit",
-      "portee": "Lettonie",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Des avions de l'OTAN décollent après l'entrée brève d'un drone dans l'espace aérien letton",
-      "resume": "Page en anglais, titre traduit. Selon l'armée lettone, un drone non identifié a brièvement survolé la municipalité de Ludza dans la nuit ; alerte orange pour les habitants de 2 h 30 à 2 h 55 ; l'origine du drone n'est pas précisée.",
-      "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-27",
-      "theme": "conflit",
-      "portee": "Koweït",
-      "autorite": "Euronews",
-      "titre": "L'Iran dément être responsable de la frappe de drones au Koweït qui a tué deux Italiens",
-      "resume": "Page en anglais, titre traduit. Selon le ministre italien Antonio Tajani, des drones ont frappé des installations militaires koweïtiennes, tuant deux spécialistes italiens ; l'Iran dément et propose une enquête conjointe.",
-      "url": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians"
-    },
-    {
       "date": "2026-11-26",
       "theme": "meteo",
       "portee": "France",
@@ -587,16 +606,6 @@
       "resume": "Gelées généralisées, parfois fortes, de jeudi à samedi, voire dimanche dans le Nord-Est, jusqu'à -6 °C près de la frontière belge vendredi au lever du jour ; du verglas peut se former sur les chaussées mouillées.",
       "url": "https://meteofrance.com/actualites/meteo-temps-hivernal-sur-le-nord-est-du-pays",
       "guide": "vague-de-froid"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-26",
-      "theme": "conflit",
-      "portee": "Koweït",
-      "autorite": "Euronews",
-      "titre": "Des vols civils déroutés alors que l'armée koweïtienne intercepte une attaque de drones iraniens",
-      "resume": "Page en anglais, titre traduit. Selon le ministère koweïtien de la Défense, l'armée a intercepté jeudi des drones iraniens visant une installation vitale ; des débris ont blessé quatre personnes. Des vols Europe-Asie ont été déroutés.",
-      "url": "https://www.euronews.com/2026/11/26/civilian-flights-diverted-as-kuwait-army-intercepts-iranian-drone-attack"
     },
     {
       "date": "2026-11-25",
@@ -848,15 +857,6 @@
       "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 12 novembre 2026",
       "resume": "Santé publique France note une hausse du covid-19, à faible impact sur les soins ; grippe et bronchiolite restent au niveau de base, sauf en Martinique (épidémie de bronchiolite) et en Île-de-France (pré-épidémie).",
       "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-12-novembre-2026"
-    },
-    {
-      "date": "2026-11-11",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Allocution d'ouverture du directeur général de l'OMS au point d'information des États membres sur l'épidémie d'Ebola en République démocratique du Congo",
-      "resume": "Page en anglais, titre traduit. L'OMS compte près de 11 000 cas confirmés et plus de 5 300 décès en RDC, dans huit provinces ; l'épidémie reste une urgence de santé publique de portée internationale.",
-      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026"
     }
   ]
 }
