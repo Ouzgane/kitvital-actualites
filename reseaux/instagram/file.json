@@ -259,8 +259,11 @@
    "empreinte": "16c9dae52c86",
    "signes": 936,
    "lot": 3,
-   "statut": "valide",
-   "valide_le": "2026-12-08"
+   "statut": "publie",
+   "valide_le": "2026-12-08",
+   "publie_le": "2026-12-15T12:17:43+01:00",
+   "lien": "https://www.instagram.com/p/Dg95vzeCB0w/",
+   "media_id": "17919125925480476"
   },
   {
    "date": "2026-12-12",
