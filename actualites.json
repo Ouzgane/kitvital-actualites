@@ -1,6 +1,84 @@
 {
-  "maj": "2026-12-14T05:13:44Z",
+  "maj": "2026-12-15T05:05:07Z",
   "entrees": [
+    {
+      "date": "2026-12-14",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : temps plus perturbé en fin de semaine",
+      "resume": "Pluies de la Bretagne vers le reste du pays mercredi soir et jeudi, parfois soutenues en vallée du Rhône et en Provence ; samedi, coup de vent possible près des côtes de la Manche et de l'Atlantique. Températures au-dessus des normales.",
+      "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine",
+      "guide": "tempete"
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "sante",
+      "portee": "France",
+      "autorite": "Santé publique France",
+      "titre": "Grippe saisonnière : entrée en phase épidémique et lancement des modélisations 2026-2027",
+      "resume": "Page en anglais, titre traduit. Dix régions de métropole sont en épidémie ; le pic est probable fin décembre en Île-de-France et dans les Hauts-de-France. Vaccination, masque, lavage des mains et aération sont recommandés.",
+      "url": "https://www.santepubliquefrance.fr/en/press/seasonal-flu-entry-epidemic-phase-and-launch-2026-2027-modeling"
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "sante",
+      "portee": "Union européenne",
+      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
+      "titre": "L'ECDC appelle à des mesures de prévention alors que la grippe et d'autres virus respiratoires se propagent en Europe",
+      "resume": "Page en anglais, titre traduit. Les cas de grippe augmentent régulièrement. L'ECDC recommande la vaccination, de rester chez soi si l'on est malade, de se laver les mains, d'aérer et de porter un masque en cas de symptômes.",
+      "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe"
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "preparation",
+      "portee": "Allemagne",
+      "autorite": "Office fédéral allemand de la protection civile et de l'aide en cas de catastrophe (BBK)",
+      "titre": "Ce qui ne figure sur aucune liste de souhaits, mais...",
+      "resume": "Page en allemand, titre traduit. Le BBK conseille un sac à dos d'urgence par membre du foyer : vêtements chauds et de pluie, papiers, batterie chargée, premiers secours, médicaments, nourriture, gourde et argent liquide.",
+      "url": "https://www.bbk.bund.de/SharedDocs/Kurzmeldungen/DE/2026/12/om-14-weihnachten-2026.html",
+      "guide": "sac-evacuation"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-14",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Le ministère russe de la Défense confirme les trêves des fêtes",
+      "resume": "Page en anglais, titre traduit. Trois trêves annoncées en Ukraine, du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier : arrêt des tirs d'artillerie, des frappes et des drones. Kyiv soutient l'initiative.",
+      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-14",
+      "theme": "conflit",
+      "portee": "Ukraine et Russie",
+      "autorite": "Euronews",
+      "titre": "La Russie touche des trains et des hôpitaux en Ukraine ; l'Ukraine frappe des dépôts à Taganrog et Voronej",
+      "resume": "Page en anglais, titre traduit. Une attaque contre un train de banlieue tue une femme dans la région de Dnipropetrovsk ; deux autres morts sont signalés à Dnipro. En Russie, incendies à Taganrog et dans une usine de Voronej.",
+      "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-14",
+      "theme": "infrastructures",
+      "portee": "Royaume-Uni",
+      "autorite": "Euronews",
+      "titre": "Le Royaume-Uni accuse le FSB russe de la première cyberattaque d'État connue contre son secteur de l'énergie",
+      "resume": "Page en anglais, titre traduit. Selon Londres, l'attaque de juin a eu un effet limité, sans menace pour l'approvisionnement ; une unité du FSB est sanctionnée. Le Kremlin dénonce des accusations sans aucun fondement.",
+      "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-14",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews (édition en persan)",
+      "titre": "Aggravation de la crise dans le détroit d'Ormuz : incendie de quatre pétroliers, disparition de plusieurs marins et hausse des cours du pétrole",
+      "resume": "Page en persan, titre traduit. La marine iranienne annonce quatre pétroliers en feu après avoir heurté des mines ; l'Inde signale l'attaque d'un cargo près d'Oman, avec trois marins blessés et deux disparus.",
+      "url": "https://parsi.euronews.com/2026/12/14/four-tankers-ablaze-in-hormuz"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-13",
@@ -20,6 +98,16 @@
       "titre": "Ukraine : des frappes russes touchent un hôpital de Zaporijia et un site industriel de la région de Tchernihiv",
       "resume": "Page en anglais, titre traduit. À Zaporijia, une frappe de drone sur l'enceinte d'un hôpital fait six blessés et oblige à transférer 29 patients ; près de Tchernihiv, un site industriel prend feu, sans victime signalée.",
       "url": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv"
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "preparation",
+      "portee": "Suisse",
+      "autorite": "Office fédéral de la protection de la population (OFPP)",
+      "titre": "Information à la population dans les abris de protection : maintien en service de la radio d'urgence par ondes ultra-courtes (FM)",
+      "resume": "Après comparaison de la FM et du DAB+, la radio d'urgence suisse reste diffusée en FM ; elle permet d'atteindre environ 85 % de la population dans les abris de protection. Les appareils DAB+ la captent aussi en mode FM.",
+      "url": "https://www.babs.admin.ch/fr/newnsb/d0Q6esnrdjNC",
+      "guide": "etre-alerte"
     },
     {
       "nature": "evenement",
@@ -522,46 +610,6 @@
       "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-29",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews (édition en persan)",
-      "titre": "Les Gardiens de la révolution annoncent l'explosion et l'incendie de deux pétroliers ayant heurté des mines dans le détroit d'Ormuz",
-      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution, un superpétrolier de plus de deux millions de barils de brut a explosé sur une mine au nord de Khasab (Oman) et un second a pris feu ; non confirmé de façon indépendante.",
-      "url": "https://parsi.euronews.com/2026/11/29/iran-irgc-navy-claims-two-tankers-hit-mines-in-strait-of-hormuz"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-29",
-      "theme": "conflit",
-      "portee": "Russie et Ukraine",
-      "autorite": "Euronews",
-      "titre": "La Russie dit avoir abattu 1 000 drones ukrainiens dans la nuit",
-      "resume": "Page en anglais, titre traduit. Moscou affirme avoir abattu plus de 1 000 drones dans la nuit, au lendemain d'une annonce de plus de 1 200 ; selon le maire de Moscou, 105 drones ont été détruits à l'approche de la capitale.",
-      "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-28",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "La Russie dit avoir abattu des centaines de drones, tandis que l'Ukraine annonce la première interception d'un drone à réaction par laser",
-      "resume": "Page en anglais, titre traduit. Selon le chef de la région de Dnipropetrovsk, plus de 20 attaques de drones ont endommagé le transport à Dnipro dans la nuit du 27 au 28 novembre et blessé cinq personnes, dont un garçon de 15 ans.",
-      "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-28",
-      "theme": "conflit",
-      "portee": "Golfe d'Oman",
-      "autorite": "Euronews",
-      "titre": "L'armée américaine tire sur un navire qui a violé le blocus des ports iraniens",
-      "resume": "Page en anglais, titre traduit. Selon l'armée américaine, le Pacific Archer, parti de Bandar Abbas, a été immobilisé dans le golfe d'Oman, équipage civil indemne ; six navires mis hors d'état et 158 déroutés depuis mi-juillet.",
-      "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
-    },
-    {
       "date": "2026-11-27",
       "theme": "penurie",
       "portee": "France",
@@ -810,53 +858,6 @@
       "titre": "Le groupe de coordination pour le pétrole confirme la stabilité de l'approvisionnement dans l'Union",
       "resume": "Page en anglais, titre traduit. Réunis avec l'AIE et l'OTAN, les experts jugent l'approvisionnement pétrolier de l'UE stable pour l'instant ; les prix restent nettement au-dessus de leur niveau d'avant le conflit et le marché reste tendu.",
       "url": "https://energy.ec.europa.eu/news/oil-coordination-group-confirms-continued-supply-stability-across-eu-2026-11-13_en"
-    },
-    {
-      "date": "2026-11-13",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Déclaration de la quarante-sixième réunion du comité d'urgence du Règlement sanitaire international sur la poliomyélite",
-      "resume": "Page en anglais, titre traduit. Le comité juge à l'unanimité que la propagation internationale des poliovirus reste une urgence de santé publique de portée internationale ; les recommandations temporaires aux voyageurs sont reconduites.",
-      "url": "https://who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
-    },
-    {
-      "date": "2026-11-13",
-      "theme": "sante",
-      "portee": "Nouvelle-Aquitaine",
-      "autorite": "Agence régionale de santé (ARS) Nouvelle-Aquitaine",
-      "titre": "Communiqué de presse 2026 - L'hiver est plus précoce cette année - Le Monoxyde carbone (CO), un danger invisible mais bien réel - 13/11/2026",
-      "resume": "L'ARS rappelle qu'environ 3 000 personnes sont intoxiquées au monoxyde de carbone chaque année en France et qu'une centaine en meurent ; aérer au moins 10 minutes par jour, groupe électrogène dehors, en cas de doute le 15, le 18 ou le 112.",
-      "url": "https://www.nouvelle-aquitaine.ars.sante.fr/communique-de-presse-2026-lhiver-est-plus-precoce-cette-annee-le-monoxyde-carbone-co-un-danger",
-      "guide": "chauffage-monoxyde-de-carbone"
-    },
-    {
-      "date": "2026-11-13",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo du week-end : plus frais et sec au nord et retour des pluies au sud",
-      "resume": "Météo-France prévoit samedi des gelées parfois fortes sur un large quart nord-est, jusqu'à -5 °C localement sur les hauteurs du Massif central, puis dimanche une nouvelle perturbation pluvieuse sur tout le pays.",
-      "url": "https://meteofrance.com/actualites/meteo-temps-agite-et-pluvieux-cette-semaine"
-    },
-    {
-      "date": "2026-11-12",
-      "theme": "preparation",
-      "portee": "Luxembourg",
-      "autorite": "Lëtz prepare, portail du gouvernement luxembourgeois (Haut-Commissariat à la Protection nationale)",
-      "titre": "Comprimés d'iodure de potassium : pensez à vérifier que vous en disposez",
-      "resume": "Le Luxembourg invite chacun à vérifier qu'il dispose de comprimés d'iode, distribués gratuitement par les communes, à ne prendre que sur instruction des autorités ; ils ne sont en général pas recommandés après 45 ans.",
-      "url": "https://letzprepare.public.lu/fr/actualites/comprimes-disposition.html",
-      "guide": "accident-nucleaire-iode"
-    },
-    {
-      "date": "2026-11-12",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 12 novembre 2026",
-      "resume": "Santé publique France note une hausse du covid-19, à faible impact sur les soins ; grippe et bronchiolite restent au niveau de base, sauf en Martinique (épidémie de bronchiolite) et en Île-de-France (pré-épidémie).",
-      "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-12-novembre-2026"
     }
   ]
 }
