@@ -1,12 +1,69 @@
 {
-  "maj": "2026-12-15T05:05:07Z",
+  "maj": "2026-12-16T05:14:54Z",
   "entrees": [
+    {
+      "date": "2026-12-15",
+      "theme": "penurie",
+      "portee": "Union européenne",
+      "autorite": "Commission européenne (énergie)",
+      "titre": "Le groupe de coordination pour le gaz confirme la préparation de l'Union pour l'hiver",
+      "resume": "Page en anglais, titre traduit. Les stocks de gaz sont plus bas que les années précédentes, mais le groupe juge l'UE prête pour l'hiver, grâce à des importations de GNL très élevées ; il réexaminera la situation vers la mi-janvier.",
+      "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en"
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "preparation",
+      "portee": "Suisse",
+      "autorite": "Office fédéral de la protection de la population (OFPP)",
+      "titre": "Un cours de gestion de crise réunit des experts de l'UE, de l'OTAN et de Suisse",
+      "resume": "Du 7 au 11 décembre, 22 experts de quinze États membres de l'UE et de l'OTAN et de Suisse ont travaillé sur l'analyse des risques, la protection des infrastructures critiques, les cybermenaces et la décision sous pression.",
+      "url": "https://www.admin.ch/fr/newnsb/JbEtyzqGGR9Z"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-15",
+      "theme": "conflit",
+      "portee": "Ukraine et Russie",
+      "autorite": "Euronews",
+      "titre": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp, annonce Zelensky",
+      "resume": "C'est la première phase d'un échange de deux jours au Bélarus, les 15 et 16 décembre ; selon Donald Trump, il doit concerner 1 702 prisonniers de chaque côté. Trois trêves courtes restent prévues pendant les fêtes.",
+      "url": "https://fr.euronews.com/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-annonce-zelensky"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-15",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Ukraine : des frappes aériennes russes endommagent des maisons et une école à Zaporijia",
+      "resume": "Page en anglais, titre traduit. Les frappes ont blessé au moins neuf personnes, dont une adolescente de 13 ans, détruit en partie un établissement scolaire et endommagé 13 maisons, selon le service ukrainien des secours.",
+      "url": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-15",
+      "theme": "conflit",
+      "portee": "Moyen-Orient",
+      "autorite": "ABC News (dépêche AP)",
+      "titre": "L'Arabie saoudite intercepte un missile houthi dirigé vers Riyad, et autres nouvelles du Moyen-Orient",
+      "resume": "Page en anglais, titre traduit. La coalition menée par Riyad dit avoir détruit un missile tiré le 15 décembre. La veille, un méthanier qatari a été endommagé par un projectile non identifié dans le détroit d'Ormuz, selon son copropriétaire.",
+      "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086"
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée",
+      "resume": "Les besoins en médicaments de l'hiver sont couverts ; 14 molécules sont suivies chaque semaine. Le Tamiflu 6 mg/ml en suspension buvable présente un risque de tensions : il est à réserver, si possible, aux doses inférieures à 30 mg.",
+      "url": "https://ansm.sante.fr/actualites/infections-respiratoires-en-hausse-la-couverture-des-besoins-en-produits-de-sante-hivernaux-reste-assuree"
+    },
     {
       "date": "2026-12-14",
       "theme": "meteo",
       "portee": "France",
       "autorite": "Météo-France",
-      "titre": "Météo : temps plus perturbé en fin de semaine",
+      "titre": "Météo : pluies et vent en fin de semaine",
       "resume": "Pluies de la Bretagne vers le reste du pays mercredi soir et jeudi, parfois soutenues en vallée du Rhône et en Provence ; samedi, coup de vent possible près des côtes de la Manche et de l'Atlantique. Températures au-dessus des normales.",
       "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine",
       "guide": "tempete"
@@ -580,36 +637,6 @@
       "url": "https://parsi.euronews.com/2026/12/01/rgc-claims-three-tankers-hit-naval-mines-in-the-strait-of-hormuz"
     },
     {
-      "nature": "evenement",
-      "date": "2026-11-30",
-      "theme": "conflit",
-      "portee": "Estonie",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Les derniers voyageurs passent d'Estonie en Russie avant la fermeture de la frontière après une tentative présumée de sabotage",
-      "resume": "Page en anglais, titre traduit. L'Estonie ferme pour au moins six mois ses postes-frontières routiers et piétons avec la Russie, après une tentative d'incendie déjouée contre une usine de drones qu'elle attribue à Moscou, qui dément.",
-      "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-30",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "ABC News (dépêche AP)",
-      "titre": "Les attaques aériennes russes touchent des sites énergétiques dans six régions d'Ukraine à l'approche de l'hiver",
-      "resume": "Page en anglais, titre traduit. Selon Kyiv, des frappes nocturnes ont visé des installations énergétiques dans six régions et une attaque a blessé 11 personnes, dont deux enfants, à Zaporijjia ; Moscou dit avoir abattu 161 drones.",
-      "url": "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-11-29",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "ABC News (dépêche AP)",
-      "titre": "Les attaques russes tuent au moins trois personnes en Ukraine, Moscou dit avoir abattu plus de 1 000 drones",
-      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, des frappes russes ont fait un mort à Odessa, un à Zaporijjia et un à Krementchouk ; 101 des 140 drones lancés dans la nuit ont été abattus ou neutralisés.",
-      "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552"
-    },
-    {
       "date": "2026-11-27",
       "theme": "penurie",
       "portee": "France",
@@ -831,33 +858,6 @@
       "resume": "Météo-France annonce une succession de perturbations océaniques cette semaine : pluies parfois soutenues, rafales pouvant atteindre ou dépasser 80 à 100 km/h mardi dans le nord-ouest, neige sur le relief, surtout dans les Alpes.",
       "url": "https://meteofrance.com/actualites/meteo-defile-de-perturbations-cette-semaine",
       "guide": "tempete"
-    },
-    {
-      "date": "2026-11-16",
-      "theme": "penurie",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (énergie)",
-      "titre": "Le groupe de coordination pour l'électricité estime le marché européen de l'électricité préparé pour l'hiver",
-      "resume": "Page en anglais, titre traduit. Réuni le 12 novembre, le groupe juge que l'UE devrait disposer de ressources suffisantes pour couvrir sa demande d'électricité de l'hiver 2026-2027, tout en continuant à surveiller le marché de près.",
-      "url": "https://energy.ec.europa.eu/news/electricity-coordination-group-considers-eu-electricity-market-prepared-winter-2026-11-16_en"
-    },
-    {
-      "date": "2026-11-15",
-      "theme": "sante",
-      "portee": "République démocratique du Congo",
-      "autorite": "Organisation mondiale de la santé (OMS), bureau régional de l'Afrique",
-      "titre": "Six mois après, l'accès aux communautés difficiles à atteindre est essentiel pour enrayer l'épidémie d'Ebola",
-      "resume": "Page en anglais, titre traduit. Six mois après le début de l'épidémie due au virus Bundibugyo, l'OMS compte plus de 11 000 cas et 5 400 décès en RDC, avec 400 à 500 nouveaux cas encore signalés chaque semaine.",
-      "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/six-months-accessing-hard-reach-communities-key-halting-ebola-outbreak"
-    },
-    {
-      "date": "2026-11-13",
-      "theme": "penurie",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (énergie)",
-      "titre": "Le groupe de coordination pour le pétrole confirme la stabilité de l'approvisionnement dans l'Union",
-      "resume": "Page en anglais, titre traduit. Réunis avec l'AIE et l'OTAN, les experts jugent l'approvisionnement pétrolier de l'UE stable pour l'instant ; les prix restent nettement au-dessus de leur niveau d'avant le conflit et le marché reste tendu.",
-      "url": "https://energy.ec.europa.eu/news/oil-coordination-group-confirms-continued-supply-stability-across-eu-2026-11-13_en"
     }
   ]
 }

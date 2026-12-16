@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-15T05:04:45Z",
-  "releve": "2026-12-15",
+  "maj": "2026-12-16T05:14:55Z",
+  "releve": "2026-12-16",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -37,35 +37,35 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2026-12-15",
+        "texte": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp au Bélarus. C'est la première phase d'un échange prévu sur deux jours, qui doit concerner 1 702 prisonniers de chaque côté selon Donald Trump.",
+        "source": {
+          "titre": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp (Euronews, 15 décembre 2026)",
+          "url": "https://fr.euronews.com/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-annonce-zelensky"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "texte": "À Zaporijia, des frappes russes blessent au moins neuf personnes, dont une adolescente de 13 ans, détruisent en partie un établissement scolaire et endommagent 13 maisons, selon le service ukrainien des secours.",
+        "source": {
+          "titre": "Ukraine : des frappes aériennes russes endommagent des maisons et une école à Zaporijia (Euronews, 15 décembre 2026)",
+          "url": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "texte": "Devant le Conseil de sécurité, l'ONU décrit des frappes presque quotidiennes sur l'énergie ukrainienne depuis fin septembre. Plus de 90 % des équipements des centrales thermiques étaient hors service fin novembre, selon Kyiv ; des familles passent jusqu'à 20 heures par jour sans électricité.",
+        "source": {
+          "titre": "En Ukraine, la guerre s'intensifie malgré l'annonce d'une trêve de Noël (ONU Info, 14 décembre 2026)",
+          "url": "https://news.un.org/fr/story/2026/12/1160007"
+        }
+      },
+      {
         "date": "2026-12-14",
         "texte": "Le ministère russe de la Défense confirme trois trêves en Ukraine : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier, avec l'arrêt des tirs d'artillerie, des frappes et des drones. Kyiv et l'Union européenne soutiennent l'initiative.",
         "source": {
           "titre": "Le ministère russe de la Défense confirme les trêves des fêtes (Euronews, 14 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "texte": "Une attaque russe contre un train de banlieue tue une femme dans la région de Dnipropetrovsk ; deux autres morts sont ensuite signalés à Dnipro. Le bilan des frappes du 11 décembre contre deux bus à Zaporijia est porté à 27 morts et 50 blessés.",
-        "source": {
-          "titre": "La Russie touche des trains et des hôpitaux en Ukraine ; l'Ukraine frappe des dépôts à Taganrog et Voronej (Euronews, 14 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
-        }
-      },
-      {
-        "date": "2026-12-11",
-        "texte": "Des frappes russes font au moins 32 morts à travers l'Ukraine, selon les autorités régionales. À Zaporijia, un missile frappe un bus, faisant 20 morts et 11 blessés, et une autre frappe touche un minibus, faisant 5 morts et 7 blessés.",
-        "source": {
-          "titre": "Les frappes russes font au moins 32 morts et des dizaines de blessés à travers l'Ukraine (Euronews, 11 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
-        }
-      },
-      {
-        "date": "2026-12-09",
-        "texte": "Selon un rapport du Haut-Commissariat de l'ONU aux droits de l'homme, au moins 2 087 civils ont été tués et 12 390 blessés du 1er juin au 30 novembre 2026 en territoire contrôlé par le gouvernement ukrainien, 76 % de plus qu'un an plus tôt. Seuls les premiers mois de l'invasion de 2022 avaient été plus meurtriers.",
-        "source": {
-          "titre": "En Ukraine, les dommages aux civils au plus haut depuis 2022, selon un nouveau rapport de l'ONU (HCDH, 9 décembre 2026)",
-          "url": "https://ukraine.ohchr.org/en/In-Ukraine-Civilian-Harm-Highest-since-2022-New-UN-Human-Rights-Report-Finds"
         }
       },
       {
@@ -79,10 +79,18 @@
     ],
     "climat": [
       {
+        "date": "2026-12-15",
+        "texte": "En Chine, un séisme survenu le 14 décembre dans la province du Gansu fait au moins 62 morts et plus de 150 blessés. Plus de 7 000 personnes sont relogées par un froid qui pourrait atteindre -15 °C. Les médias d'État donnent une magnitude de 5,8, l'institut américain USGS 5,4.",
+        "source": {
+          "titre": "Chine : les déplacés du séisme face au gel (Euronews, 15 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
+        }
+      },
+      {
         "date": "2026-12-14",
         "texte": "Météo-France prévoit une fin de semaine plus perturbée : pluies parfois soutenues jeudi en vallée du Rhône et en Provence, puis, samedi, un coup de vent possible près des côtes de la Manche et de l'Atlantique. Les températures restent au-dessus des moyennes de saison.",
         "source": {
-          "titre": "Météo : temps plus perturbé en fin de semaine (Météo-France, 14 décembre 2026)",
+          "titre": "Météo : pluies et vent en fin de semaine (Météo-France, 14 décembre 2026)",
           "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine"
         }
       },
@@ -103,14 +111,6 @@
         }
       },
       {
-        "date": "2026-12-07",
-        "texte": "La ministre de la Transition écologique, Monique Barbut, présente un plan d'accélération de l'adaptation de la France au changement climatique, pour mieux préparer le pays dès l'été prochain après un été de canicules, de sécheresses et de grands feux de forêt.",
-        "source": {
-          "titre": "Plan d'accélération de l'adaptation de la France au changement climatique (ministère de la Transition écologique, 7 décembre 2026)",
-          "url": "https://www.ecologie.gouv.fr/presse/plan-dacceleration-ladaptation-france-changement-climatique"
-        }
-      },
-      {
         "date": "2026-12-03",
         "texte": "Selon le bilan de Météo-France, 2026 est l'année la plus chaude jamais enregistrée en France depuis 1900 : 15,0 °C en moyenne estimée, 2,0 °C au-dessus de la normale 1991-2020. Plus de 100 700 hectares ont brûlé, un record depuis 1976, et 73 départements ont connu au moins une vigilance rouge canicule.",
         "source": {
@@ -121,27 +121,27 @@
     ],
     "energie": [
       {
-        "date": "2026-12-14",
-        "texte": "Le 14 décembre à 9 h, 95 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; 5 % manquent d'au moins un carburant, avec les parts les plus élevées dans le Grand Est (10 %) et en Île-de-France (9 %), puis en Centre-Val de Loire et dans les Pays de la Loire (6 %).",
+        "date": "2026-12-15",
+        "texte": "Le groupe européen de coordination pour le gaz juge l'Union prête pour l'hiver : les stocks sont plus bas que les années précédentes, mais les importations de gaz naturel liquéfié sont très élevées depuis plusieurs semaines. Il réexaminera son évaluation vers la mi-janvier.",
         "source": {
-          "titre": "Disponibilités des carburants dans les stations-service, relevé du 14 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
+          "titre": "Le groupe de coordination pour le gaz confirme la préparation pour l'hiver (Commission européenne, 15 décembre 2026)",
+          "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "texte": "Le 15 décembre à 9 h, 96 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; 4 % manquent d'au moins un carburant, contre 5 % la veille. La part la plus élevée est relevée dans le Grand Est (9 %).",
+        "source": {
+          "titre": "Disponibilités des carburants dans les stations-service, relevé du 15 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
         }
       },
       {
-        "date": "2026-12-14",
-        "texte": "Le Brent pour livraison en février remonte d'environ 1,3 %, à 85,91 $ le baril, alors que l'Iran annonce quatre pétroliers en feu dans le détroit d'Ormuz et que l'Inde signale l'attaque d'un cargo près d'Oman.",
+        "date": "2026-12-11",
+        "texte": "L'Agence internationale de l'énergie constate en novembre un recul de 38 millions de barils des stocks mondiaux de pétrole et une offre en baisse de 2,3 millions de barils par jour. Elle prévoit un marché excédentaire en 2027, avec des risques importants.",
         "source": {
-          "titre": "Aggravation de la crise dans le détroit d'Ormuz et hausse des cours du pétrole (Euronews en persan, 14 décembre 2026)",
-          "url": "https://parsi.euronews.com/2026/12/14/four-tankers-ablaze-in-hormuz"
-        }
-      },
-      {
-        "date": "2026-12-13",
-        "texte": "Sur la semaine close le 12 décembre, le Brent pour livraison en février recule de 7,5 %, à 84,77 $ le baril, son plus bas niveau depuis août. L'Agence internationale de l'énergie prévoit désormais un excédent d'environ 2,5 millions de barils par jour en 2027.",
-        "source": {
-          "titre": "Les tensions dans le détroit d'Ormuz peuvent-elles inverser la baisse des prix du pétrole ? (Euronews en persan, 13 décembre 2026)",
-          "url": "https://parsi.euronews.com/2026/12/13/tensions-in-the-strait-of-hormuz-could-reverse-the-downward-trend-in-oil-prices"
+          "titre": "Rapport sur le marché pétrolier, décembre 2026 (Agence internationale de l'énergie, 11 décembre 2026)",
+          "url": "https://www.iea.org/reports/oil-market-report-december-2026"
         }
       },
       {
@@ -205,11 +205,19 @@
     ],
     "conflits-monde": [
       {
-        "date": "2026-12-14",
-        "texte": "La marine iranienne annonce que quatre pétroliers ont pris feu dans l'est du détroit d'Ormuz après avoir heurté des mines. L'Inde signale l'attaque d'un cargo près de Khasab, à Oman : trois marins blessés et deux disparus. Le Koweït dit avoir détruit des drones hostiles.",
+        "date": "2026-12-15",
+        "texte": "La coalition menée par l'Arabie saoudite dit avoir détruit un missile houthi tiré vers Riyad. Au Yémen, le ministère de la Santé des Houthis annonce quatre morts, dont trois enfants, dans une frappe aérienne à Taëz qu'ils attribuent à Riyad, sans réaction saoudienne immédiate.",
         "source": {
-          "titre": "Aggravation de la crise dans le détroit d'Ormuz : quatre pétroliers en feu, des marins disparus (Euronews en persan, 14 décembre 2026)",
-          "url": "https://parsi.euronews.com/2026/12/14/four-tankers-ablaze-in-hormuz"
+          "titre": "L'Arabie saoudite intercepte un missile houthi dirigé vers Riyad (ABC News, AP, 15 décembre 2026)",
+          "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "texte": "L'agence maritime britannique UKMTO confirme quatre attaques contre des navires le lundi 14 décembre dans la zone du détroit d'Ormuz. Un méthanier a pris feu dans sa salle des machines au large d'Oman ; son équipage est sain et sauf.",
+        "source": {
+          "titre": "Iran, suivi en direct : plusieurs navires attaqués dans le détroit d'Ormuz, selon l'UKMTO (ABC News, 15 décembre 2026)",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
         }
       },
       {
@@ -218,14 +226,6 @@
         "source": {
           "titre": "L'escalade des violences dans le Nil Bleu, au Soudan, déplace des milliers de personnes (ONU Info, 14 décembre 2026)",
           "url": "https://news.un.org/en/story/2026/12/1168997"
-        }
-      },
-      {
-        "date": "2026-12-13",
-        "texte": "Au Yémen, les Houthis affirment qu'une frappe attribuée à l'Arabie saoudite a tué neuf personnes, dont six enfants, dans une maison de la province de Saada. L'agence AP n'a pas pu le vérifier de façon indépendante et Riyad n'a pas répondu à ses questions.",
-        "source": {
-          "titre": "Les Houthis disent qu'une frappe saoudienne a tué six enfants (ABC News, AP, 13 décembre 2026)",
-          "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
         }
       },
       {
@@ -247,6 +247,14 @@
     ],
     "nucleaire": [
       {
+        "date": "2026-12-15",
+        "texte": "La Corée du Nord annonce vouloir renforcer ses capacités nucléaires : un haut responsable du parti au pouvoir invoque les politiques militaires des États-Unis, de la Corée du Sud et du Japon. Selon le directeur général de l'AIEA, son arsenal approche de 100 armes et grandit très vite.",
+        "source": {
+          "titre": "La Corée du Nord invoque des menaces pour justifier un changement de politique nucléaire (Euronews, avec l'AFP, 15 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift"
+        }
+      },
+      {
         "date": "2026-12-14",
         "texte": "L'accord nucléaire civil signé en juillet par les États-Unis et l'Arabie saoudite, qui devait prendre effet le 14 décembre, reste incertain : Washington pousse Riyad à reconnaître Israël. Le texte n'autorise pas le transfert de technologie d'enrichissement de l'uranium.",
         "source": {
@@ -263,16 +271,8 @@
         }
       },
       {
-        "date": "2026-12-04",
-        "texte": "À Sarov, à 400 km à l'est de Moscou, une explosion suivie d'un incendie sur un site de production du principal centre de recherche nucléaire russe tue cinq employés. Le centre exclut toute menace pour les matières fissiles, la population et l'environnement ; les secours relèvent une radioactivité normale.",
-        "source": {
-          "titre": "Une explosion tue cinq employés au centre de recherche nucléaire russe de Sarov (Euronews, 4 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
-        }
-      },
-      {
         "date": "2026-12-02",
-        "texte": "Depuis la perte de sa dernière ligne électrique, le 25 novembre, la centrale de Zaporijia fonctionne sur ses groupes électrogènes, pour la 28e fois depuis le début de la guerre ; l'AIEA juge son alimentation « extrêmement peu fiable ». Rosatom propose un cessez-le-feu local dès le 5 décembre pour réparer la ligne.",
+        "texte": "La centrale de Zaporijia a perdu sa dernière ligne électrique le 25 novembre et est passée sur ses groupes électrogènes, pour la 28e fois depuis le début de la guerre. L'AIEA juge son alimentation « extrêmement peu fiable ». Rosatom a proposé un cessez-le-feu local à partir du 5 décembre pour réparer la ligne.",
         "source": {
           "titre": "La Russie propose à l'Ukraine une trêve près de la centrale de Zaporijia : à quel point la situation est-elle grave ? (Euronews en russe, 2 décembre 2026)",
           "url": "https://ru.euronews.com/2026/12/02/ru-russia-has-proposed-a-ceasefire-to-ukraine-near-the-zaporizhzhia-nuclear-power-station"
@@ -288,6 +288,14 @@
       }
     ],
     "cyberattaques": [
+      {
+        "date": "2026-12-15",
+        "texte": "Le Parlement adopte définitivement la loi sur la résilience des infrastructures critiques et la cybersécurité, qui transpose trois directives européennes. Environ 15 000 entités seront concernées par les règles de cybersécurité, dont près de 1 500 collectivités et organismes locaux, contre environ 500 auparavant.",
+        "source": {
+          "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Sénat, 15 décembre 2026)",
+          "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite.html"
+        }
+      },
       {
         "date": "2026-12-14",
         "texte": "Le Royaume-Uni attribue à une unité du FSB russe une cyberattaque menée en juin contre une cible de son secteur de l'énergie, et la sanctionne. Londres parle d'un effet limité, sans menace pour l'approvisionnement ; le Kremlin dénonce des accusations sans fondement.",
@@ -310,14 +318,6 @@
         "source": {
           "titre": "Nestlé enquête sur une fuite de données, les pirates réclament 80 millions de dollars (Euronews, avec l'AFP, 10 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto"
-        }
-      },
-      {
-        "date": "2026-12-09",
-        "texte": "Le Royaume-Uni lance un plan national d'action cyber de plus de 40 mesures, dont l'interdiction des rançons dans le secteur public et les infrastructures critiques. Son ministre de la Sécurité impute très probablement à l'Iran une attaque de juillet contre des équipements industriels.",
-        "source": {
-          "titre": "Le Royaume-Uni dévoile un plan de cyberdéfense face aux menaces de l'IA et des pirates iraniens (Euronews, 9 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/09/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-threats"
         }
       },
       {
@@ -374,43 +374,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-15",
-      "texte": "Le 14 décembre, Moscou confirme trois trêves en Ukraine : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier. Kyiv et l'Union européenne soutiennent l'initiative. D'ici là, les frappes continuent : un train de banlieue est touché dans la région de Dnipropetrovsk, et le bilan de l'attaque de deux bus à Zaporijia, le 11 décembre, atteint 27 morts. Ces trêves courtes n'ont pas commencé et ne changent pas le score : seul un cessez-le-feu effectif changerait le palier du repère.",
-      "aSurveiller": "Le respect de la première trêve, du 24 au 26 décembre, l'échange de prisonniers annoncé, le point de l'ONU sur les civils tués en novembre et tout incident aux frontières de l'Union."
+      "date": "2026-12-16",
+      "texte": "Le 15 décembre, l'Ukraine et la Russie échangent 500 prisonniers de chaque camp, première phase d'un échange prévu sur deux jours. Les frappes continuent, avec au moins neuf blessés à Zaporijia, et l'ONU décrit un réseau électrique ukrainien très endommagé au début de l'hiver. Trois trêves courtes sont confirmées à partir du 24 décembre. Le score ne change pas : seul un cessez-le-feu effectif changerait le palier du repère, et le chiffre de l'ONU sur les civils tués en novembre n'est pas encore paru.",
+      "aSurveiller": "La suite de l'échange de prisonniers, le 16 décembre, le respect de la première trêve, du 24 au 26, le point de l'ONU sur les civils tués en novembre et tout incident aux frontières de l'Union."
     },
     "climat": {
-      "date": "2026-12-15",
-      "texte": "Météo-France annonce une fin de semaine plus perturbée, avec des pluies parfois soutenues jeudi dans le Sud-Est et un coup de vent possible samedi près des côtes de la Manche et de l'Atlantique. La carte du 14 décembre à 6 h ne plaçait aucun département en vigilance orange ou rouge pour les 14 et 15 décembre. En Équateur, El Niño a causé au moins 63 décès depuis août. Selon Copernicus, 2026 dépassera presque certainement +1,5 °C, ce que le score prend déjà en compte : il ne change pas.",
-      "aSurveiller": "Les vigilances vent et pluie-inondation de Météo-France à partir de jeudi 17 décembre, et le bilan annuel 2026 de Copernicus, attendu en janvier."
+      "date": "2026-12-16",
+      "texte": "En France, Météo-France prévoit des pluies parfois soutenues jeudi en vallée du Rhône et en Provence, puis un coup de vent possible samedi près des côtes de la Manche et de l'Atlantique. La carte du 15 décembre à 6 h ne plaçait aucun département en vigilance orange ou rouge pour les 15 et 16 décembre. En Chine, un séisme, sans lien avec le climat, a fait au moins 62 morts. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Les vigilances vent et pluie-inondation de Météo-France du 17 au 20 décembre, au début des vacances de Noël, et le bilan annuel 2026 de Copernicus, attendu en janvier."
     },
     "energie": {
-      "date": "2026-12-15",
-      "texte": "Le Brent à terme remonte à 85,91 $ le 14 décembre, après une semaine de net recul, alors que les incidents contre les navires se poursuivent à Ormuz. En France, 5 % des stations-service manquaient d'au moins un carburant le 14 décembre à 9 h, contre environ 3 % la veille à la même heure, avec 10 % dans le Grand Est. La dernière cotation quotidienne du Brent publiée par l'EIA date du 8 décembre : la moyenne depuis janvier reste d'environ 96,4 $ et le score ne change pas.",
-      "aSurveiller": "Les prix quotidiens du Brent publiés par l'EIA, la part de stations-service en difficulté en France, l'indice FAO de décembre, attendu début janvier, et les incidents contre les navires à Ormuz."
+      "date": "2026-12-16",
+      "texte": "L'Union est prête pour l'hiver selon son groupe de coordination pour le gaz, malgré des stocks plus bas que les années précédentes : elle compte sur des importations élevées de gaz naturel liquéfié, alors qu'un méthanier a été touché près d'Ormuz. En France, 4 % des stations-service manquaient d'au moins un carburant le 15 décembre, contre 5 % la veille. La dernière cotation du Brent publiée par l'EIA date du 8 décembre : la moyenne depuis janvier reste d'environ 96,4 $ et le score ne change pas.",
+      "aSurveiller": "Les incidents contre les navires à Ormuz, les prix quotidiens du Brent publiés par l'EIA, l'indice FAO de décembre, attendu début janvier, et le point européen sur le gaz, vers la mi-janvier."
     },
     "epidemies": {
-      "date": "2026-12-15",
-      "texte": "En France, la grippe est en épidémie dans dix régions de métropole, contre huit au bulletin du 9 décembre, avec un pic probable fin décembre en Île-de-France et dans les Hauts-de-France ; l'ECDC rappelle les gestes de prévention avant les fêtes. En RDC, l'épidémie d'Ebola dépasse 13 200 cas confirmés ; l'ECDC juge le risque très faible pour les habitants de l'Union. Les experts de l'OMS sur la vaccination tiennent une réunion extraordinaire le 15 décembre. Le score ne change pas.",
-      "aSurveiller": "L'avis des experts de l'OMS sur la vaccination, le bulletin de Santé publique France du 16 décembre et la prochaine mise à jour de l'ECDC sur Ebola."
+      "date": "2026-12-16",
+      "texte": "En France, la grippe est en épidémie dans dix régions de métropole, avec un pic probable fin décembre en Île-de-France et dans les Hauts-de-France. L'Agence du médicament indique que les besoins en produits de l'hiver sont couverts, avec un risque de tensions sur le Tamiflu en suspension buvable. En RDC, l'épidémie d'Ebola dépasse 13 200 cas confirmés ; l'ECDC juge le risque très faible pour les habitants de l'Union. Le score ne change pas.",
+      "aSurveiller": "L'avis des experts de l'OMS sur la vaccination contre Ebola, réunis le 15 décembre, le prochain bulletin de Santé publique France sur la grippe et la mise à jour de l'ECDC sur Ebola."
     },
     "conflits-monde": {
-      "date": "2026-12-15",
-      "texte": "À Ormuz, la marine iranienne annonce quatre pétroliers en feu, et l'Inde deux marins disparus après l'attaque d'un cargo près d'Oman. Au Yémen, les Houthis imputent à l'Arabie saoudite une frappe qui aurait tué neuf personnes dans une maison, sans vérification indépendante. Au Soudan, plus de 137 000 personnes ont fui dans l'État du Nil Bleu en six semaines. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Les incidents contre les navires à Ormuz et en mer Rouge, les échanges de frappes entre les Houthis et l'Arabie saoudite, l'accès humanitaire à Taëz et au Soudan."
+      "date": "2026-12-16",
+      "texte": "Les attaques contre les navires se multiplient près du détroit d'Ormuz : quatre ont été confirmées pour la seule journée du 14 décembre, dont une contre un méthanier. L'Arabie saoudite dit avoir intercepté un missile houthi tiré vers Riyad, et les Houthis lui attribuent une frappe meurtrière à Taëz. Au Soudan, les violences dans l'État du Nil Bleu continuent de chasser des habitants. Le score ne bouge pas : il repose sur les chiffres annuels de 2025, les derniers publiés.",
+      "aSurveiller": "Les incidents contre les navires à Ormuz, les échanges de frappes entre les Houthis et l'Arabie saoudite, l'accès humanitaire à Taëz et au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-15",
-      "texte": "L'entrée en vigueur de l'accord nucléaire civil entre les États-Unis et l'Arabie saoudite, attendue le 14 décembre, reste incertaine ; Washington affirme que le texte comporte des garanties contre un usage militaire. Aucun nouveau point de l'AIEA sur la centrale de Zaporijia n'a pu être consulté pour ce relevé. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran et toute reprise d'échanges sur le contrôle des armes nucléaires."
+      "date": "2026-12-16",
+      "texte": "La Corée du Nord annonce vouloir renforcer ses capacités nucléaires et promet de nouvelles mesures lors d'une réunion du parti en fin d'année. Les inspecteurs de l'AIEA restent absents d'Iran, selon Téhéran. Pour la centrale de Zaporijia, les derniers points de l'AIEA n'ont pas pu être consultés pour ce relevé. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran, les annonces nord-coréennes de fin d'année et le réglage de l'horloge de l'Apocalypse, en janvier."
     },
     "cyberattaques": {
-      "date": "2026-12-15",
-      "texte": "Le 14 décembre, le Royaume-Uni attribue au FSB russe une cyberattaque menée en juin contre son secteur de l'énergie, à l'effet limité et sans menace pour l'approvisionnement ; le Kremlin dément. En Grèce, des services électroniques de l'État ont été suspendus par précaution après une attaque signalée le 10 décembre, sans fuite de données de citoyens constatée à ce stade. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
-      "aSurveiller": "Toute attaque contre un service essentiel en France, les suites de l'attaque en Grèce et de la fuite de données chez Nestlé, et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-16",
+      "texte": "Le Parlement a définitivement adopté, le 15 décembre, la loi sur la résilience des infrastructures critiques et la cybersécurité : environ 15 000 entités devront mieux se protéger, contre environ 500 auparavant. La veille, le Royaume-Uni avait attribué au FSB russe une attaque contre son secteur de l'énergie, à l'effet limité ; le Kremlin dément. Pour un foyer, l'effet le plus probable d'une attaque reste une panne de service. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
+      "aSurveiller": "La promulgation de la loi, attendue sous 15 jours sauf saisine du Conseil constitutionnel, toute attaque contre un service essentiel en France et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-15",
-      "texte": "Aucun nouvel attentat dans l'Union n'a été relevé, dans les sources consultées, depuis la fusillade du 7 novembre à Cracovie. Les marchés de Noël restent sous surveillance en Europe, après la fermeture temporaire de celui de Trèves fin novembre. En France, aucun changement du plan Vigipirate n'a été trouvé : il reste au stade « vigilance renforcée », en vigueur depuis juin. Le score ne change pas.",
+      "date": "2026-12-16",
+      "texte": "Les recherches du jour n'ont fait apparaître ni nouvel attentat dans l'Union, ni changement du plan Vigipirate : en France, il reste au stade « vigilance renforcée », en vigueur depuis juin. La période des fêtes concentre l'attention sur les marchés de Noël, après l'arrestation d'un suspect à Trèves, en Allemagne, fin novembre. Le score ne change pas : il repose sur le niveau Vigipirate et sur les 45 attentats recensés par Europol pour 2025.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -851,6 +851,20 @@
     },
     {
       "date": "2026-12-15",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.82,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-16",
       "global": 65.72,
       "dimensions": {
         "guerre-europe": 89.52,
