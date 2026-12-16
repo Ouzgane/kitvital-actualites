@@ -280,8 +280,11 @@
    "signes": 779,
    "note": "Lot 3, sujet choisi par le porteur le 1er décembre 2026. Animation faite par Claude (pare-72h, branche reseaux-lot3, reseaux/videos/, légende dans legendes.md) ; les vidéos Scene Comet restent réservées à TikTok. Page annoncée : /guides/etre-alerte (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 1er décembre (FINISHED en 26 à 37 secondes, non publié).",
    "lot": 3,
-   "statut": "valide",
-   "valide_le": "2026-12-08"
+   "statut": "publie",
+   "valide_le": "2026-12-08",
+   "publie_le": "2026-12-16T12:17:08+01:00",
+   "lien": "https://www.instagram.com/reel/DhAebNNh6GB/",
+   "media_id": "17976569553172214"
   },
   {
    "date": "2026-12-13",
