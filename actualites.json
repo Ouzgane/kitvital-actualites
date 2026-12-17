@@ -1,6 +1,54 @@
 {
-  "maj": "2026-12-16T05:14:54Z",
+  "maj": "2026-12-17T05:08:56Z",
   "entrees": [
+    {
+      "date": "2026-12-16",
+      "theme": "sante",
+      "portee": "France",
+      "autorite": "Santé publique France",
+      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 16 décembre 2026.",
+      "resume": "Page en anglais, titre traduit. La grippe est en épidémie dans toutes les régions de métropole, sauf en Corse ; la bronchiolite l'est dans la plupart. À l'hôpital, le covid-19 dépasse son niveau des deux années précédentes.",
+      "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-16-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "infrastructures",
+      "portee": "Union européenne",
+      "autorite": "Commission européenne (énergie)",
+      "titre": "La Commission publie une nouvelle étude sur la cybersécurité des secteurs du gaz, du pétrole et de l'hydrogène",
+      "resume": "Page en anglais, titre traduit. L'étude propose une méthode d'évaluation des risques, des scénarios de menace et des mesures de protection ; elle a nourri le paquet sur la sécurité énergétique adopté le 2 décembre.",
+      "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-16",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Au moins sept morts dans des frappes russes sur Kyiv, malgré le début d'un échange de prisonniers sur deux jours",
+      "resume": "Page en anglais, titre traduit. Des missiles font au moins sept morts et douze blessés à Kyiv le 15 décembre, de nuit ; le chauffage est coupé dans deux quartiers. Les autorités signalent trois autres morts dans le pays.",
+      "url": "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-16",
+      "theme": "conflit",
+      "portee": "Ukraine et Russie",
+      "autorite": "Euronews",
+      "titre": "L'échange de prisonniers entre l'Ukraine et la Russie s'achève au Bélarus, sous la supervision d'émissaires américains",
+      "resume": "Page en anglais, titre traduit. Chaque camp libère 502 prisonniers le 16 décembre, après 500 la veille. Selon l'ambassadeur de Russie au Bélarus, jusqu'à 700 autres de chaque côté pourraient être échangés d'ici la fin de l'année.",
+      "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-16",
+      "theme": "penurie",
+      "portee": "Golfe",
+      "autorite": "Euronews",
+      "titre": "Le Qatar semble relancer presque toutes ses unités de gaz liquéfié intactes, alors qu'un autre navire est touché à Ormuz",
+      "resume": "Page en anglais, titre traduit. Un méthanier de la compagnie qatarienne Nakilat est endommagé dans le détroit le 14 décembre, sans blessé. Au moins 11 des 12 unités utilisables de Ras Laffan seraient actives, selon une analyse de Bloomberg.",
+      "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+    },
     {
       "date": "2026-12-15",
       "theme": "penurie",
@@ -48,6 +96,16 @@
       "titre": "L'Arabie saoudite intercepte un missile houthi dirigé vers Riyad, et autres nouvelles du Moyen-Orient",
       "resume": "Page en anglais, titre traduit. La coalition menée par Riyad dit avoir détruit un missile tiré le 15 décembre. La veille, un méthanier qatari a été endommagé par un projectile non identifié dans le détroit d'Ormuz, selon son copropriétaire.",
       "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086"
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "preparation",
+      "portee": "Norvège",
+      "autorite": "Gouvernement norvégien (ministère de la Justice et de la Préparation)",
+      "titre": "Comment planifier un Noël en toute sécurité",
+      "resume": "Page en norvégien, titre traduit. Prudence avec les bougies et les appareils électriques, détecteurs de fumée et extincteur vérifiés, exercice d'évacuation en famille ; radio à piles, eau et moyen de se chauffer sous la main.",
+      "url": "https://regjeringen.no/no/aktuelt/slik-kan-du-planlegge-for-ei-trygg-jul/id3197015",
+      "guide": "kit-urgence-72h"
     },
     {
       "date": "2026-12-14",
@@ -588,16 +646,6 @@
       "url": "https://www.euronews.com/2026/12/02/spanish-frigate-joins-eus-first-boarding-of-shadow-fleet-tanker"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-02",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Une attaque russe prive d'électricité toute la ville de Tchernihiv, dans le nord de l'Ukraine, selon les autorités",
-      "resume": "Page en anglais, titre traduit. Selon les autorités locales, une installation énergétique endommagée a privé toute la ville de courant, sous 0 °C ; à Kharkiv, une frappe sur la gare routière a fait six morts et huit blessés selon le maire.",
-      "url": "https://www.euronews.com/2026/12/02/russian-strike-on-bus-station-in-ukraines-kharkiv-kills-at-least-six-mayor-says"
-    },
-    {
       "date": "2026-12-01",
       "theme": "meteo",
       "portee": "France",
@@ -615,26 +663,6 @@
       "titre": "Grippe et covid-19 : se faire vacciner avant les fêtes de fin d'année",
       "resume": "L'ARS appelle les personnes à risque à se faire vacciner sans attendre, la protection mettant une dizaine de jours à s'installer ; mi-novembre, 31,1 % des personnes ciblées étaient vaccinées. La région est en phase pré-épidémique de grippe.",
       "url": "https://www.hauts-de-france.ars.sante.fr/grippe-et-covid-19-se-faire-vacciner-avant-les-fetes-de-fin-dannee-0"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-01",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Guerre en Ukraine : frappes massives russes, des logements et des infrastructures touchés",
-      "resume": "Selon Kyiv, la Russie a lancé dans la nuit 4 missiles balistiques, 36 de croisière et une centaine de drones ; à Kyiv, 5 morts et au moins 58 blessés selon le maire, électricité, eau et chauffage coupés.",
-      "url": "https://fr.euronews.com/2026/12/01/guerre-en-ukraine-frappes-massives-russes-des-logements-et-des-infrastructures-touches"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-01",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews (édition en persan)",
-      "titre": "Les Gardiens de la révolution annoncent l'explosion de trois pétroliers dans le détroit d'Ormuz ; les cours du pétrole montent alors que le trafic des cargaisons est perturbé",
-      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution, trois pétroliers ont heurté des mines en sortant du détroit tôt le 1er décembre ; ni les navires ni le sort des équipages ne sont précisés. Le Brent prend 1,19 $.",
-      "url": "https://parsi.euronews.com/2026/12/01/rgc-claims-three-tankers-hit-naval-mines-in-the-strait-of-hormuz"
     },
     {
       "date": "2026-11-27",
@@ -829,35 +857,6 @@
       "titre": "Une action urgente est nécessaire pour préserver l'efficacité des antibiotiques",
       "resume": "Page en anglais, titre traduit. Consommation humaine d'antibiotiques en 2025 : 5 % sous 2019, objectif moins 20 % en 2030 ; infections à K. pneumoniae résistant aux carbapénèmes : plus 72 %. Antibiotiques sur prescription seulement.",
       "url": "https://www.ecdc.europa.eu/en/news-events/urgent-action-needed-safeguard-effectiveness-antibiotics"
-    },
-    {
-      "date": "2026-11-17",
-      "theme": "sante",
-      "portee": "République démocratique du Congo",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Allocution d'ouverture du directeur général de l'OMS à la troisième réunion du comité d'urgence du RSI sur l'épidémie de maladie à virus Bundibugyo en République démocratique du Congo",
-      "resume": "Page en anglais, titre traduit. Plus de 11 000 cas et 5 400 décès en RDC, dans 67 zones de santé de huit provinces, et 400 à 500 nouveaux cas par semaine ; le Kenya compte neuf cas, le Nigeria un cas importé. Le comité d'urgence est réuni.",
-      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-third-ihr-emergency-committee-meeting-on-bundibugyo-virus-disease-epidemic-in-the-democratic-republic-of-the-congo---17-november-2026"
-    },
-    {
-      "date": "2026-11-17",
-      "theme": "preparation",
-      "portee": "Suède",
-      "autorite": "Krisinformation.se (portail d'information de crise du gouvernement suédois)",
-      "titre": "Test du nouveau système d'alerte suédois le 7 décembre",
-      "resume": "Page en anglais, titre traduit. Le 7 décembre à 15 h, SE-Alert sera testé dans toute la Suède : les smartphones à jour sonneront, vibreront et afficheront un message, sans application ni inscription ; prévenir enfants et personnes âgées.",
-      "url": "https://www.krisinformation.se/en/latest/news/test-of-swedish-new-warning-system-on-7-december/",
-      "guide": "etre-alerte"
-    },
-    {
-      "date": "2026-11-16",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : défilé de perturbations cette semaine",
-      "resume": "Météo-France annonce une succession de perturbations océaniques cette semaine : pluies parfois soutenues, rafales pouvant atteindre ou dépasser 80 à 100 km/h mardi dans le nord-ouest, neige sur le relief, surtout dans les Alpes.",
-      "url": "https://meteofrance.com/actualites/meteo-defile-de-perturbations-cette-semaine",
-      "guide": "tempete"
     }
   ]
 }

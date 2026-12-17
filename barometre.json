@@ -1,14 +1,14 @@
 {
-  "maj": "2026-12-16T05:14:55Z",
-  "releve": "2026-12-16",
+  "maj": "2026-12-17T05:09:51Z",
+  "releve": "2026-12-17",
   "annee": 2026,
   "valeurs": {
     "brent": {
-      "v": 96.4,
+      "v": 96.2,
       "environ": true,
-      "periode": "janvier au 8 décembre 2026",
+      "periode": "janvier au 15 décembre 2026",
       "source": {
-        "titre": "Prix quotidiens du Brent, du 2 janvier au 8 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
+        "titre": "Prix quotidiens du Brent, du 2 janvier au 15 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
         "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       }
     },
@@ -37,19 +37,19 @@
   "actus": {
     "guerre-europe": [
       {
-        "date": "2026-12-15",
-        "texte": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp au Bélarus. C'est la première phase d'un échange prévu sur deux jours, qui doit concerner 1 702 prisonniers de chaque côté selon Donald Trump.",
+        "date": "2026-12-16",
+        "texte": "Des missiles russes font au moins sept morts et douze blessés à Kyiv le 15 décembre, de nuit, et coupent le chauffage dans deux quartiers par des températures négatives. Les autorités signalent aussi un mort à Dnipro et deux dans la région de Kirovohrad.",
         "source": {
-          "titre": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp (Euronews, 15 décembre 2026)",
-          "url": "https://fr.euronews.com/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-annonce-zelensky"
+          "titre": "Au moins sept morts dans des frappes russes sur Kyiv malgré le début d'un échange de prisonniers (Euronews, 16 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap"
         }
       },
       {
-        "date": "2026-12-15",
-        "texte": "À Zaporijia, des frappes russes blessent au moins neuf personnes, dont une adolescente de 13 ans, détruisent en partie un établissement scolaire et endommagent 13 maisons, selon le service ukrainien des secours.",
+        "date": "2026-12-16",
+        "texte": "L'Ukraine et la Russie achèvent au Bélarus deux jours d'échange : 500 prisonniers libérés de chaque côté le 15 décembre, puis 502 le 16. Selon l'ambassadeur de Russie au Bélarus, jusqu'à 700 autres par camp pourraient suivre d'ici la fin de l'année.",
         "source": {
-          "titre": "Ukraine : des frappes aériennes russes endommagent des maisons et une école à Zaporijia (Euronews, 15 décembre 2026)",
-          "url": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
+          "titre": "L'échange de prisonniers entre l'Ukraine et la Russie s'achève au Bélarus (Euronews, 16 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
         }
       },
       {
@@ -79,19 +79,19 @@
     ],
     "climat": [
       {
+        "date": "2026-12-16",
+        "texte": "Météo-France attend le 17 décembre des pluies parfois soutenues et localement orageuses, notamment dans les Cévennes, puis samedi un coup de vent près des côtes de la Manche et de l'Atlantique. Dimanche, les températures baissent et de fortes chutes de neige sont possibles dans les Pyrénées.",
+        "source": {
+          "titre": "Météo : pluies et vent en fin de semaine (Météo-France, mis à jour le 16 décembre 2026)",
+          "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine"
+        }
+      },
+      {
         "date": "2026-12-15",
         "texte": "En Chine, un séisme survenu le 14 décembre dans la province du Gansu fait au moins 62 morts et plus de 150 blessés. Plus de 7 000 personnes sont relogées par un froid qui pourrait atteindre -15 °C. Les médias d'État donnent une magnitude de 5,8, l'institut américain USGS 5,4.",
         "source": {
           "titre": "Chine : les déplacés du séisme face au gel (Euronews, 15 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "texte": "Météo-France prévoit une fin de semaine plus perturbée : pluies parfois soutenues jeudi en vallée du Rhône et en Provence, puis, samedi, un coup de vent possible près des côtes de la Manche et de l'Atlantique. Les températures restent au-dessus des moyennes de saison.",
-        "source": {
-          "titre": "Météo : pluies et vent en fin de semaine (Météo-France, 14 décembre 2026)",
-          "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine"
         }
       },
       {
@@ -121,53 +121,61 @@
     ],
     "energie": [
       {
+        "date": "2026-12-16",
+        "texte": "Le 16 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; 3 % manquent d'au moins un carburant, contre 4 % la veille. La part la plus élevée est relevée dans le Grand Est (7 %).",
+        "source": {
+          "titre": "Disponibilités des carburants dans les stations-service, relevé du 16 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
+          "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "texte": "Le prix de gros du gaz européen repasse sous 70 € le mégawattheure, environ un tiers de moins que son pic de fin octobre. Selon l'institut IEEFA, la facture annuelle d'un ménage consommant 10 000 kWh pourrait tout de même augmenter de 221 € en 2027.",
+        "source": {
+          "titre": "Les ménages européens pourraient payer des factures de gaz record en 2027, malgré la baisse des prix de gros (Euronews, 16 décembre 2026)",
+          "url": "https://euronews.com/2026/12/16/eu-households-could-face-record-gas-bills-in-2027-even-as-wholesale-prices-ease"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "texte": "Un méthanier de la compagnie qatarienne Nakilat est endommagé le 14 décembre dans le détroit d'Ormuz, sans blessé. Selon une analyse d'images satellites par Bloomberg, au moins 11 des 12 unités utilisables du site gazier de Ras Laffan montrent des signes d'activité.",
+        "source": {
+          "titre": "Le Qatar semble relancer presque toutes ses unités de gaz liquéfié intactes (Euronews, 16 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "texte": "Selon les prix quotidiens de l'EIA publiés par la Réserve fédérale de Saint-Louis, le Brent recule de 95,70 $ le 9 décembre à 83,33 $ le 15. Du 2 janvier au 15 décembre 2026, sa moyenne est d'environ 96,2 $.",
+        "source": {
+          "titre": "Prix quotidiens du Brent, du 2 janvier au 15 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
+          "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+        }
+      },
+      {
         "date": "2026-12-15",
         "texte": "Le groupe européen de coordination pour le gaz juge l'Union prête pour l'hiver : les stocks sont plus bas que les années précédentes, mais les importations de gaz naturel liquéfié sont très élevées depuis plusieurs semaines. Il réexaminera son évaluation vers la mi-janvier.",
         "source": {
           "titre": "Le groupe de coordination pour le gaz confirme la préparation pour l'hiver (Commission européenne, 15 décembre 2026)",
           "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en"
         }
-      },
-      {
-        "date": "2026-12-15",
-        "texte": "Le 15 décembre à 9 h, 96 % des stations-service de France n'ont aucune difficulté d'approvisionnement ; 4 % manquent d'au moins un carburant, contre 5 % la veille. La part la plus élevée est relevée dans le Grand Est (9 %).",
-        "source": {
-          "titre": "Disponibilités des carburants dans les stations-service, relevé du 15 décembre 2026 à 9 h (prix-carburants.gouv.fr)",
-          "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
-        }
-      },
-      {
-        "date": "2026-12-11",
-        "texte": "L'Agence internationale de l'énergie constate en novembre un recul de 38 millions de barils des stocks mondiaux de pétrole et une offre en baisse de 2,3 millions de barils par jour. Elle prévoit un marché excédentaire en 2027, avec des risques importants.",
-        "source": {
-          "titre": "Rapport sur le marché pétrolier, décembre 2026 (Agence internationale de l'énergie, 11 décembre 2026)",
-          "url": "https://www.iea.org/reports/oil-market-report-december-2026"
-        }
-      },
-      {
-        "date": "2026-12-08",
-        "texte": "Selon les prix quotidiens de l'EIA publiés par la Réserve fédérale de Saint-Louis, le Brent cote 101,36 $ le 8 décembre, après 95,19 $ le 7. Du 2 janvier au 8 décembre 2026, sa moyenne atteint environ 96,4 $.",
-        "source": {
-          "titre": "Prix quotidiens du Brent, du 2 janvier au 8 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
-          "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-        }
-      },
-      {
-        "date": "2026-12-04",
-        "texte": "L'indice FAO des prix alimentaires recule de 1,3 % en novembre, à 132,0 points, entraîné par la baisse des céréales, du maïs surtout, et du sucre (-9,7 %). Il reste 5,4 % au-dessus de son niveau de novembre 2025.",
-        "source": {
-          "titre": "L'indice FAO des prix alimentaires recule en novembre, sous l'effet du maïs et du sucre (FAO, 4 décembre 2026)",
-          "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en"
-        }
       }
     ],
     "epidemies": [
       {
-        "date": "2026-12-14",
-        "texte": "Santé publique France : la grippe est en épidémie dans dix régions de métropole, et le pic est probable fin décembre en Île-de-France et dans les Hauts-de-France. L'épidémie de 2025-2026 s'était accompagnée de 12 140 décès en excès.",
+        "date": "2026-12-16",
+        "texte": "Santé publique France : toutes les régions de métropole sont en épidémie de grippe, sauf la Corse. La bronchiolite est en épidémie dans la plupart d'entre elles, à un niveau plus bas que d'habitude. À l'hôpital, le covid-19 dépasse son niveau des deux années précédentes, surtout après 65 ans.",
         "source": {
-          "titre": "Grippe saisonnière : entrée en phase épidémique et lancement des modélisations 2026-2027 (Santé publique France, page en anglais, 14 décembre 2026)",
-          "url": "https://www.santepubliquefrance.fr/en/press/seasonal-flu-entry-epidemic-phase-and-launch-2026-2027-modeling"
+          "titre": "Infections respiratoires aiguës, bulletin du 16 décembre 2026 (Santé publique France, page en anglais)",
+          "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-16-2026"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "texte": "Les experts de la vaccination de l'OMS se réunissent en session extraordinaire pour examiner si le vaccin Ervebo, conçu contre une autre souche d'Ebola, pourrait servir contre le virus Bundibugyo. La page de la réunion ne donne pas encore de conclusion.",
+        "source": {
+          "titre": "Réunion extraordinaire du groupe d'experts sur la vaccination (OMS, 15 décembre 2026)",
+          "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/extraordinary-meeting-of-the-strategic-advisory-group-of-experts-(sage)-on-immunization---15-december-2026"
         }
       },
       {
@@ -193,17 +201,17 @@
           "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026, mise à jour du 10 décembre (ECDC)",
           "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
         }
-      },
-      {
-        "date": "2026-12-09",
-        "texte": "Devant le Conseil de sécurité, le directeur général de l'OMS demande une trêve humanitaire de six mois en RDC : la transmission d'Ebola est stoppée dans quatre des huit provinces touchées, mais continue dans les quatre autres, où les violences persistent.",
-        "source": {
-          "titre": "Une trêve humanitaire est nécessaire en RDC pour contenir Ebola, avertit l'OMS (ONU Info, 9 décembre 2026)",
-          "url": "https://news.un.org/en/story/2026/12/1168970"
-        }
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-12-15",
+        "texte": "Le secrétaire du Conseil suprême de sécurité nationale iranien affirme que l'Iran a commencé à briser le blocus naval américain et menace les navires de guerre qui s'approcheraient. L'armée américaine dit avoir dérouté 170 navires de commerce depuis la reprise du blocus, le 14 juillet.",
+        "source": {
+          "titre": "L'Iran menace les navires de guerre américains et dit avoir commencé à briser le blocus (Euronews, 15 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+        }
+      },
       {
         "date": "2026-12-15",
         "texte": "La coalition menée par l'Arabie saoudite dit avoir détruit un missile houthi tiré vers Riyad. Au Yémen, le ministère de la Santé des Houthis annonce quatre morts, dont trois enfants, dans une frappe aérienne à Taëz qu'ils attribuent à Riyad, sans réaction saoudienne immédiate.",
@@ -229,14 +237,6 @@
         }
       },
       {
-        "date": "2026-12-10",
-        "texte": "Au Yémen, les partenaires humanitaires de l'ONU alertent sur un risque persistant de famine à Taëz : depuis début octobre, les entrées de camions dans la ville ont chuté de 80 % et le prix du panier alimentaire de base a augmenté de 75 %. Près de 400 000 personnes ont été déplacées dans l'ouest du pays depuis août.",
-        "source": {
-          "titre": "Inondations meurtrières à Gaza, droits humains attaqués, risque de famine au Yémen (ONU Info, 10 décembre 2026)",
-          "url": "https://news.un.org/en/story/2026/12/1168981"
-        }
-      },
-      {
         "date": "2026-06-09",
         "texte": "L'UCDP compte 65 conflits impliquant un État en 2025, le plus haut niveau depuis 1946, dont 8 conflits entre États. Environ 244 600 personnes ont été tuées dans des violences organisées.",
         "source": {
@@ -247,11 +247,11 @@
     ],
     "nucleaire": [
       {
-        "date": "2026-12-15",
-        "texte": "La Corée du Nord annonce vouloir renforcer ses capacités nucléaires : un haut responsable du parti au pouvoir invoque les politiques militaires des États-Unis, de la Corée du Sud et du Japon. Selon le directeur général de l'AIEA, son arsenal approche de 100 armes et grandit très vite.",
+        "date": "2026-12-16",
+        "texte": "La Corée du Nord tire plusieurs missiles vers la mer, dont des missiles balistiques, selon l'armée sud-coréenne, au lendemain de l'annonce d'une révision de sa posture nucléaire. Le directeur général de l'AIEA estime que son arsenal approche de 100 armes et grandit très vite.",
         "source": {
-          "titre": "La Corée du Nord invoque des menaces pour justifier un changement de politique nucléaire (Euronews, avec l'AFP, 15 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift"
+          "titre": "La Corée du Nord tire plusieurs projectiles vers la mer, dont des missiles balistiques, selon Séoul (Euronews, 16 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says"
         }
       },
       {
@@ -289,6 +289,22 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-16",
+        "texte": "En Australie, une cyberattaque contre la chaîne de supermarchés Woolworths perturbe l'approvisionnement avant Noël : rayons vides à Brisbane, vente en ligne suspendue depuis une semaine, livraisons de produits frais ralenties et retour à des procédures manuelles.",
+        "source": {
+          "titre": "Rayons vides chez Woolworths, en Australie, après une cyberattaque (Euronews, 16 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "texte": "La Commission européenne publie une étude sur la cybersécurité du gaz, du pétrole et de l'hydrogène : méthode d'évaluation des risques, repérage des composants numériques vulnérables, scénarios de menace et mesures de protection.",
+        "source": {
+          "titre": "La Commission publie une étude sur la cybersécurité des secteurs du gaz, du pétrole et de l'hydrogène (Commission européenne, 16 décembre 2026)",
+          "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en"
+        }
+      },
+      {
         "date": "2026-12-15",
         "texte": "Le Parlement adopte définitivement la loi sur la résilience des infrastructures critiques et la cybersécurité, qui transpose trois directives européennes. Environ 15 000 entités seront concernées par les règles de cybersécurité, dont près de 1 500 collectivités et organismes locaux, contre environ 500 auparavant.",
         "source": {
@@ -302,22 +318,6 @@
         "source": {
           "titre": "Le Royaume-Uni accuse le FSB russe de la première cyberattaque d'État connue contre son secteur de l'énergie (Euronews, 14 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
-        }
-      },
-      {
-        "date": "2026-12-10",
-        "texte": "En Grèce, une cyberattaque vise les systèmes d'information de l'État, qui hébergent des services utilisés par des millions de personnes ; certains services électroniques sont suspendus par précaution. Le ministre compétent ne relève à ce stade aucune fuite de données de citoyens.",
-        "source": {
-          "titre": "Grèce : alerte renforcée après une cyberattaque majeure contre les systèmes de l'État (Euronews, 10 décembre 2026)",
-          "url": "https://fr.euronews.com/2026/12/10/grece-alerte-renforcee-apres-une-cyberattaque-majeure-contre-les-systemes-de-letat"
-        }
-      },
-      {
-        "date": "2026-12-10",
-        "texte": "Nestlé confirme que des tiers non autorisés ont eu accès à des données de salariés, de consommateurs et de partenaires. Selon des sites de veille, des pirates revendiquent le vol d'environ 360 000 fichiers et réclament 80 millions de dollars ; le groupe dit que ses activités ne sont pas touchées.",
-        "source": {
-          "titre": "Nestlé enquête sur une fuite de données, les pirates réclament 80 millions de dollars (Euronews, avec l'AFP, 10 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto"
         }
       },
       {
@@ -374,43 +374,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-16",
-      "texte": "Le 15 décembre, l'Ukraine et la Russie échangent 500 prisonniers de chaque camp, première phase d'un échange prévu sur deux jours. Les frappes continuent, avec au moins neuf blessés à Zaporijia, et l'ONU décrit un réseau électrique ukrainien très endommagé au début de l'hiver. Trois trêves courtes sont confirmées à partir du 24 décembre. Le score ne change pas : seul un cessez-le-feu effectif changerait le palier du repère, et le chiffre de l'ONU sur les civils tués en novembre n'est pas encore paru.",
-      "aSurveiller": "La suite de l'échange de prisonniers, le 16 décembre, le respect de la première trêve, du 24 au 26, le point de l'ONU sur les civils tués en novembre et tout incident aux frontières de l'Union."
+      "date": "2026-12-17",
+      "texte": "L'échange de prisonniers s'est achevé le 16 décembre, avec un peu plus de 1 000 libérations de chaque côté en deux jours. Dans le même temps, des missiles ont fait au moins sept morts à Kyiv et y ont coupé une partie du chauffage en plein hiver. Trois trêves courtes restent prévues à partir du 24 décembre. Le score ne change pas : seul un cessez-le-feu effectif changerait le palier du repère, et le chiffre de l'ONU sur les civils tués en novembre n'a pas été trouvé pour ce relevé.",
+      "aSurveiller": "Le respect de la première trêve, du 24 au 26 décembre, le point de l'ONU sur les civils tués en novembre, l'état du chauffage et de l'électricité en Ukraine et tout incident aux frontières de l'Union."
     },
     "climat": {
-      "date": "2026-12-16",
-      "texte": "En France, Météo-France prévoit des pluies parfois soutenues jeudi en vallée du Rhône et en Provence, puis un coup de vent possible samedi près des côtes de la Manche et de l'Atlantique. La carte du 15 décembre à 6 h ne plaçait aucun département en vigilance orange ou rouge pour les 15 et 16 décembre. En Chine, un séisme, sans lien avec le climat, a fait au moins 62 morts. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
-      "aSurveiller": "Les vigilances vent et pluie-inondation de Météo-France du 17 au 20 décembre, au début des vacances de Noël, et le bilan annuel 2026 de Copernicus, attendu en janvier."
+      "date": "2026-12-17",
+      "texte": "Le temps devient plus perturbé en France : pluies parfois orageuses le 17 décembre dans le Sud, coup de vent samedi près de la Manche et de l'Atlantique, puis neige dans les Pyrénées. La carte du 16 décembre à 6 h ne plaçait aucun département en vigilance orange ou rouge pour les 16 et 17 décembre ; dix étaient en jaune pour le 17, surtout autour de la Méditerranée. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Les vigilances vent, pluie-inondation et neige-verglas de Météo-France du 18 au 21 décembre, pour les départs en vacances, et le bilan annuel 2026 de Copernicus, attendu en janvier."
     },
     "energie": {
-      "date": "2026-12-16",
-      "texte": "L'Union est prête pour l'hiver selon son groupe de coordination pour le gaz, malgré des stocks plus bas que les années précédentes : elle compte sur des importations élevées de gaz naturel liquéfié, alors qu'un méthanier a été touché près d'Ormuz. En France, 4 % des stations-service manquaient d'au moins un carburant le 15 décembre, contre 5 % la veille. La dernière cotation du Brent publiée par l'EIA date du 8 décembre : la moyenne depuis janvier reste d'environ 96,4 $ et le score ne change pas.",
+      "date": "2026-12-17",
+      "texte": "Les prix se détendent : le Brent est passé de 95,70 $ le 9 décembre à 83,33 $ le 15, et le gaz européen est repassé sous 70 € le mégawattheure. La moyenne du Brent depuis janvier baisse légèrement, de 96,4 à 96,2 $, sans effet sur le score arrondi. Les stocks de gaz restent bas et un méthanier a encore été touché à Ormuz, mais l'Union se juge prête pour l'hiver. En France, 3 % des stations-service manquaient d'au moins un carburant le 16 décembre, contre 4 % la veille.",
       "aSurveiller": "Les incidents contre les navires à Ormuz, les prix quotidiens du Brent publiés par l'EIA, l'indice FAO de décembre, attendu début janvier, et le point européen sur le gaz, vers la mi-janvier."
     },
     "epidemies": {
-      "date": "2026-12-16",
-      "texte": "En France, la grippe est en épidémie dans dix régions de métropole, avec un pic probable fin décembre en Île-de-France et dans les Hauts-de-France. L'Agence du médicament indique que les besoins en produits de l'hiver sont couverts, avec un risque de tensions sur le Tamiflu en suspension buvable. En RDC, l'épidémie d'Ebola dépasse 13 200 cas confirmés ; l'ECDC juge le risque très faible pour les habitants de l'Union. Le score ne change pas.",
-      "aSurveiller": "L'avis des experts de l'OMS sur la vaccination contre Ebola, réunis le 15 décembre, le prochain bulletin de Santé publique France sur la grippe et la mise à jour de l'ECDC sur Ebola."
+      "date": "2026-12-17",
+      "texte": "En France, l'épidémie de grippe touche désormais toute la métropole, sauf la Corse, à une semaine de Noël ; la bronchiolite et le covid-19 progressent aussi. Le 14 décembre, l'Agence du médicament indiquait que les besoins en produits de l'hiver étaient couverts. En RDC, l'épidémie d'Ebola dépasse 13 200 cas confirmés et l'OMS examine l'intérêt d'un vaccin existant ; l'ECDC juge le risque très faible pour les habitants de l'Union. Le score ne change pas.",
+      "aSurveiller": "L'avis des experts de l'OMS sur la vaccination contre Ebola, la mise à jour de l'ECDC sur cette épidémie et le prochain bulletin de Santé publique France sur la grippe."
     },
     "conflits-monde": {
-      "date": "2026-12-16",
-      "texte": "Les attaques contre les navires se multiplient près du détroit d'Ormuz : quatre ont été confirmées pour la seule journée du 14 décembre, dont une contre un méthanier. L'Arabie saoudite dit avoir intercepté un missile houthi tiré vers Riyad, et les Houthis lui attribuent une frappe meurtrière à Taëz. Au Soudan, les violences dans l'État du Nil Bleu continuent de chasser des habitants. Le score ne bouge pas : il repose sur les chiffres annuels de 2025, les derniers publiés.",
-      "aSurveiller": "Les incidents contre les navires à Ormuz, les échanges de frappes entre les Houthis et l'Arabie saoudite, l'accès humanitaire à Taëz et au Soudan."
+      "date": "2026-12-17",
+      "texte": "La tension monte autour du détroit d'Ormuz : un haut responsable iranien affirme que son pays a commencé à briser le blocus naval américain, après quatre attaques contre des navires confirmées pour la seule journée du 14 décembre. Entre les Houthis et l'Arabie saoudite, les échanges de frappes se poursuivent. Au Soudan, les violences dans l'État du Nil Bleu chassent toujours des habitants. Le score ne bouge pas : il repose sur les chiffres annuels de 2025, les derniers publiés.",
+      "aSurveiller": "Les incidents entre navires américains et iraniens à Ormuz, la sécurité de la navigation en mer Rouge et dans le golfe d'Aden, l'accès humanitaire au Yémen et au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-16",
-      "texte": "La Corée du Nord annonce vouloir renforcer ses capacités nucléaires et promet de nouvelles mesures lors d'une réunion du parti en fin d'année. Les inspecteurs de l'AIEA restent absents d'Iran, selon Téhéran. Pour la centrale de Zaporijia, les derniers points de l'AIEA n'ont pas pu être consultés pour ce relevé. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "date": "2026-12-17",
+      "texte": "La Corée du Nord a tiré des missiles le 16 décembre, au lendemain de l'annonce d'une révision de sa posture nucléaire. En Ukraine, la ligne de la centrale de Zaporijia a été réparée le 5 décembre grâce à une trêve locale, puis coupée près de deux heures le 9, selon l'AIEA citée par la presse ; ses six réacteurs sont à l'arrêt. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
       "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran, les annonces nord-coréennes de fin d'année et le réglage de l'horloge de l'Apocalypse, en janvier."
     },
     "cyberattaques": {
-      "date": "2026-12-16",
-      "texte": "Le Parlement a définitivement adopté, le 15 décembre, la loi sur la résilience des infrastructures critiques et la cybersécurité : environ 15 000 entités devront mieux se protéger, contre environ 500 auparavant. La veille, le Royaume-Uni avait attribué au FSB russe une attaque contre son secteur de l'énergie, à l'effet limité ; le Kremlin dément. Pour un foyer, l'effet le plus probable d'une attaque reste une panne de service. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
-      "aSurveiller": "La promulgation de la loi, attendue sous 15 jours sauf saisine du Conseil constitutionnel, toute attaque contre un service essentiel en France et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-17",
+      "texte": "En Australie, une cyberattaque contre une grande chaîne de supermarchés vide des rayons à l'approche de Noël. Elle montre l'effet le plus probable pour un foyer : une panne de service ou un approvisionnement perturbé pendant quelques jours. En France, la loi adoptée le 15 décembre obligera environ 15 000 entités à mieux se protéger, et la Commission européenne publie une étude sur la sécurité informatique du gaz et du pétrole. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
+      "aSurveiller": "La promulgation de la loi sur la cybersécurité, toute attaque contre un service essentiel en France pendant les fêtes et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-16",
-      "texte": "Les recherches du jour n'ont fait apparaître ni nouvel attentat dans l'Union, ni changement du plan Vigipirate : en France, il reste au stade « vigilance renforcée », en vigueur depuis juin. La période des fêtes concentre l'attention sur les marchés de Noël, après l'arrestation d'un suspect à Trèves, en Allemagne, fin novembre. Le score ne change pas : il repose sur le niveau Vigipirate et sur les 45 attentats recensés par Europol pour 2025.",
+      "date": "2026-12-17",
+      "texte": "Les recherches du jour n'ont fait apparaître ni nouvel attentat dans l'Union, ni changement du plan Vigipirate : en France, il reste au stade « vigilance renforcée », en vigueur depuis juin. À une semaine de Noël, l'attention se porte sur les marchés et les rassemblements, après l'arrestation d'un suspect à Trèves, en Allemagne, fin novembre. Le score ne change pas : il repose sur le niveau Vigipirate et sur les 45 attentats recensés par Europol pour 2025.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -874,6 +874,20 @@
         "terrorisme": 40,
         "climat": 50,
         "energie": 57.82,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "global": 65.72,
+      "dimensions": {
+        "guerre-europe": 89.52,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.75,
         "epidemies": 25
       }
     }
