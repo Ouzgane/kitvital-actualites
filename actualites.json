@@ -1,6 +1,82 @@
 {
-  "maj": "2026-12-17T05:08:56Z",
+  "maj": "2026-12-18T05:04:24Z",
   "entrees": [
+    {
+      "date": "2026-12-17",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Tensions en furosémide : nouveau point sur la situation",
+      "resume": "Les comprimés de 20 et 40 mg devraient revenir peu à peu à partir de début 2027, avec un retour à la normale fin juin 2027 au plus tôt. Le pharmacien peut délivrer un 40 mg à couper en deux si le 20 mg manque.",
+      "url": "https://ansm.sante.fr/actualites/tensions-en-furosemide-nouveau-point-sur-la-situation"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "sante",
+      "portee": "Royaume-Uni",
+      "autorite": "Agence britannique de sécurité sanitaire (UKHSA)",
+      "titre": "Rapport national de surveillance de la grippe et du covid-19, 17 décembre 2026 (semaine 51)",
+      "resume": "Page en anglais, titre traduit. En Angleterre, la grippe recule mais circule encore à un niveau élevé : 13,92 hospitalisations pour 100 000 habitants, contre 15,72 la semaine précédente. Le covid-19 reste à un niveau bas.",
+      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-17-december-2026-week-51"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-17",
+      "theme": "conflit",
+      "portee": "Ukraine et Russie",
+      "autorite": "Euronews",
+      "titre": "La Russie frappe Zaporijia et Kharkiv, l'Ukraine vise Riazan avec des drones",
+      "resume": "Page en anglais, titre traduit. Les autorités régionales comptent quatre morts et 34 blessés à Zaporijia en 24 heures, quatre morts et 36 blessés à Kharkiv. En Russie, le gouverneur de Riazan signale cinq blessés.",
+      "url": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-17",
+      "theme": "penurie",
+      "portee": "Golfe et golfe d'Aden",
+      "autorite": "Euronews",
+      "titre": "Le pétrole monte pour le deuxième jour, les attaques de pétroliers faisant craindre pour l'approvisionnement",
+      "resume": "Page en anglais, titre traduit. Au moins quatre pétroliers auraient été visés le 16 décembre, dont deux près de Bassorah, en Irak. Le Brent gagne 1,9 % le 17 au matin, à 87,79 $ le baril, après un plus bas de quatre mois.",
+      "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-17",
+      "theme": "conflit",
+      "portee": "Golfe d'Aden",
+      "autorite": "ABC News (dépêche AP)",
+      "titre": "Un pétrolier lié à l'Arabie saoudite coule au large de Djibouti, sept personnes portées disparues",
+      "resume": "Page en anglais, titre traduit. L'agence maritime britannique UKMTO parle d'un projectile non identifié ; Djibouti dit que la cause de l'incendie est inconnue. Sur 26 personnes à bord, 19 sont secourues.",
+      "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939"
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "conflit",
+      "portee": "Union européenne",
+      "autorite": "Conseil européen",
+      "titre": "Conclusions de la réunion du Conseil européen du 16 décembre 2026",
+      "resume": "Page en anglais, titre traduit. Au point 18, les dirigeants condamnent des menaces hybrides russes intensifiées contre l'Union, dont des sabotages et des violations de son espace aérien, et demandent de mieux les prévenir et y répondre.",
+      "url": "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "sante",
+      "portee": "Monde",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Allocution d'ouverture du directeur général de l'OMS au point de presse de l'ACANU, 16 décembre 2026",
+      "resume": "Page en anglais, titre traduit. En RDC, la transmission d'Ebola est interrompue dans quatre provinces sans violences et se poursuit dans quatre autres ; l'OMS demande des trêves d'au moins six mois pour protéger les soins.",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-16",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Haut-Commissariat des Nations unies aux droits de l'homme (HCDH)",
+      "titre": "Protection des civils dans le conflit armé, point de novembre 2026",
+      "resume": "Page en anglais, titre traduit. Au moins 337 civils tués et 1 372 blessés en Ukraine en novembre. De janvier à novembre, 3 305 civils tués et 18 654 blessés : 61 % de victimes de plus qu'à la même période de 2025.",
+      "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026"
+    },
     {
       "date": "2026-12-16",
       "theme": "sante",
@@ -122,7 +198,7 @@
       "portee": "France",
       "autorite": "Météo-France",
       "titre": "Météo : pluies et vent en fin de semaine",
-      "resume": "Pluies de la Bretagne vers le reste du pays mercredi soir et jeudi, parfois soutenues en vallée du Rhône et en Provence ; samedi, coup de vent possible près des côtes de la Manche et de l'Atlantique. Températures au-dessus des normales.",
+      "resume": "Page mise à jour le 17 décembre. Samedi, coup de vent possible près des côtes de la Manche et de l'Atlantique, rafales de 80 à 90 km/h ou plus ; neige parfois abondante dans les Alpes au-dessus de 1 600 m, puis dans les Pyrénées dimanche.",
       "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine",
       "guide": "tempete"
     },
@@ -588,16 +664,6 @@
       "url": "https://ansm.sante.fr/actualites/furosemide-20-mg-et-40-mg-nouveau-point-de-situation"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-03",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Au moins 24 morts dans des frappes russes à travers l'Ukraine, et quatre autres dans l'attaque d'un centre commercial à Kyiv",
-      "resume": "Page en anglais, titre traduit. Les frappes russes du 2 décembre ont fait au moins 24 morts en Ukraine ; le 3 décembre, une frappe sur un centre commercial du quartier d'Obolon, à Kyiv, a fait quatre morts selon le maire.",
-      "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
-    },
-    {
       "date": "2026-12-02",
       "theme": "sante",
       "portee": "France",
@@ -614,36 +680,6 @@
       "titre": "Préparer le système énergétique européen pour l'avenir",
       "resume": "Page en anglais, titre traduit. La Commission propose de réviser la sécurité d'approvisionnement : plans nationaux de préparation aux risques pour le gaz et l'électricité, stocks d'urgence de carburants alignés sur les carburants clés.",
       "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-02",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews (avec dpa)",
-      "titre": "Une attaque russe sur Kyiv fait au moins huit morts et 27 blessés et endommage l'ambassade d'Allemagne",
-      "resume": "Page en anglais, titre traduit. Selon l'agence dpa, une attaque de drones russes a fait au moins 8 morts et 27 blessés à Kyiv le 2 décembre ; un drone serait tombé devant l'ambassade d'Allemagne, légèrement endommagée selon des témoins.",
-      "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-02",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews (édition en persan)",
-      "titre": "Pétroliers en feu dans le détroit d'Ormuz : les Gardiens de la révolution et l'armée font état de plusieurs navires ayant heurté des mines",
-      "resume": "Page en persan, titre traduit. Selon la marine iranienne, un pétrolier a pris feu tôt le 2 décembre après avoir heurté une mine dans l'est du détroit ; les Gardiens de la révolution citent deux autres cas. Aucune confirmation indépendante.",
-      "url": "https://parsi.euronews.com/2026/12/02/iran-reports-tankers-on-fire-strait-of-hormuz-mine-strikes"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-02",
-      "theme": "conflit",
-      "portee": "Union européenne",
-      "autorite": "Euronews",
-      "titre": "Une frégate espagnole participe au premier arraisonnement par l'Union d'un pétrolier de la « flotte fantôme »",
-      "resume": "Page en anglais, titre traduit. Le 1er décembre en mer d'Arabie, l'opération européenne Atalanta a fait monter des forces espagnoles à bord du Soufia 1, pétrolier sous sanctions de l'UE et sans pavillon ; une première pour Atalanta.",
-      "url": "https://www.euronews.com/2026/12/02/spanish-frigate-joins-eus-first-boarding-of-shadow-fleet-tanker"
     },
     {
       "date": "2026-12-01",
@@ -820,43 +856,6 @@
       "titre": "Approvisionnement en diesel assuré grâce à l'extension des délais et des volumes de prélèvements sur les réserves obligatoires",
       "resume": "Le diesel reste « sujet à pénurie » en Suisse : les prélèvements sur les réserves obligatoires sont prolongés du 23 novembre au 20 décembre, avec 35 000 m³ de plus, soit 80 000 m³ au total et 6,5 % des réserves de diesel.",
       "url": "https://www.admin.ch/fr/newnsb/adAI-bWMQ7Rq"
-    },
-    {
-      "date": "2026-11-18",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
-      "titre": "Tensions en furosémide 20 et 40 mg : l'ANSM met en place de nouvelles mesures pour permettre la continuité de traitement des patients",
-      "resume": "Les fortes tensions sur le furosémide 20 et 40 mg devraient durer encore plusieurs mois en 2027 : importations, délivrance à l'unité dans la limite d'un mois, et préparation magistrale sans nouvelle ordonnance si le médicament manque.",
-      "url": "https://ansm.sante.fr/actualites/tensions-en-furosemide-20-et-40-mg-lansm-met-en-place-de-nouvelles-mesures-pour-permettre-la-continuite-de-traitement-des-patients"
-    },
-    {
-      "date": "2026-11-18",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "RTE (Réseau de transport d'électricité)",
-      "titre": "Perspectives pour le système électrique pour l'hiver 2026-2027",
-      "resume": "RTE juge faible le risque sur les pointes de l'hiver, même en cas de vague de froid, sans vigilance particulière ; seule une combinaison très défavorable (grand froid, vent faible, forte baisse du nucléaire) créerait des tensions.",
-      "url": "https://assets.rte-france.com/prod/public/2026-11/2026-11-18-synthese-passage-hiver-2026-2027.pdf",
-      "guide": "coupure-de-courant"
-    },
-    {
-      "date": "2026-11-18",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 18 novembre 2026.",
-      "resume": "Semaine du 9 au 15 novembre : grippe en pré-épidémie en Île-de-France et dans les Hauts-de-France, bronchiolite aussi en Normandie ; covid-19 en nette hausse, avec un impact encore faible sur les soins et les décès.",
-      "url": "https://www.santepubliquefrance.fr/sites/default/files/2026-11/bullnat_ira_20261118.pdf"
-    },
-    {
-      "date": "2026-11-18",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
-      "titre": "Une action urgente est nécessaire pour préserver l'efficacité des antibiotiques",
-      "resume": "Page en anglais, titre traduit. Consommation humaine d'antibiotiques en 2025 : 5 % sous 2019, objectif moins 20 % en 2030 ; infections à K. pneumoniae résistant aux carbapénèmes : plus 72 %. Antibiotiques sur prescription seulement.",
-      "url": "https://www.ecdc.europa.eu/en/news-events/urgent-action-needed-safeguard-effectiveness-antibiotics"
     }
   ]
 }
