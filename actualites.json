@@ -1,6 +1,65 @@
 {
-  "maj": "2026-12-18T05:04:24Z",
+  "maj": "2026-12-19T05:15:38Z",
   "entrees": [
+    {
+      "date": "2026-12-18",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Week-end agité : pluie, vent et neige en montagne avec la dépression DIANE",
+      "resume": "Samedi 19 décembre, rafales de 70 à 90 km/h sur les côtes, jusqu'à 100 km/h par endroits le soir du sud de la Bretagne à l'Aquitaine. Vagues de 8 à 9 m, localement 10 m dimanche, de la Bretagne au golfe de Gascogne.",
+      "url": "https://meteofrance.com/actualites/week-end-agite-pluie-vent-et-neige-en-montagne-avec-la-depression-diane",
+      "guide": "tempete"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-18",
+      "theme": "infrastructures",
+      "portee": "Pologne, Lituanie et Tchéquie",
+      "autorite": "Euronews (avec l'AFP)",
+      "titre": "Une cyberattaque contre le géant pétrolier polonais Orlen perturbe l'activité dans trois pays européens",
+      "resume": "Page en anglais, titre traduit. Paiements par carte perturbés dans des stations en Pologne, 30 stations fermées par précaution en Lituanie, commandes en gros gênées en Tchéquie. Selon le groupe, ses raffineries fonctionnent.",
+      "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-18",
+      "theme": "conflit",
+      "portee": "Golfe",
+      "autorite": "Euronews",
+      "titre": "Au moins six pétroliers touchés près d'Ormuz, les Gardiens de la révolution annoncent une « nouvelle phase » de contrôle",
+      "resume": "Page en anglais, titre traduit. L'agence maritime britannique UKMTO a diffusé six alertes les 16 et 17 décembre ; un marin est blessé. L'Iran affirme que les navires ont heurté des mines, une thèse que l'armée américaine rejette.",
+      "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-18",
+      "theme": "meteo",
+      "portee": "Portugal",
+      "autorite": "Euronews",
+      "titre": "La tempête Diane place la côte ouest du Portugal en alerte rouge, avec des vagues jusqu'à 18 m",
+      "resume": "Page en anglais, titre traduit. L'institut météorologique portugais (IPMA) place dix districts en alerte rouge du samedi 19 décembre à midi au dimanche matin, avec des rafales d'environ 80 km/h sur la côte.",
+      "url": "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-18",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Trois morts dans une frappe ukrainienne en territoire occupé, le pont de Crimée de nouveau visé",
+      "resume": "Page en anglais, titre traduit. Bilan préliminaire du responsable installé par Moscou dans la région de Louhansk : trois morts et huit blessés. Circulation et trains ont été suspendus sur le pont de Crimée.",
+      "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "sante",
+      "portee": "Union européenne",
+      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
+      "titre": "Épidémie de maladie à virus Ebola due au virus Bundibugyo, plusieurs pays, 2026",
+      "resume": "Page en anglais, titre traduit. 13 392 cas confirmés et 6 710 décès en République démocratique du Congo au 16 décembre. L'ECDC juge le risque très faible pour les habitants de l'Union, faible pour ceux qui vont dans les zones touchées.",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+    },
     {
       "date": "2026-12-17",
       "theme": "penurie",
@@ -532,46 +591,6 @@
       "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-06",
-      "theme": "conflit",
-      "portee": "Pologne",
-      "autorite": "Euronews",
-      "titre": "La Pologne intercepte un avion de reconnaissance russe Il-20 au-dessus de la mer Baltique",
-      "resume": "Page en anglais, titre traduit. Selon le ministre polonais de la Défense, l'avion, intercepté à 20 km d'Ustka, n'a pas violé l'espace aérien polonais mais menaçait d'autres aéronefs. Trois autres interceptions depuis le 1er décembre.",
-      "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-06",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Cinq morts et 40 blessés dans des frappes russes sur le sud-est de l'Ukraine",
-      "resume": "Page en anglais, titre traduit. Selon les autorités régionales, 724 frappes russes en 24 heures sur 57 localités de la région de Zaporijjia ; le service d'urgence ukrainien compte 24 blessés, dont 4 enfants, dans la nuit à Zaporijjia.",
-      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-06",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews (édition en persan)",
-      "titre": "Les Gardiens de la révolution annoncent l'explosion de cinq pétroliers à l'est du détroit d'Ormuz ; Hegseth : l'Iran a été militairement détruit",
-      "resume": "Page en persan, titre traduit. Selon les Gardiens de la révolution, cinq pétroliers ont explosé et pris feu le 5 décembre lors de transferts de brut ; l'UKMTO signale au moins trois pétroliers touchés par des projectiles, sans lien établi.",
-      "url": "https://parsi.euronews.com/2026/12/06/irgc-five-oil-tankers-explosion-east-strait-of-hormuz-hegseth-iran-militarily-destroyed"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-05",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "ABC News (dépêche AP)",
-      "titre": "La Russie pilonne Kyiv avec des missiles balistiques, faisant 2 morts et 17 blessés",
-      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, l'attaque de la nuit du 4 au 5 décembre fait 2 morts et au moins 17 blessés à Kyiv ; Moscou dit avoir visé des sites à Kyiv et Tcherkassy et l'énergie dans quatre régions.",
-      "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
-    },
-    {
       "date": "2026-12-04",
       "theme": "infrastructures",
       "portee": "France",
@@ -837,25 +856,6 @@
       "titre": "Le groupe de coordination pour le gaz confirme que l'Union est prête pour l'hiver et souligne l'importance des stocks de gaz tout au long de l'hiver",
       "resume": "Page en anglais, titre traduit. Avec des stocks de gaz de l'UE autour de 70 %, aucun risque pour la sécurité d'approvisionnement n'est signalé cet hiver ; le groupe demande de ne pas trop les vider d'ici l'été.",
       "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-eus-winter-preparedness-importance-gas-storage-through-winter-2026-11-20_en"
-    },
-    {
-      "date": "2026-11-20",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : vent fort, précipitations soutenues cette fin de semaine",
-      "resume": "Météo-France relève jusqu'à 70 mm de pluie entre la Somme et le Pas-de-Calais et des rafales jusqu'à 150 km/h en Corse ; après une accalmie samedi, pluie et vent reviennent dimanche sur la moitié nord, avec jusqu'à 1 m de neige dès 2000 m.",
-      "url": "https://meteofrance.com/actualites/meteo-vent-fort-precipitations-soutenues-cette-semaine",
-      "guide": "tempete"
-    },
-    {
-      "date": "2026-11-19",
-      "theme": "penurie",
-      "portee": "Suisse",
-      "autorite": "Approvisionnement économique du pays (Conseil fédéral suisse)",
-      "titre": "Approvisionnement en diesel assuré grâce à l'extension des délais et des volumes de prélèvements sur les réserves obligatoires",
-      "resume": "Le diesel reste « sujet à pénurie » en Suisse : les prélèvements sur les réserves obligatoires sont prolongés du 23 novembre au 20 décembre, avec 35 000 m³ de plus, soit 80 000 m³ au total et 6,5 % des réserves de diesel.",
-      "url": "https://www.admin.ch/fr/newnsb/adAI-bWMQ7Rq"
     }
   ]
 }
