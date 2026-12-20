@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-19T05:15:39Z",
-  "releve": "2026-12-19",
+  "maj": "2026-12-20T05:20:10Z",
+  "releve": "2026-12-20",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -31,11 +31,27 @@
   },
   "contexte": {
     "energie": "Guerre en Iran et détroit d'Ormuz bloqué : baril autour de 96 $ en moyenne depuis janvier, stocks de gaz au plus bas depuis plus de dix ans.",
-    "guerre-europe": "Pas de cessez-le-feu durable ; le 14 décembre, Moscou confirme trois trêves courtes pendant les fêtes. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025.",
+    "guerre-europe": "Pas de cessez-le-feu durable ; trois trêves courtes annoncées pour les fêtes. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025. Des navires visés par des drones dans les eaux roumaines.",
     "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne. Novembre est le premier mois au-dessus de +2 °C selon Copernicus. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat."
   },
   "actus": {
     "guerre-europe": [
+      {
+        "date": "2026-12-19",
+        "texte": "Le président roumain, Nicusor Dan, accuse la Russie des attaques de drones qui ont touché trois navires marchands le 18 décembre près de Sulina, dans les eaux roumaines de la mer Noire. La Russie a plusieurs fois démenti être impliquée dans ces incidents, qui se répètent depuis octobre.",
+        "source": {
+          "titre": "Le président roumain accuse la Russie d'attaques de drones contre trois navires en mer Noire (ABC News, AP, 19 décembre 2026)",
+          "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "texte": "Dans la nuit du 18 au 19 décembre, des frappes russes font un mort et sept blessés dans la région de Tcherkassy, dans le centre de l'Ukraine, selon son gouverneur, et endommagent un site d'infrastructure critique. À Zaporijia, les secours comptent un mort et trois blessés, dont un enfant de cinq ans.",
+        "source": {
+          "titre": "Un mort et sept blessés après une attaque russe dans le centre de l'Ukraine (Euronews, 19 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
+        }
+      },
       {
         "date": "2026-12-18",
         "texte": "Le responsable installé par Moscou dans la région occupée de Louhansk annonce trois morts et huit blessés dans une frappe ukrainienne sur un minibus, bilan préliminaire. Le dirigeant de la Crimée nommé par Moscou signale une nouvelle attaque contre le pont de Crimée ; les trains y sont suspendus le 18 décembre.",
@@ -45,27 +61,11 @@
         }
       },
       {
-        "date": "2026-12-17",
-        "texte": "Les autorités régionales comptent quatre morts et 34 blessés à Zaporijia en 24 heures, quatre morts et 36 blessés à Kharkiv et dans sa région. En Russie, le gouverneur de Riazan signale cinq blessés et un incendie sur un site industriel après une attaque de drones ukrainiens.",
-        "source": {
-          "titre": "La Russie frappe Zaporijia et Kharkiv, l'Ukraine vise Riazan (Euronews, 17 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
-        }
-      },
-      {
         "date": "2026-12-16",
         "texte": "Selon la mission de l'ONU, au moins 337 civils ont été tués et 1 372 blessés en Ukraine en novembre. De janvier à novembre 2026, elle compte 3 305 civils tués et 18 654 blessés, 61 % de victimes de plus que sur la même période de 2025.",
         "source": {
           "titre": "Protection des civils, point de novembre 2026 : 3 305 civils tués de janvier à novembre (mission de l'ONU en Ukraine, 16 décembre 2026)",
           "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026"
-        }
-      },
-      {
-        "date": "2026-12-16",
-        "texte": "L'Ukraine et la Russie achèvent au Bélarus deux jours d'échange : 500 prisonniers libérés de chaque côté le 15 décembre, puis 502 le 16. Selon l'ambassadeur de Russie au Bélarus, jusqu'à 700 autres par camp pourraient suivre d'ici la fin de l'année.",
-        "source": {
-          "titre": "L'échange de prisonniers entre l'Ukraine et la Russie s'achève au Bélarus (Euronews, 16 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
         }
       },
       {
@@ -79,19 +79,19 @@
     ],
     "climat": [
       {
-        "date": "2026-12-18",
-        "texte": "Dépression Diane : Météo-France attend samedi 19 décembre des rafales de 70 à 90 km/h sur les côtes, jusqu'à 100 km/h par endroits le soir du sud de la Bretagne à l'Aquitaine, 80 à 120 mm de pluie sur le relief ouest de la Corse et des vagues de 8 à 9 m de la Bretagne au golfe de Gascogne.",
+        "date": "2026-12-19",
+        "texte": "En Espagne, l'agence météorologique AEMET prévoit des vagues de 8 à 12 m sur les côtes atlantiques et cantabriques, avec des rafales très fortes et des pluies étendues, au passage de la dépression Diane. La Galice, la côte atlantique française et l'Irlande sont les plus exposées.",
         "source": {
-          "titre": "Week-end agité : pluie, vent et neige en montagne avec la dépression Diane (Météo-France, 18 décembre 2026)",
-          "url": "https://meteofrance.com/actualites/week-end-agite-pluie-vent-et-neige-en-montagne-avec-la-depression-diane"
+          "titre": "La tempête Diane frappe l'ouest de l'Europe, l'Espagne se prépare à des vagues de 12 mètres (Euronews, 19 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves"
         }
       },
       {
-        "date": "2026-12-18",
-        "texte": "Au Portugal, l'institut météorologique IPMA place la côte ouest en alerte rouge à partir du samedi 19 décembre à midi, à cause de la tempête Diane : les vagues peuvent atteindre 18 m et les rafales environ 80 km/h sur le littoral.",
+        "date": "2026-12-19",
+        "texte": "En France, le bulletin de Météo-France de 16 h ne comporte aucune vigilance orange. Pour dimanche 20 décembre sont attendues des rafales de 60 à 80 km/h des côtes normandes et bretonnes au Sud-Ouest, 90 km/h par endroits au Pays basque, et 7 à 15 cm de neige de plus au-dessus de 1 300 m.",
         "source": {
-          "titre": "La tempête Diane place la côte ouest du Portugal en alerte rouge (Euronews, 18 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m"
+          "titre": "Dépression Diane : le pic attendu dans la nuit de samedi à dimanche sur toute la façade atlantique (Ouest-France, 19 décembre 2026)",
+          "url": "https://www.ouest-france.fr/meteo/tempete/depression-diane-le-pic-attendu-dans-la-nuit-de-samedi-a-dimanche-sur-toute-la-facade-atlantique-la-vigilance-reste-de-mise-4bf8df90-fbd4-11f1-a606-fb5dc38b9a4b"
         }
       },
       {
@@ -122,18 +122,10 @@
     "energie": [
       {
         "date": "2026-12-18",
-        "texte": "Le Brent s'échange à 89,52 $ le baril dans les premiers échanges du 18 décembre, en baisse de 0,16 %. Le baril américain (WTI) vaut 81,39 $, en baisse de 0,15 %.",
+        "texte": "Le Brent gagne 0,40 % le 18 décembre et termine la semaine à 90,02 $ le baril ; le baril américain (WTI) recule de 0,32 %, à 81,25 $. Les attaques de navires dans le Golfe soutiennent les cours, mais l'Agence internationale de l'énergie prévoit un surplus de 2,5 millions de barils par jour en 2027.",
         "source": {
-          "titre": "Les Bourses asiatiques progressent dans l'ensemble, le Brent à 89,52 $ (ABC News, AP, 18 décembre 2026)",
-          "url": "https://abcnews.com/Business/wireStory/asian-benchmarks-rise-after-ai-stock-rally-wall-139027659"
-        }
-      },
-      {
-        "date": "2026-12-17",
-        "texte": "Le Brent gagne 1,9 % le 17 décembre au matin, à 87,79 $ le baril, après une hausse de 3,6 % la veille et un plus bas de quatre mois en début de semaine. Au moins quatre pétroliers auraient été visés le 16 décembre, dont deux près du port irakien de Bassorah.",
-        "source": {
-          "titre": "Le pétrole monte pour le deuxième jour, les attaques de pétroliers inquiètent (Euronews, 17 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears"
+          "titre": "Le Brent progresse malgré les tensions dans le détroit d'Ormuz (AFP, via Connaissance des énergies, 18 décembre 2026)",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-hesite-entre-risques-geopolitiques-et-surplus-261218"
         }
       },
       {
@@ -163,19 +155,27 @@
     ],
     "epidemies": [
       {
+        "date": "2026-12-18",
+        "texte": "La Commission européenne verse 3,4 millions d'euros de plus à l'OMS contre Ebola, soit 8,4 millions au total. L'aide finance la riposte en RDC, des centres de vérification des tests de diagnostic et les stocks d'urgence de l'OMS à Dakar et à Nairobi.",
+        "source": {
+          "titre": "La Commission verse 3,4 millions d'euros de plus à l'OMS pour lutter contre Ebola (DG ECHO, 18 décembre 2026)",
+          "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "texte": "Le directeur général de l'OMS se rend en RDC pour la troisième fois depuis mai. L'épidémie reste une urgence de portée internationale. 138 attaques contre les soins ont été signalées depuis le 15 mai, soit environ une tous les deux jours, et six décès sur dix ont lieu hors des centres de traitement.",
+        "source": {
+          "titre": "Le directeur général de l'OMS retourne en RDC pour rappeler que la lutte contre Ebola a besoin de la paix (OMS, 17 décembre 2026)",
+          "url": "https://who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+        }
+      },
+      {
         "date": "2026-12-17",
         "texte": "L'ECDC compte 13 392 cas confirmés et 6 710 décès liés à Ebola en RDC au 16 décembre, dans huit provinces, soit 435 cas et 264 décès signalés de plus en une semaine. Il juge le risque très faible pour les habitants de l'Union.",
         "source": {
           "titre": "Épidémie d'Ebola due au virus Bundibugyo, point du 17 décembre 2026 (ECDC)",
           "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
-        }
-      },
-      {
-        "date": "2026-12-16",
-        "texte": "Selon le directeur général de l'OMS, la transmission d'Ebola est interrompue dans quatre provinces de RDC sans violences, mais se poursuit dans quatre autres où elles persistent. L'OMS a vérifié 119 attaques contre les soins depuis mai et demande des trêves d'au moins six mois.",
-        "source": {
-          "titre": "Allocution du directeur général de l'OMS au point de presse de l'ACANU (OMS, 16 décembre 2026)",
-          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026"
         }
       },
       {
@@ -196,6 +196,14 @@
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-12-18",
+        "texte": "En RDC, le Conseil de sécurité prolonge la mission de l'ONU jusqu'au 20 décembre 2027, à l'unanimité, et autorise une petite base au Sud-Kivu, que les Casques bleus avaient quitté en juin 2024. Le groupe armé AFC/M23 tient Goma et Bukavu depuis début 2025.",
+        "source": {
+          "titre": "En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu (ONU Info, 18 décembre 2026)",
+          "url": "https://news.un.org/fr/story/2026/12/1160045"
+        }
+      },
       {
         "date": "2026-12-18",
         "texte": "Au moins six pétroliers sont attaqués les 16 et 17 décembre dans le détroit d'Ormuz et ses environs ; un marin est blessé. Les Gardiens de la révolution iraniens annoncent une « nouvelle phase » de contrôle du trafic et parlent de mines, une thèse que l'armée américaine rejette.",
@@ -227,31 +235,23 @@
           "titre": "Yémen : l'ONU alerte sur une catastrophe humanitaire à Taëz, ville assiégée (ONU Info, 17 décembre 2026)",
           "url": "https://news.un.org/en/story/2026/12/1169020"
         }
-      },
-      {
-        "date": "2026-12-17",
-        "texte": "Le pétrolier MT Lilac, frappé le 16 décembre par un projectile non identifié au large de Djibouti, a coulé. Selon un ministre indien, 19 des 23 membres d'équipage ont été secourus et quatre restent portés disparus ; un bilan précédent en comptait sept.",
-        "source": {
-          "titre": "Iran, suivi en direct : le pétrolier frappé au large de Djibouti a coulé (ABC News, 17 décembre 2026)",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
-        }
       }
     ],
     "nucleaire": [
+      {
+        "date": "2026-12-19",
+        "texte": "Le président américain dit s'attendre à rencontrer le dirigeant nord-coréen Kim Jong-un « l'an prochain », sans savoir où. Il l'a déclaré le 18 décembre, aux côtés du président sud-coréen. Plusieurs rencontres annoncées en 2026 n'ont pas eu lieu ; la dernière remonte à 2019.",
+        "source": {
+          "titre": "Donald Trump dit qu'il rencontrera Kim Jong-un « l'an prochain » (Euronews, 19 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year"
+        }
+      },
       {
         "date": "2026-12-16",
         "texte": "La Corée du Nord tire plusieurs missiles vers la mer, dont des missiles balistiques, selon l'armée sud-coréenne, au lendemain de l'annonce d'une révision de sa posture nucléaire. Le directeur général de l'AIEA estime que son arsenal approche de 100 armes et grandit très vite.",
         "source": {
           "titre": "La Corée du Nord tire plusieurs projectiles vers la mer, dont des missiles balistiques, selon Séoul (Euronews, 16 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says"
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "texte": "L'accord nucléaire civil signé en juillet par les États-Unis et l'Arabie saoudite, qui devait prendre effet le 14 décembre, reste incertain : Washington pousse Riyad à reconnaître Israël. Le texte n'autorise pas le transfert de technologie d'enrichissement de l'uranium.",
-        "source": {
-          "titre": "L'accord nucléaire entre les États-Unis et l'Arabie saoudite en suspens (Euronews, 14 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition"
         }
       },
       {
@@ -281,19 +281,19 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-19",
+        "texte": "E.Leclerc informe ses clients d'une cyberattaque survenue le 18 décembre. Noms, dates de naissance, adresses, téléphones, e-mails et numéros de carte de fidélité sont concernés ; pas les données bancaires ni les mots de passe, selon l'enseigne, qui n'a pas donné le nombre de clients touchés.",
+        "source": {
+          "titre": "E.Leclerc victime d'une cyberattaque touchant les données des clients détenteurs d'une carte de fidélité (Ouest-France, 19 décembre 2026)",
+          "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b"
+        }
+      },
+      {
         "date": "2026-12-18",
         "texte": "Une cyberattaque touche le groupe pétrolier polonais Orlen : paiements par carte perturbés en Pologne, 30 stations fermées par précaution en Lituanie, commandes en gros gênées en Tchéquie. Les raffineries fonctionnent, selon le groupe. Une source citée par l'AFP évoque un groupe russe, sans confirmation officielle.",
         "source": {
           "titre": "Une cyberattaque contre le géant pétrolier polonais Orlen perturbe l'activité dans trois pays (Euronews, avec l'AFP, 18 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
-        }
-      },
-      {
-        "date": "2026-12-16",
-        "texte": "En Australie, les supermarchés Woolworths ne rétabliront pas la vente en ligne avant 2027, après deux attaques les 4 et 8 décembre. Les données d'environ 14 millions de clients sont exposées, sans les moyens de paiement, et des rayons manquent de produits.",
-        "source": {
-          "titre": "Woolworths ne rouvrira pas la vente en ligne avant 2027 après des cyberattaques (ABC News, AP, 16 décembre 2026)",
-          "url": "https://abcnews.com/Technology/wireStory/australian-grocery-chain-woolworths-reopen-online-shopping-2027-138992343"
         }
       },
       {
@@ -306,22 +306,30 @@
       },
       {
         "date": "2026-12-14",
+        "texte": "L'Union européenne sanctionne trois responsables iraniens et l'unité cyber Shahid Kaveh après les attaques contre des systèmes de réfrigération, qui auraient touché plus de 700 sites en France. Leurs avoirs sont gelés et ils ne peuvent plus entrer dans l'Union. Téhéran parle d'accusations infondées.",
+        "source": {
+          "titre": "Cyberattaques contre des réfrigérateurs : l'UE impose des sanctions à l'Iran (Ouest-France, 14 décembre 2026)",
+          "url": "https://www.ouest-france.fr/monde/iran/cyberattaques-contre-des-refrigerateurs-lue-impose-des-sanctions-a-liran-42b851f8-f7b6-11f1-a42a-9e0dd52ecb90"
+        }
+      },
+      {
+        "date": "2026-12-14",
         "texte": "Le Royaume-Uni attribue à une unité du FSB russe une cyberattaque menée en juin contre une cible de son secteur de l'énergie, et la sanctionne. Londres parle d'un effet limité, sans menace pour l'approvisionnement ; le Kremlin dénonce des accusations sans fondement.",
         "source": {
           "titre": "Le Royaume-Uni accuse le FSB russe de la première cyberattaque d'État connue contre son secteur de l'énergie (Euronews, 14 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
         }
-      },
-      {
-        "date": "2026-12-11",
-        "texte": "La direction générale du Trésor annonce une intrusion dans son système d'information, dans la nuit du 9 au 10 décembre, par une faille récente d'une application de Microsoft. Des services sont coupés par précaution le temps de l'enquête. Le communiqué ne dit pas si des données ont été prises.",
-        "source": {
-          "titre": "Accès illégitime au système d'information de la direction générale du Trésor (ministère de l'Économie, 11 décembre 2026)",
-          "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor"
-        }
       }
     ],
     "terrorisme": [
+      {
+        "date": "2026-12-19",
+        "texte": "Berlin commémore les dix ans de l'attentat du 19 décembre 2016 contre le marché de Noël de Breitscheidplatz : douze personnes tuées, 67 blessées et une treizième victime décédée plus tard. Depuis, l'Allemagne a créé un service unique pour les victimes et un commissaire fédéral chargé de les aider.",
+        "source": {
+          "titre": "Attentat du marché de Noël de Berlin en 2016 : ce que vivent les victimes et leurs proches (Euronews en allemand, 19 décembre 2026)",
+          "url": "https://de.euronews.com/2026/12/19/anschlag-berliner-weihnachtsmarkt-2016-opfern-angehorigen"
+        }
+      },
       {
         "date": "2026-12-16",
         "texte": "Au Canada, le directeur du renseignement estime que des tirs contre des synagogues et, en mars et juillet, contre le consulat américain de Toronto portent la marque de méthodes iraniennes. L'enquête continue ; l'Iran a démenti toute implication dans des attaques semblables ailleurs.",
@@ -347,14 +355,6 @@
         }
       },
       {
-        "date": "2026-11-07",
-        "texte": "Le 7 novembre, un homme ouvre le feu sur la place du Marché de Cracovie, en Pologne : six morts et quinze blessés, sans compter le tireur. Le parquet national polonais qualifie l'attaque d'infraction terroriste et a ouvert une enquête.",
-        "source": {
-          "titre": "What we know about the Krakow shooting that left six people dead (Euronews, 8 novembre 2026)",
-          "url": "https://www.euronews.com/2026/11/08/what-we-know-about-the-krakow-shooting-that-left-six-people-dead"
-        }
-      },
-      {
         "date": "2026-06-22",
         "texte": "Nouveau plan Vigipirate à trois stades. Pour l'été et l'automne, la France passe au stade intermédiaire, « vigilance renforcée », après plus de deux ans au plus haut niveau.",
         "source": {
@@ -366,43 +366,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-19",
-      "texte": "Les combats continuent à cinq jours de la première trêve annoncée, du 24 au 26 décembre. Le 18 décembre, les autorités installées par Moscou signalent trois morts dans la région occupée de Louhansk et une nouvelle attaque contre le pont de Crimée ; le 17, les autorités régionales ukrainiennes comptaient quatre morts à Zaporijia et quatre à Kharkiv en 24 heures. Selon l'ONU, 3 305 civils ont été tués de janvier à novembre. Les discussions sur un cessez-le-feu se poursuivent, sans accord connu : le palier « guerre ouverte » et le score ne changent pas.",
-      "aSurveiller": "Le respect de la première trêve, du 24 au 26 décembre, l'état du chauffage et de l'électricité en Ukraine et tout incident aux frontières de l'Union."
+      "date": "2026-12-20",
+      "texte": "Un incident touche un pays de l'Union : le 18 décembre, des drones frappent trois navires marchands dans les eaux roumaines de la mer Noire. Le président roumain accuse la Russie, qui a plusieurs fois démenti être impliquée. En Ukraine, les autorités signalent deux morts et dix blessés dans la nuit du 18 au 19 décembre, à Tcherkassy et à Zaporijia. Les combats continuent à quatre jours de la première trêve annoncée, du 24 au 26 décembre. Le palier « guerre ouverte » est déjà le plus haut : le score ne change pas.",
+      "aSurveiller": "Le respect de la première trêve, du 24 au 26 décembre, les suites des attaques de navires au large de la Roumanie et l'état du chauffage et de l'électricité en Ukraine."
     },
     "climat": {
-      "date": "2026-12-19",
-      "texte": "La dépression Diane traverse le week-end : vent fort sur les côtes, pluie abondante en Corse, neige en montagne. La carte du 18 décembre à 6 h plaçait 59 départements en vigilance jaune pour samedi, dont 47 pour le vent, aucun en orange ou rouge. Elle a pu changer depuis : un passage en orange était envisageable samedi après-midi dans le Finistère, le Morbihan, la Loire-Atlantique et la Vendée, selon la presse. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "date": "2026-12-20",
+      "texte": "La dépression Diane traverse l'Atlantique et l'ouest de l'Europe ce week-end. En France, le bulletin de Météo-France du 19 décembre à 16 h ne comportait pas de vigilance orange, selon Ouest-France ; la carte du matin plaçait 37 départements en jaune pour dimanche, surtout pour le vent, les orages, les vagues et les avalanches. Elle a pu changer depuis. L'Espagne attendait des vagues de 8 à 12 m. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
       "aSurveiller": "La carte de vigilance de Météo-France (vent, vagues-submersion, pluie-inondation, avalanches) et le bilan annuel 2026 de Copernicus, attendu en janvier."
     },
     "energie": {
-      "date": "2026-12-19",
-      "texte": "Le pétrole reste tendu : le Brent approchait 90 $ le 18 décembre au matin, après les attaques de pétroliers de la semaine. Sa moyenne depuis janvier reste à 96,2 $, car l'EIA ne publie de nouveaux prix quotidiens que le 23 décembre : le score ne change pas. La cyberattaque contre Orlen n'a pas arrêté ses raffineries, selon le groupe. Les stocks de gaz restent bas, mais l'Union se juge prête pour l'hiver. Le relevé des stations-service françaises du 18 décembre n'a pas pu être consulté.",
+      "date": "2026-12-20",
+      "texte": "Le Brent termine la semaine à 90,02 $ le baril le 18 décembre, soutenu par les attaques de navires dans le Golfe ; la perspective d'un surplus en 2027 freine la hausse, selon l'AFP. Sa moyenne depuis janvier reste à 96,2 $, car l'EIA ne publie de nouveaux prix quotidiens que le 23 décembre : le score ne change pas. Les stocks de gaz restent bas, mais l'Union se juge prête pour l'hiver. Le relevé des stations-service françaises des 18 et 19 décembre n'a pas pu être consulté.",
       "aSurveiller": "Les attaques contre les navires dans le Golfe, les prix du Brent publiés le 23 décembre, l'indice FAO de décembre, début janvier, et le point européen sur le gaz, vers la mi-janvier."
     },
     "epidemies": {
-      "date": "2026-12-19",
-      "texte": "En RDC, l'épidémie d'Ebola progresse encore : 13 392 cas confirmés au 16 décembre, dont les deux tiers environ en Ituri. Selon l'OMS, la transmission est interrompue dans quatre provinces et se poursuit là où les violences gênent les soins. L'ECDC juge le risque très faible pour les habitants de l'Union. En France, la grippe est en épidémie dans toute la métropole, sauf la Corse, selon le bulletin du 16 décembre. Le score ne change pas : aucune levée de l'urgence internationale déclarée en mai n'a été trouvée.",
+      "date": "2026-12-20",
+      "texte": "L'OMS rappelle le 17 décembre que l'épidémie d'Ebola en RDC reste une urgence de portée internationale : 13 346 cas confirmés et 6 678 décès au 14 décembre, dans huit provinces. Son directeur général, sur place, demande des trêves d'au moins six mois pour pouvoir soigner. L'ECDC juge le risque très faible pour les habitants de l'Union. En France, la grippe est en épidémie dans toute la métropole, sauf la Corse, selon le bulletin du 16 décembre. Le score ne change pas.",
       "aSurveiller": "L'avis des experts de l'OMS sur la vaccination contre Ebola, le prochain point de l'ECDC et le prochain bulletin de Santé publique France sur la grippe, la bronchiolite et le covid-19."
     },
     "conflits-monde": {
-      "date": "2026-12-19",
-      "texte": "Au moins six pétroliers ont été attaqués en deux jours autour du détroit d'Ormuz et les Gardiens de la révolution iraniens annoncent un contrôle renforcé du trafic. Sur le Golan syrien, quatre Casques bleus ont été tués par des tirs que l'armée israélienne dit non intentionnels. Au Soudan et au Yémen, l'ONU alerte sur des civils frappés ou pris au piège. Le score ne bouge pas : il repose sur les chiffres annuels de 2025, les derniers publiés.",
-      "aSurveiller": "La sécurité de la navigation dans le Golfe et au large de Djibouti, les incidents entre navires américains et iraniens, l'accès humanitaire au Yémen et au Soudan."
+      "date": "2026-12-20",
+      "texte": "Près du détroit d'Ormuz, l'Iran attribue à des mines les attaques de pétroliers ; des experts et des armateurs cités par l'AFP le 19 décembre jugent plus probables des drones ou des missiles. L'agence compte environ un navire touché par jour depuis octobre, contre un tous les trois jours avant. En RDC, la mission de l'ONU est prolongée d'un an et pourra revenir au Sud-Kivu. Au Yémen, environ un million de personnes restent piégées à Taëz. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "La sécurité de la navigation dans le Golfe, les incidents entre navires américains et iraniens, l'accès humanitaire au Yémen, au Soudan et dans l'est de la RDC."
     },
     "nucleaire": {
-      "date": "2026-12-19",
-      "texte": "Les recherches du jour n'ont pas fait apparaître de fait nouveau, et les derniers points de l'AIEA sur l'Ukraine n'ont pas pu être ouverts. La Corée du Nord a tiré des missiles le 16 décembre, au lendemain de l'annonce d'une révision de sa posture nucléaire. En Ukraine, la centrale de Zaporijia, à l'arrêt, dépend toujours d'une alimentation électrique fragile. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran, les annonces nord-coréennes de fin d'année et le réglage de l'horloge de l'Apocalypse, en janvier."
+      "date": "2026-12-20",
+      "texte": "Le président américain parle d'une rencontre avec le dirigeant nord-coréen en 2027, sans date ni lieu, deux jours après de nouveaux tirs de missiles. En Ukraine, un camion de gazole destiné à la centrale de Zaporijia aurait été attaqué le 15 décembre, et le site a perdu son alimentation extérieure le 9 pour la 29e fois, selon l'AIEA citée par le Kyiv Post ; ses réserves de gazole ont nettement augmenté. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "L'alimentation électrique et le gazole de secours de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran et le réglage de l'horloge de l'Apocalypse, en janvier."
     },
     "cyberattaques": {
-      "date": "2026-12-19",
-      "texte": "L'attaque contre le groupe pétrolier polonais Orlen montre l'effet concret pour un foyer : des paiements par carte perturbés et des stations fermées pendant environ une journée. Le groupe annonce le retour des paiements par carte et de ses dépôts le 18 décembre au soir, selon la presse polonaise. En Belgique, le fisc signale le vol de données de 600 000 personnes, selon l'AFP ; en France, le Trésor a subi une intrusion dans la nuit du 9 au 10 décembre. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
-      "aSurveiller": "L'attribution officielle de l'attaque contre Orlen, toute attaque contre un service essentiel en France pendant les fêtes et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-20",
+      "texte": "E.Leclerc prévient les porteurs de sa carte de fidélité que leurs données personnelles sont concernées par une attaque du 18 décembre, sans les données bancaires ni les mots de passe, selon l'enseigne. Pour un foyer, le risque concret est l'hameçonnage : un message ou un appel qui se sert de ces informations pour paraître vrai. En Pologne, l'attaque contre Orlen avait perturbé les paiements dans des stations. Le score ne change pas : il repose sur les incidents traités par l'ANSSI en 2025.",
+      "aSurveiller": "Le nombre de clients E.Leclerc touchés, toute attaque contre un service essentiel en France pendant les fêtes et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-19",
-      "texte": "Les recherches du jour n'ont pas fait apparaître de nouvel attentat dans l'Union. La page du SGDSN indique toujours le stade « vigilance renforcée » du plan Vigipirate, en vigueur depuis le 22 juin ; aucune nouvelle posture d'hiver n'a été trouvée. Les marchés de Noël et les rassemblements des fêtes restent un point d'attention en Europe. Le score ne change pas : il repose sur le niveau Vigipirate et sur les 45 attentats recensés par Europol pour 2025.",
+      "date": "2026-12-20",
+      "texte": "Aucun nouvel attentat dans l'Union n'est apparu dans les recherches du jour. À Berlin, dix ans après l'attentat de Breitscheidplatz, la police a arrêté un homme de 23 ans considéré comme un islamiste dangereux, qui aurait enfreint une interdiction de marchés de Noël ; aucun projet précis n'est connu, selon la presse allemande. En France, aucun changement du plan Vigipirate n'a été trouvé : il reste à « vigilance renforcée » depuis le 22 juin. Le score ne change pas.",
       "aSurveiller": "Un changement de stade ou de posture du plan Vigipirate, et les consignes de sécurité pour les marchés de Noël et les fêtes de fin d'année."
     }
   },
@@ -899,6 +899,20 @@
     },
     {
       "date": "2026-12-19",
+      "global": 65.78,
+      "dimensions": {
+        "guerre-europe": 90,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.75,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-20",
       "global": 65.78,
       "dimensions": {
         "guerre-europe": 90,
