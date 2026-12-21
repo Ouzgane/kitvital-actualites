@@ -1,6 +1,65 @@
 {
-  "maj": "2026-12-20T05:19:57Z",
+  "maj": "2026-12-21T05:32:24Z",
   "entrees": [
+    {
+      "date": "2026-12-20",
+      "theme": "sante",
+      "portee": "République démocratique du Congo",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Le chef de l'OMS conclut sa visite en RDC par un appel urgent à la paix pour arrêter Ebola",
+      "resume": "Page en anglais, titre traduit. Au 18 décembre : 13 566 cas confirmés et 6 800 décès. Un cinquième site d'essai vaccinal ouvre en Ituri. L'OMS demande au Conseil de sécurité des trêves humanitaires d'au moins six mois.",
+      "url": "https://who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+    },
+    {
+      "date": "2026-12-20",
+      "theme": "sante",
+      "portee": "Chine",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Syndrome respiratoire du Moyen-Orient (MERS) : Chine",
+      "resume": "Page en anglais, titre traduit. Trois cas confirmés à Urumqi (Xinjiang), dont un décès, notifiés le 18 décembre. L'OMS déconseille toute restriction de voyage ou de commerce et recommande d'éviter le contact avec les dromadaires.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-20",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "L'Ukraine lance une nouvelle attaque contre le pont de Crimée, tandis que Kyiv signale la poursuite des frappes russes",
+      "resume": "Page en anglais, titre traduit. Le dirigeant nommé par Moscou en Crimée dit le pont de nouveau attaqué et fermé. Selon Kyiv, les frappes russes font 4 morts et 65 blessés en 24 heures ; plus de 40 000 foyers sont sans courant à Zaporijia.",
+      "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-20",
+      "theme": "conflit",
+      "portee": "Serbie",
+      "autorite": "Euronews",
+      "titre": "Les renseignements américains pensent que la Russie est derrière l'explosion meurtrière d'une usine d'explosifs en Serbie, selon la presse",
+      "resume": "Page en anglais, titre traduit. Selon le New York Times, Washington impute au renseignement militaire russe l'explosion du 12 décembre à Barič (au moins 16 morts). Moscou juge ces spéculations inacceptables ; Belgrade ne donne pas de cause.",
+      "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-20",
+      "theme": "penurie",
+      "portee": "Irak et détroit d'Ormuz",
+      "autorite": "Euronews",
+      "titre": "Une frappe de drone interrompt le pompage du pétrole à Bassora, les Gardiens de la révolution signalent des explosions de pétroliers dans le détroit d'Ormuz",
+      "resume": "Page en anglais, titre traduit. Le pompage de brut est suspendu par précaution après un drone sur un pétrolier en eaux irakiennes, sans blessé. L'Iran parle de mines ; selon l'AFP, aucune des quelque 200 attaques analysées n'en relève.",
+      "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-20",
+      "theme": "meteo",
+      "portee": "France et Espagne",
+      "autorite": "Ouest-France",
+      "titre": "Dépression Diane : un disparu et un blessé en Espagne, légers dégâts en France malgré des rafales à plus de 120 km/h",
+      "resume": "Pas de dégâts majeurs en France. À Saint-Sébastien, un homme est porté disparu après être tombé dans l'Urumea, selon le gouvernement basque cité par l'AFP ; une personne est blessée à Barcelone.",
+      "url": "https://www.ouest-france.fr/meteo/tempete/depression-diane-un-disparu-et-un-blesse-en-espagne-legers-degats-en-france-malgre-des-rafales-a-plus-de-120-km-h-f0b6f456-fc90-11f1-ac39-07ca3283b1bc",
+      "guide": "tempete"
+    },
     {
       "date": "2026-12-19",
       "theme": "infrastructures",
@@ -449,16 +508,6 @@
       "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-11",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Les frappes russes font au moins 32 morts et des dizaines de blessés à travers l'Ukraine",
-      "resume": "Page en anglais, titre traduit. Au moins 32 morts selon les autorités régionales ; à Zaporijia, un missile frappe un bus (20 morts, 11 blessés) et une autre frappe un minibus (5 morts, 7 blessés).",
-      "url": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
-    },
-    {
       "date": "2026-12-11",
       "theme": "infrastructures",
       "portee": "Suisse",
@@ -475,26 +524,6 @@
       "titre": "Règlement sur le méthane : le Conseil donne son feu vert à des règles d'importation actualisées pour préserver la sécurité d'approvisionnement",
       "resume": "Page en anglais, titre traduit. Accord final du Conseil : certaines règles sur le méthane visant les importations de pétrole brut, de gaz naturel et de charbon sont reportées de deux ans ; entrée en vigueur avant la fin de l'année.",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-10",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Ukraine : une femme retrouvée morte sous les décombres d'un centre commercial de Tchernihiv",
-      "resume": "Page en anglais, titre traduit. Une frappe russe a détruit un centre commercial de Tchernihiv : une femme retrouvée morte après plus de quatre heures de recherches, au moins 33 blessés dans la ville selon les autorités locales.",
-      "url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-10",
-      "theme": "infrastructures",
-      "portee": "Europe",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Nestlé enquête sur une fuite de données, les pirates réclament une rançon de 80 millions de dollars en cryptomonnaie",
-      "resume": "Page en anglais, titre traduit. Nestlé confirme que des tiers non autorisés ont eu accès à des données de salariés, de consommateurs et de partenaires ; le groupe dit que ses activités ne sont pas touchées et ne commente pas la rançon.",
-      "url": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto"
     },
     {
       "date": "2026-12-10",
@@ -542,16 +571,6 @@
       "titre": "Le ministre de la Sécurité lance un appel à l'action face à une « prise de conscience nationale » sur la cybersécurité, avec le plan national d'action cyber",
       "resume": "Page en anglais, titre traduit. Plus de 40 mesures, dont l'interdiction de payer une rançon dans le secteur public et les infrastructures critiques, et le signalement obligatoire des rançongiciels par les moyennes et grandes entreprises.",
       "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-09",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews (avec AP)",
-      "titre": "Quatre morts lors de frappes russes « massives » de nuit sur deux régions ukrainiennes",
-      "resume": "Page en anglais, titre traduit. Au moins 4 morts et 41 blessés dans les régions de Zaporijia et de Kyiv ; Moscou dit avoir visé des sites liés à l'armée, dont une aciérie, et le maire de Brovary signale des sites industriels endommagés.",
-      "url": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
     },
     {
       "date": "2026-12-08",
@@ -838,25 +857,6 @@
       "titre": "Intensification des pluies en novembre 2026 : des niveaux de sécheresse différents selon les régions",
       "resume": "Météo-France prévoit un mois de novembre proche des normales de pluie, voire excédentaire ; l'humidité des sols approche la normale, mais le quart nord-est et le sud-ouest restent fortement secs, à un niveau habituel vers la mi-octobre.",
       "url": "https://meteofrance.com/actualites/intensification-des-pluies-en-novembre-2026-des-niveaux-de-secheresse-differents"
-    },
-    {
-      "date": "2026-11-23",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Intoxications par le monoxyde de carbone. Adopter les bons gestes peut sauver des vies.",
-      "resume": "Environ 3 000 personnes sont intoxiquées chaque année en France par le monoxyde de carbone, une centaine en meurt : chauffage d'appoint deux heures de suite au plus, aérer dix minutes par jour, jamais de groupe électrogène en espace clos.",
-      "url": "https://www.santepubliquefrance.fr/presse/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
-      "guide": "chauffage-monoxyde-de-carbone"
-    },
-    {
-      "date": "2026-11-23",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (santé publique)",
-      "titre": "La Commission publie des feuilles de route sur les contre-mesures médicales pour renforcer la préparation de l'UE aux urgences sanitaires",
-      "resume": "Page en anglais, titre traduit. Cinq feuilles de route, chacune pour une menace type : grippe pandémique, Ebola et autres filovirus, dengue, entérobactéries résistantes aux carbapénèmes, menace chimique (agents neurotoxiques).",
-      "url": "https://health.ec.europa.eu/latest-updates/commission-publishes-medical-countermeasures-roadmaps-boost-eu-preparedness-health-emergencies-2026-11-23_en"
     }
   ]
 }
