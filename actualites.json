@@ -1,6 +1,64 @@
 {
-  "maj": "2026-12-21T05:32:24Z",
+  "maj": "2026-12-22T05:18:34Z",
   "entrees": [
+    {
+      "date": "2026-12-21",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : vers un Noël calme",
+      "resume": "Après la pluie lundi et mardi et la neige en montagne (10 à 20 cm au-dessus de 1 000 m dans les Alpes mardi), Météo-France prévoit un réveillon et un jour de Noël calmes, surtout secs, aux températures douces.",
+      "url": "https://meteofrance.com/actualites/meteo-vers-un-noel-calme"
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "sante",
+      "portee": "Monde",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Déclaration sur la composition antigénique des vaccins contre la covid-19",
+      "resume": "Page en anglais, titre traduit. Le groupe consultatif technique de l'OMS maintient l'antigène monovalent LP.8.1 et demande de ne pas retarder la vaccination, en priorité des personnes les plus exposées aux formes graves.",
+      "url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-21",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "ONU Info",
+      "titre": "Brèves : attaques meurtrières à Zaporijia, frappes de drones au Darfour, inquiétude face aux décès dus au MERS en Chine",
+      "resume": "Page en anglais, titre traduit. Selon le bureau humanitaire de l'ONU, plus de 10 personnes auraient été tuées et plus de 70 blessées à Zaporijia en trois jours. Le 21 décembre au matin, une grande partie de sept régions était sans courant.",
+      "url": "https://news.un.org/en/story/2026/12/1169043"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-21",
+      "theme": "conflit",
+      "portee": "Pologne et Lettonie",
+      "autorite": "Euronews",
+      "titre": "Quatre ressortissants polonais arrêtés pour des sabotages présumés pour le compte de la Russie, selon les autorités",
+      "resume": "Page en anglais, titre traduit. Selon l'agence de sécurité intérieure polonaise, ils sont soupçonnés d'un incendie criminel à Riga en juillet et d'un projet d'incendie d'un entrepôt à Gdańsk, sur ordre présumé du renseignement russe.",
+      "url": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-21",
+      "theme": "conflit",
+      "portee": "Serbie",
+      "autorite": "Euronews",
+      "titre": "L'UE « profondément préoccupée » par des informations sur un rôle russe dans l'explosion d'une usine de munitions en Serbie",
+      "resume": "Page en anglais, titre traduit. Une équipe d'Eurojust vient aider l'enquête serbe sur l'explosion du 12 décembre à Barič (16 morts, plus de 1 700 blessés). Belgrade n'a pas annoncé de cause ; Moscou rejette toute implication.",
+      "url": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-21",
+      "theme": "infrastructures",
+      "portee": "Belgique",
+      "autorite": "Euronews (avec l'AFP)",
+      "titre": "L'administration fiscale belge victime d'une cyberattaque touchant 600 000 personnes",
+      "resume": "Page en anglais, titre traduit. Noms et codes postaux volés, et pour environ 27 000 personnes adresses et numéros de compte. Selon le SPF Finances, ces données ne donnent pas accès à un compte mais peuvent rendre une fraude plus crédible.",
+      "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people"
+    },
     {
       "date": "2026-12-20",
       "theme": "sante",
@@ -458,36 +516,6 @@
       "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-14",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews (édition en persan)",
-      "titre": "Aggravation de la crise dans le détroit d'Ormuz : incendie de quatre pétroliers, disparition de plusieurs marins et hausse des cours du pétrole",
-      "resume": "Page en persan, titre traduit. La marine iranienne annonce quatre pétroliers en feu après avoir heurté des mines ; l'Inde signale l'attaque d'un cargo près d'Oman, avec trois marins blessés et deux disparus.",
-      "url": "https://parsi.euronews.com/2026/12/14/four-tankers-ablaze-in-hormuz"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-13",
-      "theme": "infrastructures",
-      "portee": "Serbie",
-      "autorite": "Euronews (avec AP et l'AFP)",
-      "titre": "La Serbie entame un deuil national après l'explosion meurtrière d'une usine",
-      "resume": "Page en anglais, titre traduit. L'explosion de l'usine d'explosifs Prva Iskra, à Barič, le 12 décembre vers 3 h, fait 13 morts ; plus de 1 770 personnes ont demandé des soins et 6 000 habitants ont été évacués. Cause non établie.",
-      "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-13",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Ukraine : des frappes russes touchent un hôpital de Zaporijia et un site industriel de la région de Tchernihiv",
-      "resume": "Page en anglais, titre traduit. À Zaporijia, une frappe de drone sur l'enceinte d'un hôpital fait six blessés et oblige à transférer 29 patients ; près de Tchernihiv, un site industriel prend feu, sans victime signalée.",
-      "url": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv"
-    },
-    {
       "date": "2026-12-11",
       "theme": "preparation",
       "portee": "Suisse",
@@ -496,16 +524,6 @@
       "resume": "Après comparaison de la FM et du DAB+, la radio d'urgence suisse reste diffusée en FM ; elle permet d'atteindre environ 85 % de la population dans les abris de protection. Les appareils DAB+ la captent aussi en mode FM.",
       "url": "https://www.babs.admin.ch/fr/newnsb/d0Q6esnrdjNC",
       "guide": "etre-alerte"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-11",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "ABC News",
-      "titre": "Trump affirme que Poutine a accepté une trêve des fêtes en Ukraine",
-      "resume": "Page en anglais, titre traduit. Trêves annoncées du 31 décembre au 2 janvier et du 6 au 8 janvier, avec l'accord du Kremlin ; Kyiv soutient la proposition, une trêve du 24 au 26 décembre reste à l'étude. Échange de 3 404 prisonniers prévu.",
-      "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
     },
     {
       "date": "2026-12-11",
@@ -839,24 +857,6 @@
       "titre": "Le recours aux réserves obligatoires pour assurer l'approvisionnement en kérosène restera possible",
       "resume": "L'approvisionnement en kérosène reste tendu et les stocks des aéroports suisses sont bas : une ordonnance du DEFR permet de puiser dans les réserves obligatoires dès le 30 novembre ; environ 18 % de ces réserves ont déjà été utilisés.",
       "url": "https://www.admin.ch/fr/newnsb/5noLU6QkH16F"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "sante",
-      "portee": "États-Unis",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Grippe A(H5N1) : États-Unis d'Amérique",
-      "resume": "Page en anglais, titre traduit. Trois cas humains de grippe A(H5N1) chez des employés de fermes laitières de l'État de Washington, dont un décès ; aucune transmission interhumaine, risque jugé faible pour la population générale.",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Intensification des pluies en novembre 2026 : des niveaux de sécheresse différents selon les régions",
-      "resume": "Météo-France prévoit un mois de novembre proche des normales de pluie, voire excédentaire ; l'humidité des sols approche la normale, mais le quart nord-est et le sud-ouest restent fortement secs, à un niveau habituel vers la mi-octobre.",
-      "url": "https://meteofrance.com/actualites/intensification-des-pluies-en-novembre-2026-des-niveaux-de-secheresse-differents"
     }
   ]
 }
