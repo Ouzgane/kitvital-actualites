@@ -1,6 +1,91 @@
 {
-  "maj": "2026-12-22T05:18:34Z",
+  "maj": "2026-12-23T05:16:58Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-23",
+      "theme": "conflit",
+      "portee": "Moyen-Orient",
+      "autorite": "Euronews",
+      "titre": "Les États-Unis préviennent que les hostilités avec l'Iran pourraient « dégénérer rapidement », sur fond d'attaques iraniennes et d'affrontements à Ormuz",
+      "resume": "Page en anglais, titre traduit. Washington appelle ses ressortissants à la vigilance ; l'Iran vise des cibles américaines au Koweït et à Bahreïn, et un méthanier qatarien est endommagé dans le Golfe, sans blessé parmi l'équipage.",
+      "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+    },
+    {
+      "date": "2026-12-22",
+      "theme": "meteo",
+      "portee": "Union européenne",
+      "autorite": "Commission européenne (protection civile et aide humanitaire, DG ECHO)",
+      "titre": "La Commission européenne sollicite des avis pour préparer le plan européen contre les vagues de chaleur",
+      "resume": "Page en anglais, titre traduit. Appel à contributions jusqu'au 27 janvier 2027 : alerte précoce, préparation, rafraîchissement des villes, aide aux plus vulnérables. Les canicules de l'été ont causé plus de 35 000 décès supplémentaires.",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/european-commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en"
+    },
+    {
+      "date": "2026-12-22",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Point de situation sur les tensions en fluoxétine 20 mg",
+      "resume": "Actualisation du 22 décembre : la fluoxétine (Prozac et génériques) est plus disponible et les stocks se reconstituent. L'ANSM lève sa demande de limiter les nouveaux traitements ; retour à la normale attendu dans les prochaines semaines.",
+      "url": "https://ansm.sante.fr/actualites/point-de-situation-sur-les-tensions-en-fluoxetine-20-mg"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-22",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "La Russie frappe Kyiv et Zaporijia avant les trêves des fêtes",
+      "resume": "Page en anglais, titre traduit. À Zaporijia, 6 morts et 9 blessés selon le service ukrainien des urgences ; Kyiv a subi une attaque balistique, selon son maire. La première trêve de 48 heures doit débuter dans la nuit de mercredi à jeudi.",
+      "url": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-22",
+      "theme": "conflit",
+      "portee": "Allemagne",
+      "autorite": "Euronews (avec dpa et l'AFP)",
+      "titre": "Deux Lettons arrêtés en Allemagne, soupçonnés de préparer un incendie criminel",
+      "resume": "Page en anglais, titre traduit. Ils ont été interpellés près d'une entreprise du Bade-Wurtemberg qui fabrique des pièces de drones assemblés en Ukraine. Selon le ministre de l'Intérieur du Land, l'enquête cherche qui a donné les ordres.",
+      "url": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-22",
+      "theme": "infrastructures",
+      "portee": "Portugal",
+      "autorite": "Euronews",
+      "titre": "Cabinet de crise activé face à une « aggravation significative de la situation dans le cyberespace »",
+      "resume": "Page en portugais, titre traduit. Le Portugal active en mode alerte son cabinet de crise cyber, alors que la banque publique Caixa Geral de Depósitos rétablit ses services après une cyberattaque ; selon elle, les dépôts ne sont pas touchés.",
+      "url": "https://pt.euronews.com/2026/12/22/ataques-informaticos-ativado-gabinete-de-crise-perante-agravamento-significativo-da-situac"
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "meteo",
+      "portee": "Polynésie française",
+      "autorite": "Météo-France",
+      "titre": "Polynésie : la dépression tropicale Zita se renforce",
+      "resume": "À environ 970 km au nord-nord-est de Tahiti, la dépression pourrait devenir forte près des Tuamotu, avec des vents de 95 à 110 km/h et des rafales de 130 à 155 km/h, puis descendre vers les îles de la Société.",
+      "url": "https://meteofrance.com/actualites/polynesie-la-depression-tropicale-zita-se-renforce"
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "sante",
+      "portee": "Union européenne",
+      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
+      "titre": "Coronavirus du syndrome respiratoire du Moyen-Orient (MERS-CoV) : Chine, 2026",
+      "resume": "Page en anglais, titre traduit. Trois cas confirmés à Urumqi, dont un décès ; 367 contacts identifiés, sans cas secondaire à ce stade. L'ECDC juge le risque faible pour l'Union européenne.",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "infrastructures",
+      "portee": "Luxembourg",
+      "autorite": "Gouvernement luxembourgeois (Cellule d'évaluation du risque cyber)",
+      "titre": "Réunion de la Cellule d'évaluation du risque cyber (CERC)",
+      "resume": "Dans la nuit du 20 au 21 décembre, une intrusion a compromis des serveurs de l'Administration du cadastre et de la topographie : tous ses services en ligne, dont le Géoportail national, sont suspendus pendant les analyses.",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html"
+    },
     {
       "date": "2026-12-21",
       "theme": "meteo",
@@ -419,16 +504,6 @@
       "url": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-15",
-      "theme": "conflit",
-      "portee": "Moyen-Orient",
-      "autorite": "ABC News (dépêche AP)",
-      "titre": "L'Arabie saoudite intercepte un missile houthi dirigé vers Riyad, et autres nouvelles du Moyen-Orient",
-      "resume": "Page en anglais, titre traduit. La coalition menée par Riyad dit avoir détruit un missile tiré le 15 décembre. La veille, un méthanier qatari a été endommagé par un projectile non identifié dans le détroit d'Ormuz, selon son copropriétaire.",
-      "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086"
-    },
-    {
       "date": "2026-12-14",
       "theme": "preparation",
       "portee": "Norvège",
@@ -484,36 +559,6 @@
       "resume": "Page en allemand, titre traduit. Le BBK conseille un sac à dos d'urgence par membre du foyer : vêtements chauds et de pluie, papiers, batterie chargée, premiers secours, médicaments, nourriture, gourde et argent liquide.",
       "url": "https://www.bbk.bund.de/SharedDocs/Kurzmeldungen/DE/2026/12/om-14-weihnachten-2026.html",
       "guide": "sac-evacuation"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-14",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Le ministère russe de la Défense confirme les trêves des fêtes",
-      "resume": "Page en anglais, titre traduit. Trois trêves annoncées en Ukraine, du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier : arrêt des tirs d'artillerie, des frappes et des drones. Kyiv soutient l'initiative.",
-      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-14",
-      "theme": "conflit",
-      "portee": "Ukraine et Russie",
-      "autorite": "Euronews",
-      "titre": "La Russie touche des trains et des hôpitaux en Ukraine ; l'Ukraine frappe des dépôts à Taganrog et Voronej",
-      "resume": "Page en anglais, titre traduit. Une attaque contre un train de banlieue tue une femme dans la région de Dnipropetrovsk ; deux autres morts sont signalés à Dnipro. En Russie, incendies à Taganrog et dans une usine de Voronej.",
-      "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-14",
-      "theme": "infrastructures",
-      "portee": "Royaume-Uni",
-      "autorite": "Euronews",
-      "titre": "Le Royaume-Uni accuse le FSB russe de la première cyberattaque d'État connue contre son secteur de l'énergie",
-      "resume": "Page en anglais, titre traduit. Selon Londres, l'attaque de juin a eu un effet limité, sans menace pour l'approvisionnement ; une unité du FSB est sanctionnée. Le Kremlin dénonce des accusations sans aucun fondement.",
-      "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
     },
     {
       "date": "2026-12-11",
@@ -811,52 +856,6 @@
       "titre": "EU Integrated Resolve 2026 : l'Union achève avec succès un vaste exercice de réponse aux crises",
       "resume": "Page en anglais, titre traduit. Mené du 19 octobre au 20 novembre, l'exercice a testé la réponse de l'Union à des menaces hybrides et à des imprévus touchant plusieurs pays, dont la coordination consulaire et le travail avec l'OTAN.",
       "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise-2026-11-27_en"
-    },
-    {
-      "date": "2026-11-27",
-      "theme": "infrastructures",
-      "portee": "Royaume-Uni",
-      "autorite": "Gouvernement britannique (ministère du Travail et des Retraites)",
-      "titre": "Perturbation temporaire de certains services en ligne du ministère du Travail et des Retraites",
-      "resume": "Page en anglais, titre traduit. Services en ligne coupés par précaution après un incident de cybersécurité ; prestations et pensions versées normalement ; le ministère ne demande jamais de données personnelles par SMS ou e-mail.",
-      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
-    },
-    {
-      "date": "2026-11-26",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : temps hivernal sur le nord-est du pays",
-      "resume": "Gelées généralisées, parfois fortes, de jeudi à samedi, voire dimanche dans le Nord-Est, jusqu'à -6 °C près de la frontière belge vendredi au lever du jour ; du verglas peut se former sur les chaussées mouillées.",
-      "url": "https://meteofrance.com/actualites/meteo-temps-hivernal-sur-le-nord-est-du-pays",
-      "guide": "vague-de-froid"
-    },
-    {
-      "date": "2026-11-25",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Évaluation rapide du risque de l'OMS : maladie à virus Ebola due au virus Bundibugyo, République démocratique du Congo, version 5",
-      "resume": "Page en anglais, titre traduit. L'OMS juge le risque très élevé en RDC, élevé au Kenya et au Nigeria, faible pour les pays bien équipés pour riposter ou peu liés aux zones touchées ; 10 990 cas confirmés et 5 354 décès en RDC au 8 novembre.",
-      "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v5"
-    },
-    {
-      "date": "2026-11-25",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 25 novembre 2026.",
-      "resume": "Page en anglais, titre traduit. La grippe progresse et la plupart des régions de métropole sont en phase pré-épidémique ; la bronchiolite est en épidémie en Île-de-France ; le covid-19 augmente, avec un impact limité sur les soins.",
-      "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-november-25-2026"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "penurie",
-      "portee": "Suisse",
-      "autorite": "Approvisionnement économique du pays (Conseil fédéral suisse)",
-      "titre": "Le recours aux réserves obligatoires pour assurer l'approvisionnement en kérosène restera possible",
-      "resume": "L'approvisionnement en kérosène reste tendu et les stocks des aéroports suisses sont bas : une ordonnance du DEFR permet de puiser dans les réserves obligatoires dès le 30 novembre ; environ 18 % de ces réserves ont déjà été utilisés.",
-      "url": "https://www.admin.ch/fr/newnsb/5noLU6QkH16F"
     }
   ]
 }
