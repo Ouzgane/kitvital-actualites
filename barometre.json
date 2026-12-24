@@ -1,14 +1,14 @@
 {
-  "maj": "2026-12-23T05:16:51Z",
-  "releve": "2026-12-23",
+  "maj": "2026-12-24T05:14:36Z",
+  "releve": "2026-12-24",
   "annee": 2026,
   "valeurs": {
     "brent": {
-      "v": 96.2,
+      "v": 96.1,
       "environ": true,
-      "periode": "janvier au 15 décembre 2026",
+      "periode": "janvier au 22 décembre 2026",
       "source": {
-        "titre": "Prix quotidiens du Brent, du 2 janvier au 15 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
+        "titre": "Prix quotidiens du Brent, du 2 janvier au 22 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
         "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       }
     },
@@ -31,17 +31,17 @@
   },
   "contexte": {
     "energie": "Guerre en Iran et détroit d'Ormuz bloqué : baril autour de 96 $ en moyenne depuis janvier, stocks de gaz au plus bas depuis plus de dix ans.",
-    "guerre-europe": "Pas de cessez-le-feu durable ; trois trêves courtes annoncées pour les fêtes. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025. Des navires visés par des drones dans les eaux roumaines.",
+    "guerre-europe": "Pas de cessez-le-feu durable ; la première des trois trêves des fêtes commence le 23 décembre au soir. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025.",
     "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne. Novembre est le premier mois au-dessus de +2 °C selon Copernicus. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat."
   },
   "actus": {
     "guerre-europe": [
       {
-        "date": "2026-12-22",
-        "texte": "La Russie frappe Zaporijia : 6 morts et 9 blessés selon le service ukrainien des situations d'urgence, des immeubles et un bâtiment de la Croix-Rouge endommagés. Kyiv subit une attaque balistique, selon son maire. La première trêve de 48 heures doit commencer dans la nuit de mercredi à jeudi.",
+        "date": "2026-12-23",
+        "texte": "Une trêve négociée par les États-Unis, la première des trois prévues pour Noël et le Nouvel An, doit commencer le 23 décembre à 21 h 01 GMT. Les dernières frappes russes ont tué au moins 19 personnes ; plus de 330 000 habitants de Kyiv sont privés de courant, selon les autorités. Le bureau du CICR à Kyiv a été touché.",
         "source": {
-          "titre": "La Russie frappe Kyiv et Zaporijia avant les trêves des fêtes (Euronews, 22 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces"
+          "titre": "Le Canada convoque l'ambassadeur de Russie après une frappe sur un bâtiment diplomatique à Kyiv (Euronews, 23 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
         }
       },
       {
@@ -79,35 +79,35 @@
     ],
     "climat": [
       {
+        "date": "2026-12-23",
+        "texte": "En Polynésie française, la dépression tropicale forte Zita passe à moins de 50 km de Mataiva le 23 décembre : rafales de 110 à 150 km/h sur le nord-ouest des Tuamotu, 200 à 300 mm de pluie en 24 heures et creux de 6 à 9 m, selon Météo-France. Elle doit ensuite faiblir en descendant vers les îles du Vent.",
+        "source": {
+          "titre": "Polynésie française : ZITA, dépression tropicale forte, menace le nord-ouest des Tuamotu (Météo-France, 23 décembre 2026)",
+          "url": "https://meteofrance.com/actualites/polynesie-francaise-zita-depression-tropicale-forte-menace-le-nord-ouest-des-tuamotu"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "texte": "Quatre atolls du nord des Tuamotu, Rangiroa, Tikehau, Mataiva et Makatea, sont placés en vigilance rouge pour le vent, les fortes pluies et les vagues-submersion à l'approche de Zita.",
+        "source": {
+          "titre": "Dépression tropicale Zita en Polynésie française : la vigilance rouge activée sur la zone nord-ouest Tuamotu par Météo-France (Ouest-France, 23 décembre 2026)",
+          "url": "https://www.ouest-france.fr/polynesie/depression-tropicale-une-partie-de-la-polynesie-placee-en-vigilance-rouge-par-meteo-france-0513c308-fea7-11f1-941a-fad2d65d6924"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "texte": "Météo-France annonce un réveillon et un jour de Noël calmes et surtout secs, jusqu'à 23 °C en Roussillon : Perpignan pourrait vivre son Noël le plus chaud. Des bancs de brouillard sont possibles sur les routes la nuit de Noël ; dans les Pyrénées, au-dessus de 1 800 m, le risque d'avalanche déclenchée reste marqué.",
+        "source": {
+          "titre": "Météo : vers un Noël calme dans l'Hexagone (Météo-France, 23 décembre 2026)",
+          "url": "https://meteofrance.com/actualites/meteo-vers-un-noel-calme-dans-lhexagone"
+        }
+      },
+      {
         "date": "2026-12-22",
         "texte": "Selon l'Organisation météorologique mondiale, El Niño approche de son pic et devrait rester très fort de janvier à mars 2027. Novembre 2026 a été le mois le plus chaud jamais mesuré et 2027 pourrait être plus chaude. Des températures au-dessus de la normale sont attendues presque partout, dont le sud de l'Europe.",
         "source": {
           "titre": "El Niño à son pic : ses effets dureront tout au long de 2027 (ONU Info, 22 décembre 2026)",
           "url": "https://news.un.org/en/story/2026/12/1169045"
-        }
-      },
-      {
-        "date": "2026-12-22",
-        "texte": "Au Pérou, un glissement de terrain dans la région de Puno fait au moins 23 morts et plus de 100 blessés : des véhicules, dont deux bus, sont emportés dans le lit d'une rivière. Les autorités relient les fortes pluies à El Niño.",
-        "source": {
-          "titre": "Pérou : un nouveau glissement de terrain lié à El Niño fait au moins 23 morts (Euronews, 22 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
-        }
-      },
-      {
-        "date": "2026-12-21",
-        "texte": "En Polynésie française, Météo-France suit une dépression tropicale à environ 970 km au nord-nord-est de Tahiti, appelée à se renforcer : près des Tuamotu, des vents de 95 à 110 km/h et des rafales de 130 à 155 km/h sont possibles, avant une descente vers les îles de la Société.",
-        "source": {
-          "titre": "Polynésie : la dépression tropicale Zita se renforce (Météo-France, 21 décembre 2026)",
-          "url": "https://meteofrance.com/actualites/polynesie-la-depression-tropicale-zita-se-renforce"
-        }
-      },
-      {
-        "date": "2026-12-21",
-        "texte": "Météo-France annonce de la pluie lundi et mardi, jusqu'à 20 à 40 mm entre la côte aquitaine et le piémont pyrénéen, et de fortes chutes de neige mardi entre le Jura et les Alpes du Nord (10 à 20 cm au-dessus de 1 000 m). Le réveillon et le jour de Noël s'annoncent calmes, surtout secs et doux.",
-        "source": {
-          "titre": "Météo : vers un Noël calme (Météo-France, 21 décembre 2026)",
-          "url": "https://meteofrance.com/actualites/meteo-vers-un-noel-calme"
         }
       },
       {
@@ -120,6 +120,22 @@
       }
     ],
     "energie": [
+      {
+        "date": "2026-12-23",
+        "texte": "Le Brent recule de 3,46 %, à 90,65 $ le baril en séance, après que Donald Trump a dit n'avoir « pas de plan immédiat » contre l'Iran. Le centre britannique UKMTO signale un pétrolier touché par un projectile inconnu au large de l'Irak le 23 décembre, après un méthanier dans le Golfe la veille.",
+        "source": {
+          "titre": "Le pétrole recule après les propos de Trump sur l'Iran (AFP, via Connaissance des énergies, 23 décembre 2026)",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-retombe-apres-des-propos-juges-rassurants-de-trump-sur-liran-261223"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "texte": "Au relevé du 22 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement et 3 % manquent d'au moins un carburant, contre 4 % la veille au soir. Les parts les plus élevées sont relevées dans le Grand Est (6 %) et en Île-de-France (5 %).",
+        "source": {
+          "titre": "Disponibilités des carburants dans les stations-service, relevé du 22 décembre 2026 (prix-carburants.gouv.fr)",
+          "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
+        }
+      },
       {
         "date": "2026-12-22",
         "texte": "Le Brent termine à 93,90 $ le baril le 22 décembre (+3,63 %) et le gaz européen gagne 2,75 %, à 70,30 € le mégawattheure. Les Houthis disent avoir frappé l'Arabie saoudite, dont un site d'Aramco à Riyad, et le centre britannique UKMTO compte cinq attaques de navires en une semaine dans la région.",
@@ -137,22 +153,6 @@
         }
       },
       {
-        "date": "2026-12-21",
-        "texte": "Au relevé du 21 décembre à 9 h, 96 % des stations-service de France n'ont aucune difficulté d'approvisionnement et 4 % manquent d'au moins un carburant, contre 3 % le 20 décembre. Les parts les plus élevées sont relevées en Île-de-France (9 %) et dans le Grand Est (7 %).",
-        "source": {
-          "titre": "Disponibilités des carburants dans les stations-service, relevé du 21 décembre 2026 (prix-carburants.gouv.fr)",
-          "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
-        }
-      },
-      {
-        "date": "2026-12-20",
-        "texte": "Dans le sud de l'Irak, le pompage de brut est suspendu par précaution après la frappe d'un drone sur un pétrolier dans les eaux irakiennes, selon une source de la Basra Oil Company citée par Al Jazeera. On ignore combien de temps durera l'arrêt.",
-        "source": {
-          "titre": "Une frappe de drone interrompt le pompage du pétrole à Bassora (Euronews, 20 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
-        }
-      },
-      {
         "date": "2026-12-15",
         "texte": "Le groupe européen de coordination pour le gaz juge l'Union prête pour l'hiver : les stocks sont plus bas que les années précédentes, mais les importations de gaz naturel liquéfié sont très élevées depuis plusieurs semaines. Il réexaminera son évaluation vers la mi-janvier.",
         "source": {
@@ -162,6 +162,22 @@
       }
     ],
     "epidemies": [
+      {
+        "date": "2026-12-23",
+        "texte": "Le Kenya déclare la fin de son épidémie d'Ebola après 42 jours sans nouveau cas : 9 cas, dont 2 décès, tous liés à une même chaîne de transmission. L'OMS salue ce résultat mais rappelle que le virus reste actif dans la région ; en RDC, plus de 13 500 cas et 6 800 décès étaient recensés au 18 décembre.",
+        "source": {
+          "titre": "Ebola : le Kenya tourne la page de l'épidémie, la RDC peine à l'endiguer (ONU Info, 23 décembre 2026)",
+          "url": "https://news.un.org/fr/story/2026/12/1160058"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "texte": "Selon le bulletin de Santé publique France du 23 décembre, la grippe est en épidémie dans tout l'Hexagone et commence à peser sur les hôpitaux ; le covid-19 et la bronchiolite circulent aussi. Les indicateurs augmentent mais restent proches de ceux de l'an dernier à la même période, selon son directeur général.",
+        "source": {
+          "titre": "Grippe, covid, bronchiolite : à l'approche des fêtes, les infections respiratoires aiguës sévissent toujours en France (Ouest-France, 23 décembre 2026)",
+          "url": "https://www.ouest-france.fr/sante/grippe/grippe-covid-bronchiolite-a-lapproche-des-fetes-de-fin-dannee-les-infections-respiratoires-aigues-sevissent-toujours-en-france-c0e6d318-fe11-11f1-83ca-55352d6cd7ec"
+        }
+      },
       {
         "date": "2026-12-22",
         "texte": "Selon le bureau humanitaire de l'ONU, de nouvelles violences dans l'est de la RDC perturbent la riposte contre Ebola : au moins six intervenants auraient été blessés le 18 décembre dans le territoire de Mambasa, et sept organisations ont suspendu leurs activités ou déplacé leur personnel en Ituri.",
@@ -185,39 +201,31 @@
           "titre": "Le chef de l'OMS conclut sa visite en RDC par un appel urgent à la paix pour arrêter Ebola (OMS, 20 décembre 2026)",
           "url": "https://who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
         }
-      },
-      {
-        "date": "2026-12-17",
-        "texte": "L'ECDC compte 13 392 cas confirmés et 6 710 décès liés à Ebola en RDC au 16 décembre, dans huit provinces, soit 435 cas et 264 décès signalés de plus en une semaine. Il juge le risque très faible pour les habitants de l'Union.",
-        "source": {
-          "titre": "Épidémie d'Ebola due au virus Bundibugyo, point du 17 décembre 2026 (ECDC)",
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
-        }
-      },
-      {
-        "date": "2026-12-16",
-        "texte": "Santé publique France : toutes les régions de métropole sont en épidémie de grippe, sauf la Corse. La bronchiolite est en épidémie dans la plupart d'entre elles, à un niveau plus bas que d'habitude. À l'hôpital, le covid-19 dépasse son niveau des deux années précédentes, surtout après 65 ans.",
-        "source": {
-          "titre": "Infections respiratoires aiguës, bulletin du 16 décembre 2026 (Santé publique France, page en anglais)",
-          "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-16-2026"
-        }
       }
     ],
     "conflits-monde": [
+      {
+        "date": "2026-12-23",
+        "texte": "Les Gardiens de la révolution affirment que trois pétroliers ont explosé à Ormuz après avoir heurté des mines ; ni le commandement américain ni l'UKMTO n'ont commenté. Le CENTCOM dit avoir immobilisé un cargo qui quittait Bandar Abbas malgré ses avertissements ; Donald Trump n'envisage pas d'action militaire imminente.",
+        "source": {
+          "titre": "Les Gardiens de la révolution affirment que trois pétroliers ont explosé après avoir heurté des mines à Ormuz (Euronews, 23 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "texte": "Au Soudan, plus de 378 000 personnes ont été déplacées dans l'État du Nil Bleu depuis le début de 2026, selon l'OIM, soit plus de 50 % de plus qu'au 25 novembre. Depuis avril 2023, la guerre a déplacé environ 13 millions de personnes, dont 8,7 millions à l'intérieur du pays.",
+        "source": {
+          "titre": "Soudan : 380 000 personnes déplacées par l'escalade, face à des besoins « colossaux » (ONU Info, 23 décembre 2026)",
+          "url": "https://news.un.org/en/story/2026/12/1169061"
+        }
+      },
       {
         "date": "2026-12-22",
         "texte": "Washington appelle ses ressortissants au Moyen-Orient à la vigilance : les hostilités peuvent « dégénérer rapidement ». L'Iran vise des cibles américaines au Koweït et à Bahreïn. À Ormuz, il affirme qu'un pétrolier a heurté une mine ; l'armée américaine dit avoir immobilisé un cargo en mer d'Oman.",
         "source": {
           "titre": "Les États-Unis préviennent que les hostilités avec l'Iran pourraient dégénérer rapidement (Euronews, 23 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
-        }
-      },
-      {
-        "date": "2026-12-22",
-        "texte": "En Irak, un drone frappe une voiture dans la province de Dhi Qar : quatre morts, dont trois Iraniens selon le consul d'Iran à Bassora. Bagdad dénonce une violation de sa souveraineté, sans désigner de responsable. Les Gardiens de la révolution disent avoir visé une base au Koweït en réponse à une attaque américaine.",
-        "source": {
-          "titre": "Une frappe de drone fait au moins quatre morts en Irak, l'Iran vise une base au Koweït (Euronews, 22 décembre 2026)",
-          "url": "https://euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base"
         }
       },
       {
@@ -234,14 +242,6 @@
         "source": {
           "titre": "Brèves de l'ONU du 21 décembre 2026 : attaques meurtrières à Zaporijia, frappes de drones au Darfour, cas de MERS en Chine (ONU Info)",
           "url": "https://news.un.org/en/story/2026/12/1169043"
-        }
-      },
-      {
-        "date": "2026-12-20",
-        "texte": "Le dimanche 20 décembre au soir, un vraquier est touché par un projectile d'origine inconnue dans le détroit d'Ormuz, ce qui provoque un incendie à bord, selon une alerte du centre britannique des opérations maritimes (UKMTO). Aucune victime n'est signalée.",
-        "source": {
-          "titre": "Iran, le direct : un vraquier touché par un projectile dans le détroit d'Ormuz (ABC News, 21 décembre 2026)",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         }
       }
     ],
@@ -331,6 +331,14 @@
     ],
     "terrorisme": [
       {
+        "date": "2026-12-22",
+        "texte": "Par télégramme, le ministre de l'Intérieur, Laurent Nuñez, demande aux préfets de renforcer les mesures de sécurité pour les fêtes de fin d'année, autour des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ».",
+        "source": {
+          "titre": "Églises, marchés de Noël, Nouvel An : Laurent Nuñez demande aux préfets de renforcer les mesures de sécurité face à la menace terroriste (Ouest-France, 23 décembre 2026)",
+          "url": "https://www.ouest-france.fr/politique/laurent-nunez/eglises-marches-de-noel-nouvel-an-laurent-nunez-demande-aux-prefets-de-renforcer-les-mesures-de-securite-face-a-la-menace-terroriste-7dd3a6ea-fea3-11f1-941a-fad2d65d6924"
+        }
+      },
+      {
         "date": "2026-12-20",
         "texte": "Deux jeunes de 17 et 18 ans sont mis en examen et détenus depuis novembre, soupçonnés d'appartenir à un groupe qui préparait des attentats contre plusieurs cibles, dont le siège de La France insoumise selon Le Monde. Le ministre de l'Intérieur confirme ; selon une source citée par l'AFP, les deux jeunes nient.",
         "source": {
@@ -344,14 +352,6 @@
         "source": {
           "titre": "Attentat du marché de Noël de Berlin en 2016 : ce que vivent les victimes et leurs proches (Euronews en allemand, 19 décembre 2026)",
           "url": "https://de.euronews.com/2026/12/19/anschlag-berliner-weihnachtsmarkt-2016-opfern-angehorigen"
-        }
-      },
-      {
-        "date": "2026-12-04",
-        "texte": "Le Premier ministre, Sébastien Lecornu, préside aux Invalides l'hommage national aux victimes de l'attentat raciste du 23 octobre à Trappes et La Verrière : un jeune homme de 26 ans, Pengo Bossio Wangi, tué, et sept blessés. Sa famille reçoit la médaille nationale de reconnaissance aux victimes du terrorisme.",
-        "source": {
-          "titre": "L'hommage national aux victimes de l'attentat raciste de Trappes rendu avec émotion aux Invalides (Euronews, 4 décembre 2026)",
-          "url": "https://fr.euronews.com/2026/12/04/lhommage-national-aux-victimes-de-lattentat-raciste-de-trappes-rendu-avec-emotion-aux-inva"
         }
       },
       {
@@ -374,43 +374,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-23",
-      "texte": "À la veille de la première trêve de 48 heures, la Russie a encore frappé Zaporijia, 6 morts selon les secours ukrainiens, et Kyiv. L'UNICEF rappelle que des centaines de milliers d'enfants ukrainiens apprennent sous terre. En Allemagne, deux hommes sont arrêtés pour un projet d'incendie visant un fournisseur de pièces de drones pour l'Ukraine ; en Serbie, le bilan de l'explosion de Barič passe à 20 morts, sans cause annoncée. Le palier « guerre ouverte » est déjà le plus haut : le score ne change pas.",
-      "aSurveiller": "Le respect de la trêve qui doit commencer dans la nuit de mercredi à jeudi, les représailles annoncées par Moscou, l'enquête sur l'explosion de Barič et les sabotages visant l'industrie européenne."
+      "date": "2026-12-24",
+      "texte": "La première des trois trêves des fêtes, négociée par les États-Unis, a commencé le 23 décembre au soir, après une dernière vague de frappes russes qui a tué au moins 19 personnes et privé de courant plus de 330 000 habitants de Kyiv. Ailleurs en Europe, l'enquête sur l'explosion de l'usine de Barič, en Serbie, et celle sur un projet d'incendie visant un fournisseur de pièces de drones en Allemagne se poursuivent. Une trêve de quelques jours n'est pas un cessez-le-feu durable : le palier « guerre ouverte » reste le plus haut et le score ne change pas.",
+      "aSurveiller": "Le respect de la première trêve et des deux suivantes, au Nouvel An puis pour le Noël orthodoxe, et les suites des enquêtes sur l'explosion de Barič et les sabotages visant l'industrie européenne."
     },
     "climat": {
-      "date": "2026-12-23",
-      "texte": "En métropole, après la pluie et la neige en montagne mardi, Météo-France annonce un réveillon et un jour de Noël calmes et doux. En Polynésie française, une dépression tropicale se renforce près des Tuamotu. Dans le monde, l'Organisation météorologique mondiale indique qu'El Niño approche de son pic et pèsera sur toute l'année 2027 ; au Pérou, un glissement de terrain lié aux pluies a fait au moins 23 morts. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
-      "aSurveiller": "La dépression Zita en Polynésie française, la neige et le risque d'avalanche en montagne pendant les vacances, et le bilan annuel 2026 de Copernicus, attendu en janvier."
+      "date": "2026-12-24",
+      "texte": "En Polynésie française, quatre atolls du nord-ouest des Tuamotu ont été placés en vigilance rouge au passage de la dépression tropicale forte Zita, avec des rafales jusqu'à 150 km/h et une mer de 6 à 9 m, selon Météo-France. En métropole, le réveillon et le jour de Noël s'annoncent calmes et très doux, jusqu'à 23 °C en Roussillon, avec du brouillard possible sur les routes la nuit de Noël et un risque d'avalanche marqué dans les Pyrénées. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Le bilan du passage de Zita en Polynésie française, le brouillard sur les routes la nuit de Noël, le risque d'avalanche en montagne et le bilan annuel 2026 de Copernicus, attendu en janvier."
     },
     "energie": {
-      "date": "2026-12-23",
-      "texte": "Les attaques continuent dans le Golfe : un méthanier qatarien a été endommagé le 22 décembre et les Houthis disent avoir frappé un site d'Aramco à Riyad ; le Brent a terminé à 93,90 $ ce jour-là. En France, 4 % des stations-service manquaient d'au moins un carburant au relevé du 21 décembre, surtout en Île-de-France. La moyenne du Brent depuis janvier reste à 96,2 $, faute de prix quotidiens publiés après le 15 décembre ; les stocks de gaz restent bas. Le score ne change pas.",
-      "aSurveiller": "Les attaques contre les navires et les installations pétrolières du Golfe, la disponibilité des carburants pendant les départs des fêtes, les prochains prix du Brent publiés par l'EIA et l'indice FAO de décembre, début janvier."
+      "date": "2026-12-24",
+      "texte": "Le pétrole a reculé le 23 décembre, le Brent passant sous 91 $ en séance après que Donald Trump a dit ne pas prévoir d'action immédiate contre l'Iran, mais les incidents continuent dans le Golfe : un pétrolier a été touché au large de l'Irak. En France, 97 % des stations-service n'avaient aucune difficulté d'approvisionnement au relevé du 22 décembre. Avec les prix publiés jusqu'au 22 décembre, la moyenne du Brent depuis janvier passe de 96,2 à 96,1 $ ; les stocks de gaz restent bas. Le score arrondi ne change pas.",
+      "aSurveiller": "Les attaques contre les navires et les installations du Golfe, la disponibilité des carburants pendant les fêtes, le nouvel avis du groupe européen de coordination pour le gaz mi-janvier et l'indice FAO de décembre."
     },
     "epidemies": {
-      "date": "2026-12-23",
-      "texte": "En RDC, l'épidémie d'Ebola atteignait 13 566 cas confirmés et 6 800 décès au 18 décembre, et de nouvelles violences dans l'est perturbent la riposte, selon l'ONU. L'OMS maintient l'urgence de santé publique de portée internationale ; l'ECDC juge le risque très faible pour les habitants de l'Union. Pour les trois cas de MERS en Chine, aucun cas secondaire n'a été détecté et l'ECDC juge le risque faible pour l'Europe. En France, la grippe est en épidémie dans toute la métropole sauf la Corse. Le score ne change pas.",
-      "aSurveiller": "La sécurité des équipes de riposte contre Ebola en RDC, le prochain point de l'ECDC et le prochain bulletin de Santé publique France sur la grippe, la bronchiolite et le covid-19."
+      "date": "2026-12-24",
+      "texte": "Le Kenya a déclaré la fin de son épidémie d'Ebola, mais elle continue en RDC, avec plus de 13 500 cas et 6 800 décès au 18 décembre et une riposte perturbée par les violences dans l'est du pays. L'OMS maintient l'urgence de santé publique de portée internationale ; l'ECDC juge le risque très faible pour les habitants de l'Union. En France, la grippe est en épidémie dans tout l'Hexagone et commence à peser sur les hôpitaux, selon Santé publique France. Le score ne change pas.",
+      "aSurveiller": "La sécurité des équipes de riposte contre Ebola en RDC, le prochain point de l'ECDC et la pression de la grippe sur les hôpitaux pendant les fêtes."
     },
     "conflits-monde": {
-      "date": "2026-12-23",
-      "texte": "Les tensions montent encore autour de l'Iran : Washington prévient que les hostilités peuvent dégénérer rapidement, l'Iran vise des cibles américaines au Koweït et à Bahreïn, et les incidents se multiplient à Ormuz. Au Yémen, le HCR compte plus de 400 000 déplacés depuis août et craint le double d'ici mai. Au Soudan, les frappes de drones continuent au Darfour. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Une extension des affrontements entre l'Iran et les États-Unis dans le Golfe, la navigation à Ormuz, les déplacements au Yémen et les frappes de drones au Soudan."
+      "date": "2026-12-24",
+      "texte": "Les incidents continuent autour d'Ormuz : les Gardiens de la révolution affirment que trois pétroliers ont heurté des mines, sans confirmation, et l'armée américaine a immobilisé un cargo qui quittait un port iranien malgré le blocus. Donald Trump dit ne pas envisager d'action militaire imminente contre l'Iran. Au Soudan, plus de 378 000 personnes ont fui les combats dans le Nil Bleu depuis janvier, selon l'OIM ; au Yémen, le HCR compte plus de 400 000 déplacés depuis août. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "La navigation à Ormuz et le blocus des ports iraniens, une reprise des affrontements entre l'Iran et les États-Unis, et les déplacements au Soudan et au Yémen."
     },
     "nucleaire": {
-      "date": "2026-12-23",
-      "texte": "Kim Jong-un annonce de nouvelles mesures pour renforcer les forces nucléaires nord-coréennes et redit que ce statut est irréversible, après les tirs de missiles du 16 décembre ; les discussions avec Washington restent au point mort. En Iran, aucun inspecteur de l'AIEA n'est présent, selon le chef de l'agence atomique iranienne. La centrale de Zaporijia dépend toujours de lignes électriques fragiles. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "Les annonces nord-coréennes à l'issue de la réunion du parti, l'alimentation électrique de la centrale de Zaporijia, le retour des inspecteurs de l'AIEA en Iran et le réglage de l'horloge de l'Apocalypse, en janvier."
+      "date": "2026-12-24",
+      "texte": "Pas de fait nouveau majeur depuis la veille. La Corée du Nord dit avoir pris de nouvelles mesures pour renforcer ses forces nucléaires et juge ce statut irréversible ; les discussions avec Washington restent au point mort. En Iran, aucun inspecteur de l'AIEA n'est présent, selon le chef de l'agence atomique iranienne, et la centrale de Zaporijia dépend toujours de lignes électriques fragiles. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia pendant la trêve, le retour des inspecteurs de l'AIEA en Iran et le réglage de l'horloge de l'Apocalypse, en janvier."
     },
     "cyberattaques": {
-      "date": "2026-12-23",
-      "texte": "Au Portugal, le gouvernement active en mode alerte son cabinet de crise cyber après une série d'attaques, dont celle qui a perturbé la banque publique Caixa Geral de Depósitos ; le gouverneur de la Banque du Portugal conseille de garder un peu d'argent liquide chez soi. Au Luxembourg, une intrusion a suspendu les services en ligne du cadastre. En France, les données de la commission de la carte de presse auraient fuité. Pour un foyer, les risques concrets restent la panne d'un service et l'hameçonnage. Le score ne change pas.",
-      "aSurveiller": "Toute attaque contre une banque ou un service essentiel en France pendant les fêtes, les messages frauduleux qui exploitent les fuites récentes et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-24",
+      "texte": "Les attaques des derniers jours visent surtout des services du quotidien. Au Portugal, le gouvernement a activé son cabinet de crise cyber après l'attaque contre la banque publique Caixa Geral de Depósitos, et le gouverneur de la Banque du Portugal conseille de garder un peu d'argent liquide chez soi ; en Pologne, le groupe Orlen a été perturbé dans trois pays. En France, les fuites de données de clients d'E.Leclerc et de titulaires de la carte de presse exposent à l'hameçonnage. Pour un foyer, le risque concret reste la panne d'un service ou une fraude. Le score ne change pas.",
+      "aSurveiller": "Toute attaque contre une banque, un réseau d'énergie ou un service essentiel en France pendant les fêtes, les messages frauduleux qui exploitent les fuites récentes et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-23",
-      "texte": "Aucun nouvel attentat dans l'Union n'est apparu dans les recherches du jour. En France, deux jeunes de 17 et 18 ans restent mis en examen pour un projet d'attentats mis au jour en novembre ; ils nient, selon une source citée par l'AFP. Les marchés de Noël restent un point d'attention, après la fermeture de celui de Trèves fin novembre. Aucun changement du plan Vigipirate n'a été trouvé : il reste à « vigilance renforcée » depuis le 22 juin. Le score ne change pas.",
+      "date": "2026-12-24",
+      "texte": "Le ministre de l'Intérieur a demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ». Aucun nouvel attentat dans l'Union n'est apparu dans les recherches du jour. En France, deux jeunes restent mis en examen pour un projet d'attentats mis au jour en novembre. Le plan Vigipirate reste au stade « vigilance renforcée », sans changement trouvé depuis le 22 juin : le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, la sécurité des célébrations de Noël et du Nouvel An, et les suites judiciaires des projets d'attentats déjoués."
     }
   },
@@ -972,6 +972,20 @@
         "terrorisme": 40,
         "climat": 50,
         "energie": 57.75,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "global": 65.77,
+      "dimensions": {
+        "guerre-europe": 90,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.71,
         "epidemies": 25
       }
     }

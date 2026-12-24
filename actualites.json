@@ -1,6 +1,53 @@
 {
-  "maj": "2026-12-23T05:16:58Z",
+  "maj": "2026-12-24T05:14:45Z",
   "entrees": [
+    {
+      "date": "2026-12-23",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : vers un Noël calme dans l'Hexagone",
+      "resume": "Réveillon et jour de Noël calmes et surtout secs, de 8 à 14 °C au nord jusqu'à 23 °C en Roussillon. Bancs de brouillard possibles sur les routes la nuit de Noël, du Sud-Ouest au Centre-Ouest ; risque d'avalanche marqué dans les Pyrénées.",
+      "url": "https://meteofrance.com/actualites/meteo-vers-un-noel-calme-dans-lhexagone"
+    },
+    {
+      "date": "2026-12-23",
+      "theme": "meteo",
+      "portee": "Polynésie française",
+      "autorite": "Météo-France",
+      "titre": "Polynésie française : ZITA, dépression tropicale forte, menace le nord-ouest des Tuamotu",
+      "resume": "Passage à moins de 50 km de Mataiva mercredi après-midi : rafales de 110 à 140 km/h à Tikehau, Rangiroa et Makatea, 140 à 150 km/h à Mataiva, 200 à 300 mm de pluie en 24 heures et creux de 6 à 9 m.",
+      "url": "https://meteofrance.com/actualites/polynesie-francaise-zita-depression-tropicale-forte-menace-le-nord-ouest-des-tuamotu"
+    },
+    {
+      "date": "2026-12-23",
+      "theme": "penurie",
+      "portee": "France",
+      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "titre": "Tensions en clomipramine : évitez les initiations de traitement",
+      "resume": "Cet antidépresseur manque en 25 mg et connaît des difficultés passagères en 75 mg : l'ANSM demande de ne pas démarrer de nouveau traitement si possible, pour les patients déjà traités. Retour à la normale estimé mi-mars 2027 pour le 25 mg.",
+      "url": "https://ansm.sante.fr/actualites/tensions-en-clomipramine-evitez-les-initiations-de-traitement"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-23",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Le Canada convoque l'ambassadeur de Russie après une frappe sur Kyiv qui a endommagé un bâtiment diplomatique",
+      "resume": "Page en anglais, titre traduit. La première des trois trêves des fêtes devait commencer mercredi à 21 h 01 GMT, après des frappes russes qui ont tué au moins 19 personnes ; plus de 330 000 habitants de Kyiv sont privés de courant.",
+      "url": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-23",
+      "theme": "conflit",
+      "portee": "Moyen-Orient",
+      "autorite": "Euronews",
+      "titre": "Les Gardiens de la révolution affirment que trois pétroliers ont explosé après avoir heurté des mines à Ormuz",
+      "resume": "Page en anglais, titre traduit. Le CENTCOM et le centre britannique UKMTO n'ont pas commenté ; le CENTCOM dit avoir immobilisé en mer d'Oman un cargo parti de Bandar Abbas malgré ses avertissements, sans blessé dans l'équipage.",
+      "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-23",
@@ -484,26 +531,6 @@
       "url": "https://www.admin.ch/fr/newnsb/JbEtyzqGGR9Z"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-15",
-      "theme": "conflit",
-      "portee": "Ukraine et Russie",
-      "autorite": "Euronews",
-      "titre": "L'Ukraine et la Russie échangent 500 prisonniers de guerre de chaque camp, annonce Zelensky",
-      "resume": "C'est la première phase d'un échange de deux jours au Bélarus, les 15 et 16 décembre ; selon Donald Trump, il doit concerner 1 702 prisonniers de chaque côté. Trois trêves courtes restent prévues pendant les fêtes.",
-      "url": "https://fr.euronews.com/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-annonce-zelensky"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-15",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Ukraine : des frappes aériennes russes endommagent des maisons et une école à Zaporijia",
-      "resume": "Page en anglais, titre traduit. Les frappes ont blessé au moins neuf personnes, dont une adolescente de 13 ans, détruit en partie un établissement scolaire et endommagé 13 maisons, selon le service ukrainien des secours.",
-      "url": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
-    },
-    {
       "date": "2026-12-14",
       "theme": "preparation",
       "portee": "Norvège",
@@ -829,33 +856,6 @@
       "titre": "Grippe et covid-19 : se faire vacciner avant les fêtes de fin d'année",
       "resume": "L'ARS appelle les personnes à risque à se faire vacciner sans attendre, la protection mettant une dizaine de jours à s'installer ; mi-novembre, 31,1 % des personnes ciblées étaient vaccinées. La région est en phase pré-épidémique de grippe.",
       "url": "https://www.hauts-de-france.ars.sante.fr/grippe-et-covid-19-se-faire-vacciner-avant-les-fetes-de-fin-dannee-0"
-    },
-    {
-      "date": "2026-11-27",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
-      "titre": "Tamiflu 6 mg/ml, suspension buvable : réservez temporairement la prescription aux plus jeunes enfants",
-      "resume": "Retard de production chez Roche, stocks limités : l'ANSM demande de réserver si possible la suspension buvable aux enfants de moins de 1 an ou de moins de 10 kg ; pour les autres, gélules de 30, 45 ou 75 mg, à ouvrir si besoin.",
-      "url": "https://ansm.sante.fr/actualites/tamiflu-6-mg-ml-suspension-buvable-reservez-temporairement-la-prescription-aux-plus-jeunes-enfants"
-    },
-    {
-      "date": "2026-11-27",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "L'OMS publie des recommandations actualisées pour la riposte à Ebola et appelle à renforcer la sécurité et à accélérer la recherche",
-      "resume": "Page en anglais, titre traduit. Plus de 12 000 cas et 5 900 décès en RDC au 24 novembre ; l'urgence de portée internationale est maintenue ; les autres pays doivent repérer les voyageurs exposés sans entraver inutilement les vols.",
-      "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
-    },
-    {
-      "date": "2026-11-27",
-      "theme": "preparation",
-      "portee": "Union européenne",
-      "autorite": "Conseil de l'UE, Commission européenne et Service européen pour l'action extérieure",
-      "titre": "EU Integrated Resolve 2026 : l'Union achève avec succès un vaste exercice de réponse aux crises",
-      "resume": "Page en anglais, titre traduit. Mené du 19 octobre au 20 novembre, l'exercice a testé la réponse de l'Union à des menaces hybrides et à des imprévus touchant plusieurs pays, dont la coordination consulaire et le travail avec l'OTAN.",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise-2026-11-27_en"
     }
   ]
 }
