@@ -1,6 +1,81 @@
 {
-  "maj": "2026-12-24T05:14:45Z",
+  "maj": "2026-12-25T05:23:42Z",
   "entrees": [
+    {
+      "date": "2026-12-24",
+      "theme": "meteo",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo : un Noël calme dans l'Hexagone",
+      "resume": "Temps calme et sec jusqu'à samedi, brouillards possibles sur les routes la nuit de Noël, jusqu'à 23 °C en Roussillon. Retour de la pluie samedi soir, puis de la neige en montagne et d'un air plus froid dimanche 27 décembre.",
+      "url": "https://meteofrance.com/actualites/meteo-un-noel-calme-dans-lhexagone"
+    },
+    {
+      "date": "2026-12-24",
+      "theme": "infrastructures",
+      "portee": "France",
+      "autorite": "Ministère de l'Intérieur",
+      "titre": "Découverte de connexions suspectes malveillantes à destination du système d'information de gestion des téléphones mobiles professionnels (HESPERIS)",
+      "resume": "Alerté par l'ANSSI, le ministère coupe le système qui gère les téléphones professionnels de ses agents et donne accès aux messageries ; enquête ouverte, CNIL informée. Les moyens opérationnels de police et gendarmerie ne sont pas touchés.",
+      "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+    },
+    {
+      "date": "2026-12-24",
+      "theme": "sante",
+      "portee": "Monde",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Déclaration du groupe consultatif technique de l'OMS sur l'évolution des virus (TAG-VE) au sujet du coronavirus du MERS",
+      "resume": "Page en anglais, titre traduit. Après les trois cas confirmés à Urumqi, en Chine, l'OMS demande de partager vite les génomes du virus et de renforcer la surveillance des infections respiratoires graves et des chameaux d'Asie centrale.",
+      "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-24",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "L'Ukraine et ses alliés demandent à la Russie de prolonger la trêve de Noël jusqu'en janvier",
+      "resume": "Page en anglais, titre traduit. Kyiv ne relève ni missile, ni bombe aérienne, ni attaque massive de drones au premier jour de la trêve ; chaque camp accuse l'autre de centaines de violations sur le front. Moscou s'en tient aux trois trêves.",
+      "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-24",
+      "theme": "penurie",
+      "portee": "Moyen-Orient",
+      "autorite": "Connaissance des Énergies (dépêche AFP)",
+      "titre": "Le pétrole se stabilise après les propos de Trump sur l'Iran",
+      "resume": "Selon l'agence britannique UKMTO, trois navires ont été attaqués jeudi dans le golfe d'Oman et un quatrième dans le détroit d'Ormuz. Le Brent reste presque stable, à 90,80 $ le baril, dans un marché calme avant Noël.",
+      "url": "https://www.connaissancedesenergies.org/afp/le-petrole-reste-quasiment-stable-dans-un-marche-calme-avant-noel-261224"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-24",
+      "theme": "meteo",
+      "portee": "Polynésie française",
+      "autorite": "Ouest-France",
+      "titre": "En Polynésie, alerte cyclonique levée face à la dépression Zita, mais la prudence est maintenue",
+      "resume": "Le haut-commissaire lève les alertes cycloniques sur les Tuamotu et les îles du Vent : les habitants de Mataiva, Rangiroa et Makatea peuvent sortir des abris. À Tikehau, les conditions restent très mauvaises.",
+      "url": "https://www.ouest-france.fr/polynesie/en-polynesie-alerte-cyclonique-levee-face-a-la-depression-zita-mais-la-prudence-est-maintenue-d58fc370-ffd7-11f1-941a-fad2d65d6924"
+    },
+    {
+      "date": "2026-12-23",
+      "theme": "sante",
+      "portee": "Monde",
+      "autorite": "Organisation mondiale de la santé (OMS)",
+      "titre": "Mise à jour sur la composition des vaccins contre la covid-19",
+      "resume": "Page en anglais, titre traduit. L'OMS garde l'antigène LP.8.1. Le variant PJ.2.1, sous surveillance, progresse en Europe ; les vaccins protègent toujours des formes graves, et les plus fragiles ne doivent pas attendre un vaccin mis à jour.",
+      "url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition"
+    },
+    {
+      "date": "2026-12-23",
+      "theme": "sante",
+      "portee": "France",
+      "autorite": "Santé publique France",
+      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 23 décembre 2026.",
+      "resume": "Toutes les régions de l'Hexagone sont en épidémie de grippe, et plus de soins sont attendus dans les deux semaines. Les personnes à risque doivent se vacciner sans attendre ; masque dès les premiers symptômes dans les lieux fréquentés.",
+      "url": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261223.pdf"
+    },
     {
       "date": "2026-12-23",
       "theme": "meteo",
@@ -483,36 +558,6 @@
       "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-16",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Au moins sept morts dans des frappes russes sur Kyiv, malgré le début d'un échange de prisonniers sur deux jours",
-      "resume": "Page en anglais, titre traduit. Des missiles font au moins sept morts et douze blessés à Kyiv le 15 décembre, de nuit ; le chauffage est coupé dans deux quartiers. Les autorités signalent trois autres morts dans le pays.",
-      "url": "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-16",
-      "theme": "conflit",
-      "portee": "Ukraine et Russie",
-      "autorite": "Euronews",
-      "titre": "L'échange de prisonniers entre l'Ukraine et la Russie s'achève au Bélarus, sous la supervision d'émissaires américains",
-      "resume": "Page en anglais, titre traduit. Chaque camp libère 502 prisonniers le 16 décembre, après 500 la veille. Selon l'ambassadeur de Russie au Bélarus, jusqu'à 700 autres de chaque côté pourraient être échangés d'ici la fin de l'année.",
-      "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-16",
-      "theme": "penurie",
-      "portee": "Golfe",
-      "autorite": "Euronews",
-      "titre": "Le Qatar semble relancer presque toutes ses unités de gaz liquéfié intactes, alors qu'un autre navire est touché à Ormuz",
-      "resume": "Page en anglais, titre traduit. Un méthanier de la compagnie qatarienne Nakilat est endommagé dans le détroit le 14 décembre, sans blessé. Au moins 11 des 12 unités utilisables de Ras Laffan seraient actives, selon une analyse de Bloomberg.",
-      "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
-    },
-    {
       "date": "2026-12-15",
       "theme": "penurie",
       "portee": "Union européenne",
@@ -810,52 +855,6 @@
       "titre": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
       "resume": "Bilan provisoire : température moyenne estimée à 15,0 °C, soit +2,0 °C par rapport à la normale 1991-2020, record depuis 1900 ; sécheresse des sols record le 27 septembre et plus de 100 700 ha brûlés selon l'ONF.",
       "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
-      "titre": "Furosémide 20 mg et 40 mg : nouveau point de situation",
-      "resume": "Viatris annonce un retour à la normale fin juin 2027 : le 40 mg devrait s'améliorer en décembre et janvier, le 20 mg rester en tension au premier trimestre 2027 ; délivrance à l'unité dans la limite d'un mois de traitement.",
-      "url": "https://ansm.sante.fr/actualites/furosemide-20-mg-et-40-mg-nouveau-point-de-situation"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 2 décembre 2026.",
-      "resume": "Du 23 au 29 novembre : grippe en épidémie en Île-de-France et dans les Hauts-de-France, 8 régions en pré-épidémie ; bronchiolite en épidémie en Île-de-France et en Normandie ; covid-19 en légère hausse, surtout après 65 ans.",
-      "url": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261202.pdf"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "penurie",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne",
-      "titre": "Préparer le système énergétique européen pour l'avenir",
-      "resume": "Page en anglais, titre traduit. La Commission propose de réviser la sécurité d'approvisionnement : plans nationaux de préparation aux risques pour le gaz et l'électricité, stocks d'urgence de carburants alignés sur les carburants clés.",
-      "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Ministère de la Ville et du Logement",
-      "titre": "Vagues de froid : le gouvernement anticipe pour mettre à l’abri les plus vulnérables",
-      "resume": "Le ministre demande aux préfets d'activer sans délai la protection des personnes sans domicile, dès la vigilance verte si la situation locale le justifie : maraudes renforcées, places temporaires, renfort des écoutants du 115.",
-      "url": "https://www.ecologie.gouv.fr/presse/vagues-froid-gouvernement-anticipe-mettre-labri-plus-vulnerables",
-      "guide": "vague-de-froid"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "sante",
-      "portee": "Hauts-de-France",
-      "autorite": "Agence régionale de santé (ARS) Hauts-de-France",
-      "titre": "Grippe et covid-19 : se faire vacciner avant les fêtes de fin d'année",
-      "resume": "L'ARS appelle les personnes à risque à se faire vacciner sans attendre, la protection mettant une dizaine de jours à s'installer ; mi-novembre, 31,1 % des personnes ciblées étaient vaccinées. La région est en phase pré-épidémique de grippe.",
-      "url": "https://www.hauts-de-france.ars.sante.fr/grippe-et-covid-19-se-faire-vacciner-avant-les-fetes-de-fin-dannee-0"
     }
   ]
 }
