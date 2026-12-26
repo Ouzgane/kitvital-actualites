@@ -1,6 +1,46 @@
 {
-  "maj": "2026-12-25T05:23:42Z",
+  "maj": "2026-12-26T05:10:56Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-25",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "CBS News (avec l'AFP)",
+      "titre": "La Russie attaque Kyiv avec des missiles après la fin du cessez-le-feu de Noël, selon le maire",
+      "resume": "Page en anglais, titre traduit. Une heure environ après la fin de la trêve de 48 heures, le maire de Kyiv annonce une attaque de missiles balistiques, au bilan inconnu. Le Kremlin dit n'avoir reçu aucune offre concrète de prolongation.",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-25",
+      "theme": "conflit",
+      "portee": "Finlande",
+      "autorite": "Euronews",
+      "titre": "La Finlande affirme que l'objet abattu était probablement un missile russe",
+      "resume": "Page en anglais, titre traduit. Abattu le 23 décembre près de Pihtipudas, l'objet est « très probablement » un missile de croisière russe Kh-101 chargé d'explosifs, selon le président Stubb, qui n'y voit pas d'acte délibéré contre son pays.",
+      "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-25",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Une attaque russe fait 2 morts, Moscou et Kyiv s'accusent de violer la trêve de Noël",
+      "resume": "Page en anglais, titre traduit. La police ukrainienne compte 2 morts et 6 blessés dans la région de Donetsk pendant la trêve ; Moscou dit avoir relevé 3 210 violations ukrainiennes en 24 heures, chiffre que la rédaction n'a pas pu vérifier.",
+      "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-25",
+      "theme": "infrastructures",
+      "portee": "France",
+      "autorite": "Euronews",
+      "titre": "Le ministère de l'Intérieur français touché par de nouvelles cyberattaques",
+      "resume": "Le paiement en ligne des amendes est suspendu depuis le 24 décembre ; un pirate dit avoir volé 2,7 millions de contraventions. Le ministère évoque des investigations techniques chez un prestataire externe, sans intrusion directe.",
+      "url": "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques"
+    },
     {
       "date": "2026-12-24",
       "theme": "meteo",
@@ -482,36 +522,6 @@
       "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-17-december-2026-week-51"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-17",
-      "theme": "conflit",
-      "portee": "Ukraine et Russie",
-      "autorite": "Euronews",
-      "titre": "La Russie frappe Zaporijia et Kharkiv, l'Ukraine vise Riazan avec des drones",
-      "resume": "Page en anglais, titre traduit. Les autorités régionales comptent quatre morts et 34 blessés à Zaporijia en 24 heures, quatre morts et 36 blessés à Kharkiv. En Russie, le gouverneur de Riazan signale cinq blessés.",
-      "url": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-17",
-      "theme": "penurie",
-      "portee": "Golfe et golfe d'Aden",
-      "autorite": "Euronews",
-      "titre": "Le pétrole monte pour le deuxième jour, les attaques de pétroliers faisant craindre pour l'approvisionnement",
-      "resume": "Page en anglais, titre traduit. Au moins quatre pétroliers auraient été visés le 16 décembre, dont deux près de Bassorah, en Irak. Le Brent gagne 1,9 % le 17 au matin, à 87,79 $ le baril, après un plus bas de quatre mois.",
-      "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-17",
-      "theme": "conflit",
-      "portee": "Golfe d'Aden",
-      "autorite": "ABC News (dépêche AP)",
-      "titre": "Un pétrolier lié à l'Arabie saoudite coule au large de Djibouti, sept personnes portées disparues",
-      "resume": "Page en anglais, titre traduit. L'agence maritime britannique UKMTO parle d'un projectile non identifié ; Djibouti dit que la cause de l'incendie est inconnue. Sur 26 personnes à bord, 19 sont secourues.",
-      "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939"
-    },
-    {
       "date": "2026-12-16",
       "theme": "conflit",
       "portee": "Union européenne",
@@ -528,16 +538,6 @@
       "titre": "Allocution d'ouverture du directeur général de l'OMS au point de presse de l'ACANU, 16 décembre 2026",
       "resume": "Page en anglais, titre traduit. En RDC, la transmission d'Ebola est interrompue dans quatre provinces sans violences et se poursuit dans quatre autres ; l'OMS demande des trêves d'au moins six mois pour protéger les soins.",
       "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-16",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Haut-Commissariat des Nations unies aux droits de l'homme (HCDH)",
-      "titre": "Protection des civils dans le conflit armé, point de novembre 2026",
-      "resume": "Page en anglais, titre traduit. Au moins 337 civils tués et 1 372 blessés en Ukraine en novembre. De janvier à novembre, 3 305 civils tués et 18 654 blessés : 61 % de victimes de plus qu'à la même période de 2025.",
-      "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026"
     },
     {
       "date": "2026-12-16",

@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-25T05:23:36Z",
-  "releve": "2026-12-25",
+  "maj": "2026-12-26T05:12:41Z",
+  "releve": "2026-12-26",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -31,25 +31,33 @@
   },
   "contexte": {
     "energie": "Guerre en Iran et détroit d'Ormuz bloqué : baril autour de 96 $ en moyenne depuis janvier, stocks de gaz au plus bas depuis plus de dix ans.",
-    "guerre-europe": "Pas de cessez-le-feu durable : une première trêve des fêtes du 23 au 25 décembre, deux autres prévues jusqu'au 8 janvier. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU, plus que sur toute l'année 2025.",
+    "guerre-europe": "Pas de cessez-le-feu durable : trois trêves de 48 heures pour les fêtes, la première du 23 au 25 décembre. Le 23, la Finlande abat un probable missile russe. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU.",
     "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne. Novembre est le premier mois au-dessus de +2 °C selon Copernicus. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat."
   },
   "actus": {
     "guerre-europe": [
       {
-        "date": "2026-12-24",
-        "texte": "Au premier jour de la trêve de Noël, Kyiv ne relève ni missile, ni bombe aérienne, ni attaque massive de drones ; chaque camp accuse l'autre de centaines de violations sur le front. L'Ukraine et ses alliés européens demandent un cessez-le-feu continu jusqu'au 8 janvier ; le Kremlin s'en tient aux trois trêves.",
+        "date": "2026-12-26",
+        "texte": "Environ une heure après la fin de la trêve de Noël, le maire de Kyiv, Vitali Klitschko, annonce que la capitale est visée par une attaque de missiles balistiques et appelle à rester dans les abris. L'ampleur des dégâts et le bilan restent inconnus.",
         "source": {
-          "titre": "L'Ukraine et ses alliés demandent à la Russie de prolonger la trêve de Noël jusqu'en janvier (Euronews, 24 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+          "titre": "La Russie attaque Kyiv avec des missiles après la fin du cessez-le-feu de Noël, selon le maire (CBS News, avec l'AFP, 25 décembre 2026)",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
         }
       },
       {
-        "date": "2026-12-24",
-        "texte": "Le ministère russe de la Défense accuse l'Ukraine de 346 violations ; Kyiv signale des tirs d'artillerie et de drones de courte portée, et Kramatorsk une attaque contre des infrastructures qui a coupé le courant. Ces affirmations n'ont pas pu être vérifiées de façon indépendante.",
+        "date": "2026-12-25",
+        "texte": "Le président finlandais Alexander Stubb juge « très probable » que l'objet abattu le 23 décembre par un chasseur finlandais, à une vingtaine de kilomètres de Pihtipudas, soit un missile de croisière russe Kh-101 chargé d'explosifs. Il dit n'avoir aucune raison de croire à un acte délibéré contre la Finlande.",
         "source": {
-          "titre": "L'Ukraine et la Russie s'accusent de violer la trêve de Noël négociée par les États-Unis (CBS News, d'après AP, 24 décembre 2026)",
-          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+          "titre": "La Finlande affirme que l'objet abattu était probablement un missile russe (Euronews, 25 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+        }
+      },
+      {
+        "date": "2026-12-25",
+        "texte": "Pendant la trêve, la police ukrainienne compte 2 morts et 6 blessés dans la région de Donetsk ; Moscou affirme avoir relevé 3 210 violations ukrainiennes en 24 heures. Le Royaume-Uni, la France, l'Allemagne, l'Italie, la Pologne et les institutions de l'Union soutiennent un cessez-le-feu entre les deux Noëls.",
+        "source": {
+          "titre": "Une attaque russe fait 2 morts, Moscou et Kyiv s'accusent de violer la trêve de Noël (Euronews, 25 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
         }
       },
       {
@@ -58,14 +66,6 @@
         "source": {
           "titre": "Le Canada convoque l'ambassadeur de Russie après une frappe sur un bâtiment diplomatique à Kyiv (Euronews, 23 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
-        }
-      },
-      {
-        "date": "2026-12-22",
-        "texte": "Le bilan des explosions du 12 décembre à l'usine Prva Iskra de Barič, en Serbie, passe à 20 morts, selon le ministre de l'Intérieur ; plus de 1 700 personnes ont été blessées. La cause n'est pas annoncée. Une équipe d'Eurojust aide l'enquête serbe ; Moscou rejette toute implication.",
-        "source": {
-          "titre": "Le bilan des explosions de l'usine d'explosifs serbe monte à 20 morts, selon le ministre de l'Intérieur (Euronews, 22 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says"
         }
       },
       {
@@ -129,10 +129,10 @@
         }
       },
       {
-        "date": "2026-12-23",
-        "texte": "Au relevé du 23 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement et 3 % manquent d'au moins un carburant. Les parts les plus élevées sont relevées dans le Grand Est (5 %), en Île-de-France, en Centre-Val de Loire et dans les Pays de la Loire (4 %).",
+        "date": "2026-12-24",
+        "texte": "Au relevé du 24 décembre à 9 h, 97 % des stations-service de France n'ont aucune difficulté d'approvisionnement et 3 % manquent d'au moins un carburant. L'Île-de-France est la région la plus touchée (4 %) ; la Corse (0 %) et la Provence-Alpes-Côte d'Azur (1 %) le sont le moins.",
         "source": {
-          "titre": "Disponibilité des carburants dans les stations-service, relevé du 23 décembre 2026 (prix-carburants.gouv.fr)",
+          "titre": "Disponibilité des carburants dans les stations-service, relevé du 24 décembre 2026 (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
         }
       },
@@ -213,19 +213,19 @@
         }
       },
       {
+        "date": "2026-12-24",
+        "texte": "L'Iran affirme que quatre pétroliers de plus ont pris feu après avoir heurté des mines dans l'est du détroit d'Ormuz, et compte 11 navires touchés en deux jours. En Irak, une attaque de drones vise trois pétroliers au sud du terminal de Bassorah ; selon Bagdad, le pays n'a pas pu exporter de pétrole ce jour-là.",
+        "source": {
+          "titre": "L'Iran affirme que quatre pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz (Euronews, 24 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+        }
+      },
+      {
         "date": "2026-12-23",
         "texte": "Selon l'ONU, plus de 39 000 personnes ont fui les violences des gangs à Carrefour, près de Port-au-Prince, depuis fin novembre ; Haïti compte plus de 1,5 million de déplacés. En Afghanistan, une frappe aérienne dans la province de Paktika a tué au moins 8 civils et en a blessé 19, selon la mission de l'ONU.",
         "source": {
           "titre": "Brèves : attaques meurtrières en Ukraine, frappe aérienne en Afghanistan, appel pour Haïti (ONU Info, 23 décembre 2026)",
           "url": "https://news.un.org/en/story/2026/12/1169066"
-        }
-      },
-      {
-        "date": "2026-12-23",
-        "texte": "Les Gardiens de la révolution affirment que trois pétroliers ont explosé à Ormuz après avoir heurté des mines ; ni le commandement américain ni l'UKMTO n'ont commenté. Le CENTCOM dit avoir immobilisé un cargo qui quittait Bandar Abbas malgré ses avertissements ; Donald Trump n'envisage pas d'action militaire imminente.",
-        "source": {
-          "titre": "Les Gardiens de la révolution affirment que trois pétroliers ont explosé après avoir heurté des mines à Ormuz (Euronews, 23 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
         }
       },
       {
@@ -289,6 +289,14 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-25",
+        "texte": "Le paiement en ligne des amendes est impossible depuis le 24 décembre : le site est suspendu après des soupçons de cyberattaque chez le prestataire de télépaiement de l'ANTAI. Un pirate dit avoir volé 2,7 millions de contraventions ; le ministère évoque des « investigations techniques », sans intrusion directe.",
+        "source": {
+          "titre": "Le ministère de l'Intérieur français touché par de nouvelles cyberattaques (Euronews, 25 décembre 2026)",
+          "url": "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques"
+        }
+      },
+      {
         "date": "2026-12-24",
         "texte": "Alerté par l'ANSSI de connexions malveillantes, le ministère de l'Intérieur coupe le système HESPERIS, qui gère les téléphones professionnels de ses agents administratifs et donne accès aux messageries. Enquête ouverte, CNIL informée ; les moyens opérationnels de police et de gendarmerie ne sont pas touchés.",
         "source": {
@@ -310,14 +318,6 @@
         "source": {
           "titre": "La CGD rétablit ses services, le gouverneur de la Banque du Portugal conseille de garder de l'argent liquide chez soi (Euronews en portugais, 22 décembre 2026)",
           "url": "https://pt.euronews.com/2026/12/22/cgd-repoe-servicos-gradualmente-e-governador-do-bdp-aconselha-a-ter-dinheiro-em-casa"
-        }
-      },
-      {
-        "date": "2026-12-19",
-        "texte": "E.Leclerc informe ses clients d'une cyberattaque survenue le 18 décembre. Noms, dates de naissance, adresses, téléphones, e-mails et numéros de carte de fidélité sont concernés ; pas les données bancaires ni les mots de passe, selon l'enseigne, qui n'a pas donné le nombre de clients touchés.",
-        "source": {
-          "titre": "E.Leclerc victime d'une cyberattaque touchant les données des clients détenteurs d'une carte de fidélité (Ouest-France, 19 décembre 2026)",
-          "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b"
         }
       },
       {
@@ -374,43 +374,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-25",
-      "texte": "La première trêve des fêtes, entrée en vigueur le 23 décembre au soir, tient globalement : Kyiv ne relève plus de frappe de missiles ni d'attaque massive de drones, mais chaque camp accuse l'autre de centaines de violations sur le front. L'Ukraine et ses alliés européens demandent un cessez-le-feu continu jusqu'au 8 janvier ; Moscou s'en tient aux trois trêves prévues. Une trêve de 48 heures n'est pas un cessez-le-feu durable : le palier « guerre ouverte » reste le plus haut et le score ne change pas.",
-      "aSurveiller": "La reprise ou non des frappes à la fin de la première trêve, le 25 décembre au soir, puis le respect des trêves du Nouvel An et du Noël orthodoxe."
+      "date": "2026-12-26",
+      "texte": "La première trêve des fêtes a pris fin le 25 décembre au soir ; une heure plus tard environ, le maire de Kyiv annonçait une attaque de missiles balistiques sur la capitale. Pendant ces 48 heures, Moscou a affirmé avoir relevé des milliers de violations ukrainiennes, Kyiv a dénoncé des tirs de drones et d'artillerie, et le Kremlin n'a pas accepté de prolonger la trêve. En Finlande, l'objet abattu le 23 décembre est très probablement un missile de croisière russe, selon le président Stubb, qui n'y voit pas d'acte délibéré. Le palier « guerre ouverte » reste le plus haut : le score ne change pas.",
+      "aSurveiller": "Le bilan de l'attaque sur Kyiv, la tenue de la trêve prévue pour le Nouvel An et les conclusions de l'enquête finlandaise sur le missile."
     },
     "climat": {
-      "date": "2026-12-25",
-      "texte": "En Polynésie française, le haut-commissaire a levé le 24 décembre les alertes cycloniques sur les Tuamotu et les îles du Vent après le passage de la dépression Zita ; à Tikehau, les conditions restaient très mauvaises. En métropole, Noël est calme et très doux, environ 4 °C au-dessus de la normale selon Météo-France, avant le retour de la pluie samedi soir, puis de la neige en montagne et d'un air plus froid dimanche 27 décembre. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
-      "aSurveiller": "Le bilan du passage de Zita en Polynésie, le manteau neigeux encore fragile en montagne, le rafraîchissement du 27 décembre et le bilan annuel 2026 de Copernicus, attendu en janvier."
+      "date": "2026-12-26",
+      "texte": "En métropole, après un Noël calme et très doux, environ 4 °C au-dessus de la normale selon Météo-France, une perturbation arrive ce samedi soir ; dimanche 27 décembre, la neige revient en montagne et l'air se rafraîchit, surtout au nord. En Polynésie française, les alertes cycloniques ont été levées le 24 décembre après le passage de la dépression Zita. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Les vigilances de Météo-France pendant le rafraîchissement de fin d'année, le manteau neigeux encore fragile en montagne et le bilan annuel 2026 de Copernicus, attendu en janvier."
     },
     "energie": {
-      "date": "2026-12-25",
-      "texte": "Le pétrole est resté presque stable le 24 décembre, le Brent autour de 90,80 $ le baril, Donald Trump écartant des frappes immédiates contre l'Iran ; l'agence britannique UKMTO signale pourtant encore quatre navires attaqués dans le golfe d'Oman et à Ormuz. En France, 97 % des stations-service n'avaient aucune difficulté d'approvisionnement au relevé du 23 décembre. La série de référence n'ayant pas de cours plus récent que celui du 22 décembre, la moyenne du Brent depuis janvier reste à 96,1 $ ; le score ne change pas.",
-      "aSurveiller": "Les attaques contre les navires du Golfe, la disponibilité des carburants pendant les fêtes, le nouvel avis du groupe européen de coordination pour le gaz mi-janvier et l'indice FAO de décembre."
+      "date": "2026-12-26",
+      "texte": "Le pétrole est resté presque stable avant Noël, le Brent autour de 90,80 $ le baril le 24 décembre, contre 93,90 $ le 22. Les attaques de navires continuent pourtant dans le golfe d'Oman et à Ormuz, et l'Irak n'a pas pu exporter de pétrole pendant une journée après une attaque de drones. En France, 97 % des stations-service étaient normalement approvisionnées au relevé du 24 décembre. La série de référence n'ayant pas de cours plus récent que celui du 22 décembre, la moyenne du Brent depuis janvier reste à 96,1 $ ; le score ne change pas.",
+      "aSurveiller": "Les attaques contre les navires du Golfe, les exportations de pétrole irakien, les carburants pendant les fêtes, l'avis du groupe européen de coordination pour le gaz mi-janvier et l'indice FAO de décembre."
     },
     "epidemies": {
-      "date": "2026-12-25",
-      "texte": "La grippe est en épidémie dans toutes les régions de l'Hexagone et Santé publique France attend une hausse des soins dans les deux semaines. L'OMS signale la progression en Europe du variant PJ.2.1 du covid, contre lequel les vaccins actuels protègent toujours des formes graves, et appelle à mieux surveiller le MERS après les cas de Chine. En RDC, Ebola continue malgré la fin de l'épidémie au Kenya : l'urgence de santé publique de portée internationale est maintenue et le score ne change pas.",
-      "aSurveiller": "La pression de la grippe sur les hôpitaux pendant les fêtes, l'évolution du variant PJ.2.1, la sécurité des équipes de riposte contre Ebola en RDC et le prochain point de l'ECDC."
+      "date": "2026-12-26",
+      "texte": "Aucune nouvelle publication de l'OMS, de l'ECDC ou de Santé publique France n'est apparue depuis le 24 décembre dans les recherches du jour. La grippe est en épidémie dans toutes les régions de l'Hexagone et Santé publique France attendait, le 23 décembre, une hausse des soins dans les deux semaines. L'OMS suit le variant PJ.2.1 du covid et les cas de MERS en Chine ; en RDC, l'urgence de santé publique de portée internationale contre Ebola est maintenue. Le score ne change pas.",
+      "aSurveiller": "La pression de la grippe sur les hôpitaux pendant les fêtes, le prochain bulletin hebdomadaire de Santé publique France, l'évolution du variant PJ.2.1 et la riposte contre Ebola en RDC."
     },
     "conflits-monde": {
-      "date": "2026-12-25",
-      "texte": "Les attaques contre les navires continuent dans la région d'Ormuz : selon l'agence britannique UKMTO, quatre navires ont été visés le 24 décembre dans le golfe d'Oman et le détroit, alors que Donald Trump écarte des frappes immédiates contre l'Iran. Ailleurs, l'ONU signale plus de 39 000 personnes chassées par les gangs à Carrefour, en Haïti, et des déplacements massifs au Soudan et au Yémen. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "La navigation à Ormuz et dans le golfe d'Oman, une reprise des affrontements entre l'Iran et les États-Unis, et les déplacements au Soudan, au Yémen et en Haïti."
+      "date": "2026-12-26",
+      "texte": "Les attaques contre les navires continuent autour d'Ormuz : l'agence britannique UKMTO a signalé quatre navires visés le 24 décembre, et l'Iran affirme que 11 navires ont été touchés en deux jours, dont des pétroliers qui auraient heurté des mines. En Irak, une attaque de drones a empêché les exportations de pétrole pendant une journée. Ailleurs, l'ONU signale des déplacements massifs en Haïti, au Soudan et au Yémen. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "La navigation à Ormuz et dans le golfe d'Oman, les exportations de pétrole irakien, une reprise des affrontements entre l'Iran et les États-Unis, et les déplacements au Soudan, au Yémen et en Haïti."
     },
     "nucleaire": {
-      "date": "2026-12-25",
-      "texte": "Pas de fait nouveau majeur depuis le 22 décembre. La Corée du Nord dit renforcer encore ses forces nucléaires, aucun inspecteur de l'AIEA n'est présent en Iran selon l'agence atomique iranienne, et la centrale de Zaporijia dépend toujours de lignes électriques fragiles. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia pendant les trêves, le retour des inspecteurs de l'AIEA en Iran et le réglage de l'horloge de l'Apocalypse, en janvier."
+      "date": "2026-12-26",
+      "texte": "Pas de fait nouveau majeur depuis le 22 décembre dans les recherches du jour. La Corée du Nord dit renforcer encore ses forces nucléaires, aucun inspecteur de l'AIEA n'est présent en Iran selon l'agence atomique iranienne, et la centrale de Zaporijia dépend toujours de lignes électriques fragiles, alors que les frappes ont repris sur Kyiv à la fin de la trêve. Aucun traité ne limite plus les arsenaux russe et américain et l'horloge reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia après la fin de la trêve, le retour des inspecteurs de l'AIEA en Iran et le réglage de l'horloge de l'Apocalypse, en janvier."
     },
     "cyberattaques": {
-      "date": "2026-12-25",
-      "texte": "En France, le ministère de l'Intérieur a coupé le 24 décembre le système qui gère les téléphones professionnels de ses agents, après des connexions malveillantes repérées par l'ANSSI ; les moyens opérationnels de police et de gendarmerie ne sont pas touchés. Au Portugal, le cabinet de crise cyber reste en alerte après l'attaque contre la banque publique Caixa Geral de Depósitos. Pour un foyer, le risque concret reste la panne d'un service ou une fraude qui exploite les fuites de données récentes. Le score ne change pas.",
-      "aSurveiller": "Les suites de l'enquête sur le système HESPERIS, toute attaque contre une banque, un réseau d'énergie ou un service essentiel pendant les fêtes, et le Panorama 2026 de l'ANSSI, attendu début 2027."
+      "date": "2026-12-26",
+      "texte": "Le ministère de l'Intérieur gère deux incidents pendant les fêtes : la coupure, le 24 décembre, du système qui gère les téléphones professionnels de ses agents, après des connexions malveillantes repérées par l'ANSSI, puis la suspension du paiement en ligne des amendes, un pirate affirmant avoir volé 2,7 millions de contraventions chez un prestataire. Au Portugal, le cabinet de crise cyber reste en alerte. Pour un foyer, le risque concret est la panne d'un service ou une fraude qui exploite des données volées. Le score ne change pas.",
+      "aSurveiller": "La confirmation ou non des données volées chez le prestataire de l'ANTAI, la reprise du paiement en ligne des amendes et le Panorama 2026 de l'ANSSI, attendu début 2027."
     },
     "terrorisme": {
-      "date": "2026-12-25",
-      "texte": "Aucun nouvel attentat dans l'Union n'est apparu dans les recherches du jour. Le ministre de l'Intérieur a demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ». Le plan Vigipirate reste au stade « vigilance renforcée », sans changement trouvé depuis le 22 juin : le score ne change pas.",
+      "date": "2026-12-26",
+      "texte": "Aucun attentat dans l'Union pendant Noël n'est apparu dans les recherches du jour. Le ministre de l'Intérieur avait demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ». Le plan Vigipirate reste au stade « vigilance renforcée », la posture en vigueur depuis le 22 juin selon le SGDSN : le score ne change pas.",
       "aSurveiller": "Un changement de stade du plan Vigipirate, la sécurité des rassemblements du Nouvel An et les suites judiciaires des projets d'attentats déjoués."
     }
   },
@@ -991,6 +991,20 @@
     },
     {
       "date": "2026-12-25",
+      "global": 65.77,
+      "dimensions": {
+        "guerre-europe": 90,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.71,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-26",
       "global": 65.77,
       "dimensions": {
         "guerre-europe": 90,
