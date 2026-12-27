@@ -1,6 +1,36 @@
 {
-  "maj": "2026-12-26T05:10:56Z",
+  "maj": "2026-12-27T05:24:03Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-26",
+      "theme": "conflit",
+      "portee": "Finlande",
+      "autorite": "ABC News (dépêche AP)",
+      "titre": "La Russie frappe Kyiv après la fin de la trêve ; la Finlande enquête sur une violation présumée de son espace aérien par un avion russe",
+      "resume": "Page en anglais, titre traduit. Selon le ministre finlandais de la Défense, un avion militaire russe a pu violer l'espace aérien du pays le 25 décembre au soir, au large de Porvoo, dans le golfe de Finlande ; une enquête est ouverte.",
+      "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-26",
+      "theme": "conflit",
+      "portee": "Ukraine",
+      "autorite": "ABC News",
+      "titre": "Les frappes russes font au moins 2 morts et 20 blessés en Ukraine après la fin du cessez-le-feu de Noël",
+      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, 1 mort et 14 blessés à Kyiv, où l'électricité et l'eau sont coupées dans plusieurs quartiers, 1 mort et 5 blessés à Zaporijia. Deux autres trêves de 48 heures sont prévues.",
+      "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-26",
+      "theme": "meteo",
+      "portee": "Allemagne et Autriche",
+      "autorite": "Euronews",
+      "titre": "Un avis de risque d'avalanche entraîne des fermetures de routes et isole des localités alpines",
+      "resume": "Page en anglais, titre traduit. Le service bavarois d'alerte déclare un risque d'avalanche de niveau 4 sur 5 au-dessus de 1 600 m ; 50 à 80 cm de neige fraîche sont attendus, plus d'un mètre par endroits. Routes fermées en Autriche.",
+      "url": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-25",
@@ -40,6 +70,15 @@
       "titre": "Le ministère de l'Intérieur français touché par de nouvelles cyberattaques",
       "resume": "Le paiement en ligne des amendes est suspendu depuis le 24 décembre ; un pirate dit avoir volé 2,7 millions de contraventions. Le ministère évoque des investigations techniques chez un prestataire externe, sans intrusion directe.",
       "url": "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques"
+    },
+    {
+      "date": "2026-12-24",
+      "theme": "sante",
+      "portee": "Royaume-Uni",
+      "autorite": "Agence britannique de sécurité sanitaire (UKHSA)",
+      "titre": "Rapport national de surveillance de la grippe et du covid-19, 24 décembre 2026 (semaine 52)",
+      "resume": "Page en anglais, titre traduit. En Angleterre, la grippe recule à un niveau modéré : 12,60 hospitalisations pour 100 000 habitants, contre 14,37. Le covid-19 baisse ; le virus respiratoire syncytial progresse, à 5,22 hospitalisations.",
+      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-24-december-2026-week-52"
     },
     {
       "date": "2026-12-24",
@@ -456,36 +495,6 @@
       "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-18",
-      "theme": "conflit",
-      "portee": "Golfe",
-      "autorite": "Euronews",
-      "titre": "Au moins six pétroliers touchés près d'Ormuz, les Gardiens de la révolution annoncent une « nouvelle phase » de contrôle",
-      "resume": "Page en anglais, titre traduit. L'agence maritime britannique UKMTO a diffusé six alertes les 16 et 17 décembre ; un marin est blessé. L'Iran affirme que les navires ont heurté des mines, une thèse que l'armée américaine rejette.",
-      "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-18",
-      "theme": "meteo",
-      "portee": "Portugal",
-      "autorite": "Euronews",
-      "titre": "La tempête Diane place la côte ouest du Portugal en alerte rouge, avec des vagues jusqu'à 18 m",
-      "resume": "Page en anglais, titre traduit. L'institut météorologique portugais (IPMA) place dix districts en alerte rouge du samedi 19 décembre à midi au dimanche matin, avec des rafales d'environ 80 km/h sur la côte.",
-      "url": "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-18",
-      "theme": "conflit",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Trois morts dans une frappe ukrainienne en territoire occupé, le pont de Crimée de nouveau visé",
-      "resume": "Page en anglais, titre traduit. Bilan préliminaire du responsable installé par Moscou dans la région de Louhansk : trois morts et huit blessés. Circulation et trains ont été suspendus sur le pont de Crimée.",
-      "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
-    },
-    {
       "date": "2026-12-17",
       "theme": "sante",
       "portee": "République démocratique du Congo",
@@ -846,15 +855,6 @@
       "resume": "L'ARS recense 29 épisodes d'intoxication au monoxyde de carbone, 191 personnes impliquées et 2 décès depuis le début de la saison de chauffe, déjà plus que toute la saison passée ; elle rappelle de faire entretenir ses appareils.",
       "url": "https://www.paca.ars.sante.fr/monoxyde-de-carbone-un-debut-de-saison-de-chauffe-preoccupant-en-provence-alpes-cote-dazur",
       "guide": "chauffage-monoxyde-de-carbone"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
-      "resume": "Bilan provisoire : température moyenne estimée à 15,0 °C, soit +2,0 °C par rapport à la normale 1991-2020, record depuis 1900 ; sécheresse des sols record le 27 septembre et plus de 100 700 ha brûlés selon l'ONF.",
-      "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
     }
   ]
 }
