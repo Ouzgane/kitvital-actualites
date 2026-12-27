@@ -5,6 +5,7 @@
       "nature": "evenement",
       "date": "2026-12-26",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Finlande",
       "autorite": "ABC News (dépêche AP)",
       "titre": "La Russie frappe Kyiv après la fin de la trêve ; la Finlande enquête sur une violation présumée de son espace aérien par un avion russe",
@@ -15,6 +16,7 @@
       "nature": "evenement",
       "date": "2026-12-26",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "ABC News",
       "titre": "Les frappes russes font au moins 2 morts et 20 blessés en Ukraine après la fin du cessez-le-feu de Noël",
@@ -25,6 +27,7 @@
       "nature": "evenement",
       "date": "2026-12-26",
       "theme": "meteo",
+      "gravite": "surveiller",
       "portee": "Allemagne et Autriche",
       "autorite": "Euronews",
       "titre": "Un avis de risque d'avalanche entraîne des fermetures de routes et isole des localités alpines",
@@ -35,6 +38,7 @@
       "nature": "evenement",
       "date": "2026-12-25",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "CBS News (avec l'AFP)",
       "titre": "La Russie attaque Kyiv avec des missiles après la fin du cessez-le-feu de Noël, selon le maire",
@@ -45,6 +49,7 @@
       "nature": "evenement",
       "date": "2026-12-25",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Finlande",
       "autorite": "Euronews",
       "titre": "La Finlande affirme que l'objet abattu était probablement un missile russe",
@@ -55,6 +60,7 @@
       "nature": "evenement",
       "date": "2026-12-25",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "Euronews",
       "titre": "Une attaque russe fait 2 morts, Moscou et Kyiv s'accusent de violer la trêve de Noël",
@@ -65,6 +71,7 @@
       "nature": "evenement",
       "date": "2026-12-25",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Euronews",
       "titre": "Le ministère de l'Intérieur français touché par de nouvelles cyberattaques",
@@ -73,25 +80,8 @@
     },
     {
       "date": "2026-12-24",
-      "theme": "sante",
-      "portee": "Royaume-Uni",
-      "autorite": "Agence britannique de sécurité sanitaire (UKHSA)",
-      "titre": "Rapport national de surveillance de la grippe et du covid-19, 24 décembre 2026 (semaine 52)",
-      "resume": "Page en anglais, titre traduit. En Angleterre, la grippe recule à un niveau modéré : 12,60 hospitalisations pour 100 000 habitants, contre 14,37. Le covid-19 baisse ; le virus respiratoire syncytial progresse, à 5,22 hospitalisations.",
-      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-24-december-2026-week-52"
-    },
-    {
-      "date": "2026-12-24",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : un Noël calme dans l'Hexagone",
-      "resume": "Temps calme et sec jusqu'à samedi, brouillards possibles sur les routes la nuit de Noël, jusqu'à 23 °C en Roussillon. Retour de la pluie samedi soir, puis de la neige en montagne et d'un air plus froid dimanche 27 décembre.",
-      "url": "https://meteofrance.com/actualites/meteo-un-noel-calme-dans-lhexagone"
-    },
-    {
-      "date": "2026-12-24",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Ministère de l'Intérieur",
       "titre": "Découverte de connexions suspectes malveillantes à destination du système d'information de gestion des téléphones mobiles professionnels (HESPERIS)",
@@ -99,18 +89,10 @@
       "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
     },
     {
-      "date": "2026-12-24",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Déclaration du groupe consultatif technique de l'OMS sur l'évolution des virus (TAG-VE) au sujet du coronavirus du MERS",
-      "resume": "Page en anglais, titre traduit. Après les trois cas confirmés à Urumqi, en Chine, l'OMS demande de partager vite les génomes du virus et de renforcer la surveillance des infections respiratoires graves et des chameaux d'Asie centrale.",
-      "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus"
-    },
-    {
       "nature": "evenement",
       "date": "2026-12-24",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Ukraine",
       "autorite": "Euronews",
       "titre": "L'Ukraine et ses alliés demandent à la Russie de prolonger la trêve de Noël jusqu'en janvier",
@@ -121,6 +103,7 @@
       "nature": "evenement",
       "date": "2026-12-24",
       "theme": "penurie",
+      "gravite": "surveiller",
       "portee": "Moyen-Orient",
       "autorite": "Connaissance des Énergies (dépêche AFP)",
       "titre": "Le pétrole se stabilise après les propos de Trump sur l'Iran",
@@ -131,6 +114,7 @@
       "nature": "evenement",
       "date": "2026-12-24",
       "theme": "meteo",
+      "gravite": "surveiller",
       "portee": "Polynésie française",
       "autorite": "Ouest-France",
       "titre": "En Polynésie, alerte cyclonique levée face à la dépression Zita, mais la prudence est maintenue",
@@ -140,15 +124,7 @@
     {
       "date": "2026-12-23",
       "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Mise à jour sur la composition des vaccins contre la covid-19",
-      "resume": "Page en anglais, titre traduit. L'OMS garde l'antigène LP.8.1. Le variant PJ.2.1, sous surveillance, progresse en Europe ; les vaccins protègent toujours des formes graves, et les plus fragiles ne doivent pas attendre un vaccin mis à jour.",
-      "url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition"
-    },
-    {
-      "date": "2026-12-23",
-      "theme": "sante",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Santé publique France",
       "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 23 décembre 2026.",
@@ -157,25 +133,8 @@
     },
     {
       "date": "2026-12-23",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : vers un Noël calme dans l'Hexagone",
-      "resume": "Réveillon et jour de Noël calmes et surtout secs, de 8 à 14 °C au nord jusqu'à 23 °C en Roussillon. Bancs de brouillard possibles sur les routes la nuit de Noël, du Sud-Ouest au Centre-Ouest ; risque d'avalanche marqué dans les Pyrénées.",
-      "url": "https://meteofrance.com/actualites/meteo-vers-un-noel-calme-dans-lhexagone"
-    },
-    {
-      "date": "2026-12-23",
-      "theme": "meteo",
-      "portee": "Polynésie française",
-      "autorite": "Météo-France",
-      "titre": "Polynésie française : ZITA, dépression tropicale forte, menace le nord-ouest des Tuamotu",
-      "resume": "Passage à moins de 50 km de Mataiva mercredi après-midi : rafales de 110 à 140 km/h à Tikehau, Rangiroa et Makatea, 140 à 150 km/h à Mataiva, 200 à 300 mm de pluie en 24 heures et creux de 6 à 9 m.",
-      "url": "https://meteofrance.com/actualites/polynesie-francaise-zita-depression-tropicale-forte-menace-le-nord-ouest-des-tuamotu"
-    },
-    {
-      "date": "2026-12-23",
       "theme": "penurie",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
       "titre": "Tensions en clomipramine : évitez les initiations de traitement",
@@ -186,6 +145,7 @@
       "nature": "evenement",
       "date": "2026-12-23",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "Euronews",
       "titre": "Le Canada convoque l'ambassadeur de Russie après une frappe sur Kyiv qui a endommagé un bâtiment diplomatique",
@@ -196,6 +156,7 @@
       "nature": "evenement",
       "date": "2026-12-23",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Moyen-Orient",
       "autorite": "Euronews",
       "titre": "Les Gardiens de la révolution affirment que trois pétroliers ont explosé après avoir heurté des mines à Ormuz",
@@ -206,6 +167,7 @@
       "nature": "evenement",
       "date": "2026-12-23",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Moyen-Orient",
       "autorite": "Euronews",
       "titre": "Les États-Unis préviennent que les hostilités avec l'Iran pourraient « dégénérer rapidement », sur fond d'attaques iraniennes et d'affrontements à Ormuz",
@@ -215,6 +177,7 @@
     {
       "date": "2026-12-22",
       "theme": "meteo",
+      "gravite": "information",
       "portee": "Union européenne",
       "autorite": "Commission européenne (protection civile et aide humanitaire, DG ECHO)",
       "titre": "La Commission européenne sollicite des avis pour préparer le plan européen contre les vagues de chaleur",
@@ -222,18 +185,10 @@
       "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/european-commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en"
     },
     {
-      "date": "2026-12-22",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
-      "titre": "Point de situation sur les tensions en fluoxétine 20 mg",
-      "resume": "Actualisation du 22 décembre : la fluoxétine (Prozac et génériques) est plus disponible et les stocks se reconstituent. L'ANSM lève sa demande de limiter les nouveaux traitements ; retour à la normale attendu dans les prochaines semaines.",
-      "url": "https://ansm.sante.fr/actualites/point-de-situation-sur-les-tensions-en-fluoxetine-20-mg"
-    },
-    {
       "nature": "evenement",
       "date": "2026-12-22",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "Euronews",
       "titre": "La Russie frappe Kyiv et Zaporijia avant les trêves des fêtes",
@@ -244,6 +199,7 @@
       "nature": "evenement",
       "date": "2026-12-22",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Allemagne",
       "autorite": "Euronews (avec dpa et l'AFP)",
       "titre": "Deux Lettons arrêtés en Allemagne, soupçonnés de préparer un incendie criminel",
@@ -254,6 +210,7 @@
       "nature": "evenement",
       "date": "2026-12-22",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "Portugal",
       "autorite": "Euronews",
       "titre": "Cabinet de crise activé face à une « aggravation significative de la situation dans le cyberespace »",
@@ -262,25 +219,8 @@
     },
     {
       "date": "2026-12-21",
-      "theme": "meteo",
-      "portee": "Polynésie française",
-      "autorite": "Météo-France",
-      "titre": "Polynésie : la dépression tropicale Zita se renforce",
-      "resume": "À environ 970 km au nord-nord-est de Tahiti, la dépression pourrait devenir forte près des Tuamotu, avec des vents de 95 à 110 km/h et des rafales de 130 à 155 km/h, puis descendre vers les îles de la Société.",
-      "url": "https://meteofrance.com/actualites/polynesie-la-depression-tropicale-zita-se-renforce"
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
-      "titre": "Coronavirus du syndrome respiratoire du Moyen-Orient (MERS-CoV) : Chine, 2026",
-      "resume": "Page en anglais, titre traduit. Trois cas confirmés à Urumqi, dont un décès ; 367 contacts identifiés, sans cas secondaire à ce stade. L'ECDC juge le risque faible pour l'Union européenne.",
-      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21"
-    },
-    {
-      "date": "2026-12-21",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "Luxembourg",
       "autorite": "Gouvernement luxembourgeois (Cellule d'évaluation du risque cyber)",
       "titre": "Réunion de la Cellule d'évaluation du risque cyber (CERC)",
@@ -288,27 +228,10 @@
       "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html"
     },
     {
-      "date": "2026-12-21",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : vers un Noël calme",
-      "resume": "Après la pluie lundi et mardi et la neige en montagne (10 à 20 cm au-dessus de 1 000 m dans les Alpes mardi), Météo-France prévoit un réveillon et un jour de Noël calmes, surtout secs, aux températures douces.",
-      "url": "https://meteofrance.com/actualites/meteo-vers-un-noel-calme"
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Déclaration sur la composition antigénique des vaccins contre la covid-19",
-      "resume": "Page en anglais, titre traduit. Le groupe consultatif technique de l'OMS maintient l'antigène monovalent LP.8.1 et demande de ne pas retarder la vaccination, en priorité des personnes les plus exposées aux formes graves.",
-      "url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines"
-    },
-    {
       "nature": "evenement",
       "date": "2026-12-21",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "ONU Info",
       "titre": "Brèves : attaques meurtrières à Zaporijia, frappes de drones au Darfour, inquiétude face aux décès dus au MERS en Chine",
@@ -319,6 +242,7 @@
       "nature": "evenement",
       "date": "2026-12-21",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Pologne et Lettonie",
       "autorite": "Euronews",
       "titre": "Quatre ressortissants polonais arrêtés pour des sabotages présumés pour le compte de la Russie, selon les autorités",
@@ -329,6 +253,7 @@
       "nature": "evenement",
       "date": "2026-12-21",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Serbie",
       "autorite": "Euronews",
       "titre": "L'UE « profondément préoccupée » par des informations sur un rôle russe dans l'explosion d'une usine de munitions en Serbie",
@@ -339,6 +264,7 @@
       "nature": "evenement",
       "date": "2026-12-21",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "Belgique",
       "autorite": "Euronews (avec l'AFP)",
       "titre": "L'administration fiscale belge victime d'une cyberattaque touchant 600 000 personnes",
@@ -346,27 +272,10 @@
       "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people"
     },
     {
-      "date": "2026-12-20",
-      "theme": "sante",
-      "portee": "République démocratique du Congo",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Le chef de l'OMS conclut sa visite en RDC par un appel urgent à la paix pour arrêter Ebola",
-      "resume": "Page en anglais, titre traduit. Au 18 décembre : 13 566 cas confirmés et 6 800 décès. Un cinquième site d'essai vaccinal ouvre en Ituri. L'OMS demande au Conseil de sécurité des trêves humanitaires d'au moins six mois.",
-      "url": "https://who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
-    },
-    {
-      "date": "2026-12-20",
-      "theme": "sante",
-      "portee": "Chine",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Syndrome respiratoire du Moyen-Orient (MERS) : Chine",
-      "resume": "Page en anglais, titre traduit. Trois cas confirmés à Urumqi (Xinjiang), dont un décès, notifiés le 18 décembre. L'OMS déconseille toute restriction de voyage ou de commerce et recommande d'éviter le contact avec les dromadaires.",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
-    },
-    {
       "nature": "evenement",
       "date": "2026-12-20",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "Euronews",
       "titre": "L'Ukraine lance une nouvelle attaque contre le pont de Crimée, tandis que Kyiv signale la poursuite des frappes russes",
@@ -377,6 +286,7 @@
       "nature": "evenement",
       "date": "2026-12-20",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Serbie",
       "autorite": "Euronews",
       "titre": "Les renseignements américains pensent que la Russie est derrière l'explosion meurtrière d'une usine d'explosifs en Serbie, selon la presse",
@@ -387,6 +297,7 @@
       "nature": "evenement",
       "date": "2026-12-20",
       "theme": "penurie",
+      "gravite": "surveiller",
       "portee": "Irak et détroit d'Ormuz",
       "autorite": "Euronews",
       "titre": "Une frappe de drone interrompt le pompage du pétrole à Bassora, les Gardiens de la révolution signalent des explosions de pétroliers dans le détroit d'Ormuz",
@@ -397,6 +308,7 @@
       "nature": "evenement",
       "date": "2026-12-20",
       "theme": "meteo",
+      "gravite": "surveiller",
       "portee": "France et Espagne",
       "autorite": "Ouest-France",
       "titre": "Dépression Diane : un disparu et un blessé en Espagne, légers dégâts en France malgré des rafales à plus de 120 km/h",
@@ -407,6 +319,7 @@
     {
       "date": "2026-12-19",
       "theme": "infrastructures",
+      "gravite": "information",
       "portee": "Norvège",
       "autorite": "Gouvernement norvégien (ministère du Commerce, de l'Industrie et de la Pêche)",
       "titre": "Les entreprises invitées à un grand ménage de sécurité numérique avant Noël",
@@ -417,6 +330,7 @@
       "nature": "evenement",
       "date": "2026-12-19",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Roumanie, mer Noire",
       "autorite": "ABC News (dépêche AP)",
       "titre": "Le président roumain accuse la Russie d'attaques de drones contre trois navires en mer Noire",
@@ -427,6 +341,7 @@
       "nature": "evenement",
       "date": "2026-12-19",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "France, Alsace",
       "autorite": "Euronews (avec l'AFP)",
       "titre": "Cinq blessés dans l'incendie d'un site Safran classé Seveso en Alsace",
@@ -438,6 +353,7 @@
       "nature": "evenement",
       "date": "2026-12-19",
       "theme": "conflit",
+      "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "Euronews",
       "titre": "Un mort et sept blessés après une attaque russe de missiles et de drones dans le centre de l'Ukraine",
@@ -447,18 +363,8 @@
     {
       "nature": "evenement",
       "date": "2026-12-19",
-      "theme": "meteo",
-      "portee": "Espagne et façade atlantique",
-      "autorite": "Euronews",
-      "titre": "La tempête Diane frappe l'ouest de l'Europe, l'Espagne se prépare à des vagues de 12 mètres",
-      "resume": "Page en anglais, titre traduit. L'agence météo espagnole AEMET prévoit des vagues de 8 à 12 m sur les côtes atlantiques et cantabriques, avec des rafales très fortes. Galice, côte atlantique française et Irlande sont les plus exposées.",
-      "url": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves",
-      "guide": "tempete"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-19",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Ouest-France",
       "titre": "E.Leclerc victime d'une cyberattaque touchant les données personnelles des clients détenteurs d'une carte de fidélité",
@@ -466,28 +372,10 @@
       "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b"
     },
     {
-      "date": "2026-12-18",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Commission européenne (protection civile et aide humanitaire, DG ECHO)",
-      "titre": "La Commission verse 3,4 millions d'euros de plus à l'OMS pour lutter contre Ebola et mieux préparer les futures épidémies",
-      "resume": "Page en anglais, titre traduit. L'aide de l'Union à l'OMS pour ces actions atteint 8,4 millions d'euros. Elle finance la riposte en République démocratique du Congo, la vérification des tests et les stocks d'urgence de Dakar et de Nairobi.",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en"
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Week-end agité : pluie, vent et neige en montagne avec la dépression DIANE",
-      "resume": "Samedi 19 décembre, rafales de 70 à 90 km/h sur les côtes, jusqu'à 100 km/h par endroits le soir du sud de la Bretagne à l'Aquitaine. Vagues de 8 à 9 m, localement 10 m dimanche, de la Bretagne au golfe de Gascogne.",
-      "url": "https://meteofrance.com/actualites/week-end-agite-pluie-vent-et-neige-en-montagne-avec-la-depression-diane",
-      "guide": "tempete"
-    },
-    {
       "nature": "evenement",
       "date": "2026-12-18",
       "theme": "infrastructures",
+      "gravite": "surveiller",
       "portee": "Pologne, Lituanie et Tchéquie",
       "autorite": "Euronews (avec l'AFP)",
       "titre": "Une cyberattaque contre le géant pétrolier polonais Orlen perturbe l'activité dans trois pays européens",
@@ -497,15 +385,7 @@
     {
       "date": "2026-12-17",
       "theme": "sante",
-      "portee": "République démocratique du Congo",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Le directeur général de l'OMS retourne en République démocratique du Congo pour rappeler que la lutte contre Ebola a besoin de la paix",
-      "resume": "Page en anglais, titre traduit. Au 14 décembre : 13 346 cas confirmés et 6 678 décès. L'épidémie reste une urgence de santé publique de portée internationale. L'OMS demande des trêves d'au moins six mois.",
-      "url": "https://who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
-    },
-    {
-      "date": "2026-12-17",
-      "theme": "sante",
+      "gravite": "surveiller",
       "portee": "Union européenne",
       "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
       "titre": "Épidémie de maladie à virus Ebola due au virus Bundibugyo, plusieurs pays, 2026",
@@ -515,6 +395,7 @@
     {
       "date": "2026-12-17",
       "theme": "penurie",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
       "titre": "Tensions en furosémide : nouveau point sur la situation",
@@ -522,17 +403,9 @@
       "url": "https://ansm.sante.fr/actualites/tensions-en-furosemide-nouveau-point-sur-la-situation"
     },
     {
-      "date": "2026-12-17",
-      "theme": "sante",
-      "portee": "Royaume-Uni",
-      "autorite": "Agence britannique de sécurité sanitaire (UKHSA)",
-      "titre": "Rapport national de surveillance de la grippe et du covid-19, 17 décembre 2026 (semaine 51)",
-      "resume": "Page en anglais, titre traduit. En Angleterre, la grippe recule mais circule encore à un niveau élevé : 13,92 hospitalisations pour 100 000 habitants, contre 15,72 la semaine précédente. Le covid-19 reste à un niveau bas.",
-      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-17-december-2026-week-51"
-    },
-    {
       "date": "2026-12-16",
       "theme": "conflit",
+      "gravite": "surveiller",
       "portee": "Union européenne",
       "autorite": "Conseil européen",
       "titre": "Conclusions de la réunion du Conseil européen du 16 décembre 2026",
@@ -541,25 +414,8 @@
     },
     {
       "date": "2026-12-16",
-      "theme": "sante",
-      "portee": "Monde",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Allocution d'ouverture du directeur général de l'OMS au point de presse de l'ACANU, 16 décembre 2026",
-      "resume": "Page en anglais, titre traduit. En RDC, la transmission d'Ebola est interrompue dans quatre provinces sans violences et se poursuit dans quatre autres ; l'OMS demande des trêves d'au moins six mois pour protéger les soins.",
-      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026"
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 16 décembre 2026.",
-      "resume": "Page en anglais, titre traduit. La grippe est en épidémie dans toutes les régions de métropole, sauf en Corse ; la bronchiolite l'est dans la plupart. À l'hôpital, le covid-19 dépasse son niveau des deux années précédentes.",
-      "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-16-2026"
-    },
-    {
-      "date": "2026-12-16",
       "theme": "infrastructures",
+      "gravite": "information",
       "portee": "Union européenne",
       "autorite": "Commission européenne (énergie)",
       "titre": "La Commission publie une nouvelle étude sur la cybersécurité des secteurs du gaz, du pétrole et de l'hydrogène",
@@ -569,6 +425,7 @@
     {
       "date": "2026-12-15",
       "theme": "penurie",
+      "gravite": "information",
       "portee": "Union européenne",
       "autorite": "Commission européenne (énergie)",
       "titre": "Le groupe de coordination pour le gaz confirme la préparation de l'Union pour l'hiver",
@@ -578,6 +435,7 @@
     {
       "date": "2026-12-15",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "Suisse",
       "autorite": "Office fédéral de la protection de la population (OFPP)",
       "titre": "Un cours de gestion de crise réunit des experts de l'UE, de l'OTAN et de Suisse",
@@ -587,6 +445,7 @@
     {
       "date": "2026-12-14",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "Norvège",
       "autorite": "Gouvernement norvégien (ministère de la Justice et de la Préparation)",
       "titre": "Comment planifier un Noël en toute sécurité",
@@ -597,6 +456,7 @@
     {
       "date": "2026-12-14",
       "theme": "penurie",
+      "gravite": "information",
       "portee": "France",
       "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
       "titre": "Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée",
@@ -605,35 +465,8 @@
     },
     {
       "date": "2026-12-14",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : pluies et vent en fin de semaine",
-      "resume": "Page mise à jour le 17 décembre. Samedi, coup de vent possible près des côtes de la Manche et de l'Atlantique, rafales de 80 à 90 km/h ou plus ; neige parfois abondante dans les Alpes au-dessus de 1 600 m, puis dans les Pyrénées dimanche.",
-      "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine",
-      "guide": "tempete"
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Grippe saisonnière : entrée en phase épidémique et lancement des modélisations 2026-2027",
-      "resume": "Page en anglais, titre traduit. Dix régions de métropole sont en épidémie ; le pic est probable fin décembre en Île-de-France et dans les Hauts-de-France. Vaccination, masque, lavage des mains et aération sont recommandés.",
-      "url": "https://www.santepubliquefrance.fr/en/press/seasonal-flu-entry-epidemic-phase-and-launch-2026-2027-modeling"
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
-      "titre": "L'ECDC appelle à des mesures de prévention alors que la grippe et d'autres virus respiratoires se propagent en Europe",
-      "resume": "Page en anglais, titre traduit. Les cas de grippe augmentent régulièrement. L'ECDC recommande la vaccination, de rester chez soi si l'on est malade, de se laver les mains, d'aérer et de porter un masque en cas de symptômes.",
-      "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe"
-    },
-    {
-      "date": "2026-12-14",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "Allemagne",
       "autorite": "Office fédéral allemand de la protection civile et de l'aide en cas de catastrophe (BBK)",
       "titre": "Ce qui ne figure sur aucune liste de souhaits, mais...",
@@ -644,6 +477,7 @@
     {
       "date": "2026-12-11",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "Suisse",
       "autorite": "Office fédéral de la protection de la population (OFPP)",
       "titre": "Information à la population dans les abris de protection : maintien en service de la radio d'urgence par ondes ultra-courtes (FM)",
@@ -654,6 +488,7 @@
     {
       "date": "2026-12-11",
       "theme": "infrastructures",
+      "gravite": "information",
       "portee": "Suisse",
       "autorite": "Administration fédérale suisse, avec l'Office fédéral de la cybersécurité (OFCS)",
       "titre": "Le secteur énergétique suisse crée un centre de cybersécurité",
@@ -663,6 +498,7 @@
     {
       "date": "2026-12-10",
       "theme": "penurie",
+      "gravite": "information",
       "portee": "Union européenne",
       "autorite": "Conseil de l'Union européenne",
       "titre": "Règlement sur le méthane : le Conseil donne son feu vert à des règles d'importation actualisées pour préserver la sécurité d'approvisionnement",
@@ -672,6 +508,7 @@
     {
       "date": "2026-12-10",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "Union européenne",
       "autorite": "Conseil de l'Union européenne",
       "titre": "Paquet sur la monnaie unique : le Conseil et le Parlement concluent un accord sur l'euro numérique et la protection des espèces",
@@ -681,35 +518,8 @@
     },
     {
       "date": "2026-12-09",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : temps frais et gris, risque de phénomènes glissants ce mercredi",
-      "resume": "Neige puis pluies verglaçantes mercredi matin de la Lorraine à l'Alsace, première vigilance neige-verglas de la saison ; radoucissement jeudi, températures au-dessus des normales et temps perturbé jusqu'au milieu de la semaine suivante.",
-      "url": "https://meteofrance.com/actualites/meteo-temps-frais-et-gris-risque-de-phenomenes-glissants-ce-mercredi",
-      "guide": "vague-de-froid"
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "sante",
-      "portee": "France",
-      "autorite": "Santé publique France",
-      "titre": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 9 décembre 2026.",
-      "resume": "Page en anglais, titre traduit. La grippe progresse dans toutes les classes d'âge et huit régions de métropole sont en épidémie ; la bronchiolite est en épidémie dans trois régions ; tous les indicateurs du covid-19 augmentent.",
-      "url": "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-9-2026"
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "sante",
-      "portee": "République démocratique du Congo",
-      "autorite": "Organisation mondiale de la santé (OMS), bureau régional de l'Afrique",
-      "titre": "L'essai d'un vaccin contre Ebola renforce la riposte à l'épidémie en République démocratique du Congo",
-      "resume": "Page en anglais, titre traduit. 12 800 cas confirmés et près de 6 400 décès en RDC au 6 décembre ; l'essai Tumaini teste le vaccin candidat ChAdOx1 BDBV, rejoint le 7 décembre par un second candidat, à ARN messager.",
-      "url": "https://afro.who.int/countries/democratic-republic-of-congo/news/ebola-vaccine-trial-bolsters-democratic-republic-congo-outbreak-response"
-    },
-    {
-      "date": "2026-12-09",
       "theme": "infrastructures",
+      "gravite": "information",
       "portee": "Royaume-Uni",
       "autorite": "Gouvernement britannique (Cabinet Office)",
       "titre": "Le ministre de la Sécurité lance un appel à l'action face à une « prise de conscience nationale » sur la cybersécurité, avec le plan national d'action cyber",
@@ -718,35 +528,8 @@
     },
     {
       "date": "2026-12-08",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
-      "titre": "Point sur la grippe aviaire, septembre à novembre 2026",
-      "resume": "Page en anglais, titre traduit. 419 détections de grippe aviaire A(H5) chez des oiseaux dans 27 pays européens du 29 août au 20 novembre ; risque faible pour la population générale de l'Union, faible à modéré pour les personnes exposées.",
-      "url": "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026"
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "sante",
-      "portee": "Nigeria",
-      "autorite": "Organisation mondiale de la santé (OMS), bureau régional de l'Afrique",
-      "titre": "Le Nigeria met fin à l'épidémie d'Ebola après avoir stoppé toute nouvelle transmission",
-      "resume": "Page en anglais, titre traduit. Le Nigeria déclare terminée le 8 décembre l'épidémie due à un cas importé de virus Bundibugyo, confirmé le 20 octobre : aucune infection secondaire après 42 jours d'observation.",
-      "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "meteo",
-      "portee": "Royaume-Uni (Angleterre)",
-      "autorite": "Agence de l'environnement (Environment Agency, Angleterre)",
-      "titre": "Une nouvelle stratégie contre les inondations et le recul du littoral pour placer les populations au cœur des plans climat",
-      "resume": "Page en anglais, titre traduit. Environ 6,2 millions de biens sont exposés aux inondations et au recul du littoral en Angleterre, jusqu'à 8 millions, un sur quatre, vers le milieu du siècle ; consultation jusqu'au 12 janvier 2027.",
-      "url": "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
-      "guide": "inondation"
-    },
-    {
-      "date": "2026-12-08",
       "theme": "conflit",
+      "gravite": "information",
       "portee": "Union européenne",
       "autorite": "Commission européenne (protection civile et aide humanitaire, DG ECHO)",
       "titre": "L'Union débloque 37 millions d'euros supplémentaires en subventions et en aide humanitaire pour protéger les Ukrainiens",
@@ -756,6 +539,7 @@
     {
       "date": "2026-12-07",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "France",
       "autorite": "Gouvernement (info.gouv.fr), entretien avec le directeur général de la Sécurité civile et de la gestion des crises",
       "titre": "Sécurité civile : comment mieux se préparer aux crises ?",
@@ -766,16 +550,7 @@
     {
       "date": "2026-12-07",
       "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : temps frais et gris, risque de phénomènes glissants mercredi",
-      "resume": "Météo-France annonce un temps froid et gris lundi et mardi, puis mercredi de faibles pluies, parfois verglaçantes ou neigeuses tôt le matin de la Lorraine et de l'Alsace au nord de Rhône-Alpes, avant un radoucissement par l'ouest.",
-      "url": "https://meteofrance.com/actualites/meteo-temps-frais-et-gris-risque-de-phenomenes-glissants-mercredi",
-      "guide": "vague-de-froid"
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "meteo",
+      "gravite": "information",
       "portee": "France",
       "autorite": "Ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature",
       "titre": "Plan d’accélération de l'adaptation de la France au changement climatique",
@@ -785,6 +560,7 @@
     {
       "date": "2026-12-04",
       "theme": "infrastructures",
+      "gravite": "information",
       "portee": "France",
       "autorite": "Ministère de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique",
       "titre": "Cybersécurité : l'État mobilise 200 millions d'euros pour renforcer la protection de la Nation et préparer les défis technologiques de demain",
@@ -793,16 +569,8 @@
     },
     {
       "date": "2026-12-04",
-      "theme": "sante",
-      "portee": "République démocratique du Congo",
-      "autorite": "Organisation mondiale de la santé (OMS)",
-      "titre": "Maladie à virus Ebola due au virus Bundibugyo : République démocratique du Congo",
-      "resume": "Page en anglais, titre traduit. Au 2 décembre, 12 550 cas confirmés et 6 209 décès en RDC, dans huit provinces ; risque jugé faible pour les pays sans cas. Un vaccin candidat est entré le 30 novembre dans l'essai clinique en cours.",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
-    },
-    {
-      "date": "2026-12-04",
       "theme": "infrastructures",
+      "gravite": "information",
       "portee": "Suisse",
       "autorite": "Conseil fédéral suisse (Office fédéral de la protection de la population)",
       "titre": "Le Conseil fédéral veut renforcer la protection des infrastructures critiques",
@@ -811,26 +579,8 @@
     },
     {
       "date": "2026-12-04",
-      "theme": "penurie",
-      "portee": "France",
-      "autorite": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
-      "titre": "Approvisionnement en stylos d’adrénaline Anapen : remise à disposition normale",
-      "resume": "Mise à jour du 4 décembre : selon l'ANSM, l'ensemble des auto-injecteurs d'adrénaline sont de nouveau normalement disponibles en pharmacie, y compris les stylos Anapen, en tension depuis 2024.",
-      "url": "https://ansm.sante.fr/actualites/tensions-dapprovisionnement-en-stylo-dadrenaline-anapen-recommandations-et-disponibilites-des-autres-stylos"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "meteo",
-      "portee": "France",
-      "autorite": "Météo-France",
-      "titre": "Météo : une fin de semaine calme, mais plus fraîche et souvent grise",
-      "resume": "Météo-France annonce un temps anticyclonique de plus en plus froid : gelées sur presque toutes les régions en début de semaine, pic de froid mardi avec de fortes gelées dans le Nord-Est et des maximales à peine positives au nord.",
-      "url": "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise",
-      "guide": "vague-de-froid"
-    },
-    {
-      "date": "2026-12-04",
       "theme": "preparation",
+      "gravite": "information",
       "portee": "France",
       "autorite": "Service-Public.fr (Direction de l'information légale et administrative)",
       "titre": "TrouveTaMission, un nouveau site pour trouver une mission bénévole, volontaire ou réserviste",
@@ -838,23 +588,25 @@
       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19073"
     },
     {
-      "date": "2026-12-04",
-      "theme": "sante",
-      "portee": "Union européenne",
-      "autorite": "Centre européen de prévention et de contrôle des maladies (ECDC)",
-      "titre": "Maladie à virus Ebola : épidémie dans plusieurs pays en 2026",
-      "resume": "Page en anglais, titre traduit. Point du 4 décembre : la RDC compte 12 484 cas confirmés, dont 6 162 décès, au 2 décembre ; l'ECDC juge toujours très faible la probabilité d'infection pour les personnes vivant dans l'UE et l'EEE.",
-      "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
-    },
-    {
       "date": "2026-12-03",
       "theme": "sante",
+      "gravite": "surveiller",
       "portee": "Provence-Alpes-Côte d'Azur",
       "autorite": "Agence régionale de santé (ARS) Provence-Alpes-Côte d'Azur",
       "titre": "Monoxyde de carbone : un début de saison de chauffe préoccupant en Provence-Alpes-Côte d'Azur",
       "resume": "L'ARS recense 29 épisodes d'intoxication au monoxyde de carbone, 191 personnes impliquées et 2 décès depuis le début de la saison de chauffe, déjà plus que toute la saison passée ; elle rappelle de faire entretenir ses appareils.",
       "url": "https://www.paca.ars.sante.fr/monoxyde-de-carbone-un-debut-de-saison-de-chauffe-preoccupant-en-provence-alpes-cote-dazur",
       "guide": "chauffage-monoxyde-de-carbone"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "meteo",
+      "gravite": "information",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
+      "resume": "Bilan provisoire : température moyenne estimée à 15,0 °C, soit +2,0 °C par rapport à la normale 1991-2020, record depuis 1900 ; sécheresse des sols record le 27 septembre et plus de 100 700 ha brûlés selon l'ONF.",
+      "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
     }
   ]
 }
