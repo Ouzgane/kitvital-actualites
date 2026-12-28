@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-27T05:23:54Z",
-  "releve": "2026-12-27",
+  "maj": "2026-12-28T05:18:36Z",
+  "releve": "2026-12-28",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -37,10 +37,18 @@
   "actus": {
     "guerre-europe": [
       {
-        "date": "2026-12-26",
-        "texte": "Après la fin de la trêve de Noël, les frappes russes font 1 mort et 14 blessés à Kyiv, selon les autorités ukrainiennes, et coupent l'électricité et l'eau dans plusieurs quartiers ; à Zaporijia, 1 mort et 5 blessés. Deux autres trêves de 48 heures sont prévues, du 30 décembre au 1er janvier et du 5 au 7 janvier.",
+        "date": "2026-12-27",
+        "texte": "Le samedi 26 décembre au soir, le président Zelensky dit disposer de renseignements selon lesquels la Russie prépare une attaque « massive » quelques jours avant le Nouvel An. Selon lui, 11 missiles balistiques et des dizaines de drones avaient visé l'énergie, l'eau et la logistique dans la nuit du 25 au 26.",
         "source": {
-          "titre": "Les frappes russes font au moins 2 morts et 20 blessés en Ukraine après la fin du cessez-le-feu de Noël (ABC News, 26 décembre 2026)",
+          "titre": "Zelensky met en garde contre une possible attaque russe « massive » avant le Nouvel An (Euronews, 27 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "texte": "Après la fin de la trêve de Noël, les frappes russes font 1 mort et 14 blessés à Kyiv, 2 morts à Sloviansk et 1 mort à Zaporijia, selon les autorités ukrainiennes. À Kyiv, environ 3 000 immeubles sont privés de chauffage. Deux autres trêves de 48 heures sont prévues, du 30 décembre au 1er janvier et du 5 au 7 janvier.",
+        "source": {
+          "titre": "Les frappes russes font au moins 5 morts et 20 blessés en Ukraine après l'expiration du cessez-le-feu de Noël (ABC News, 26 décembre 2026)",
           "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
         }
       },
@@ -61,14 +69,6 @@
         }
       },
       {
-        "date": "2026-12-25",
-        "texte": "Pendant la trêve, la police ukrainienne compte 2 morts et 6 blessés dans la région de Donetsk ; Moscou affirme avoir relevé 3 210 violations ukrainiennes en 24 heures. Le Royaume-Uni, la France, l'Allemagne, l'Italie, la Pologne et les institutions de l'Union soutiennent un cessez-le-feu entre les deux Noëls.",
-        "source": {
-          "titre": "Une attaque russe fait 2 morts, Moscou et Kyiv s'accusent de violer la trêve de Noël (Euronews, 25 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
-        }
-      },
-      {
         "date": "2026-12-16",
         "texte": "Selon la mission de l'ONU, au moins 337 civils ont été tués et 1 372 blessés en Ukraine en novembre. De janvier à novembre 2026, elle compte 3 305 civils tués et 18 654 blessés, 61 % de victimes de plus que sur la même période de 2025.",
         "source": {
@@ -78,6 +78,14 @@
       }
     ],
     "climat": [
+      {
+        "date": "2026-12-27",
+        "texte": "Selon La Chaîne Météo, citée par Ouest-France, une masse d'air polaire doit faire baisser les températures entre le 29 et le 31 décembre, avec de la neige possible en plaine surtout dans l'Est et d'abondantes chutes dans les Pyrénées occidentales. L'article ne mentionne aucune vigilance.",
+        "source": {
+          "titre": "Des flocons et giboulées jusqu'à basse altitude : la neige pourrait faire son retour dans plusieurs régions pour le Nouvel an (Ouest-France, 27 décembre 2026)",
+          "url": "https://www.ouest-france.fr/meteo/neige/des-flocons-et-giboulees-jusqua-basse-altitude-la-neige-pourrait-faire-son-retour-dans-plusieurs-regions-en-france-pour-le-nouvel-an-cb74a2fe-020a-11f2-8655-5e6c9321deed"
+        }
+      },
       {
         "date": "2026-12-26",
         "texte": "Dans les Alpes bavaroises, le service d'alerte déclare un risque d'avalanche de niveau 4 sur 5 au-dessus de 1 600 m, avec 50 à 80 cm de neige fraîche attendus, plus d'un mètre par endroits. Le Tyrol et une partie du Vorarlberg et de Salzbourg sont aussi très exposés ; des routes sont fermées en Autriche.",
@@ -92,14 +100,6 @@
         "source": {
           "titre": "Inondations et glissements de terrain liés à El Niño en Équateur : au moins 17 morts (Euronews, 26 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
-        }
-      },
-      {
-        "date": "2026-12-24",
-        "texte": "Noël calme et très doux en métropole, environ 4 °C au-dessus de la normale selon Météo-France, jusqu'à 23 °C en Roussillon. Une perturbation arrive samedi soir ; dimanche 27 décembre, la neige revient en montagne et l'air se rafraîchit, surtout au nord. Le manteau neigeux reste fragile.",
-        "source": {
-          "titre": "Météo : un Noël calme dans l'Hexagone (Météo-France, 24 décembre 2026)",
-          "url": "https://meteofrance.com/actualites/meteo-un-noel-calme-dans-lhexagone"
         }
       },
       {
@@ -120,6 +120,14 @@
       }
     ],
     "energie": [
+      {
+        "date": "2026-12-27",
+        "texte": "En Allemagne, le club automobile ADAC conseille de faire le plein au plus tard le 30 décembre : la fin du rabais d'État sur les carburants, le 31 décembre, doit relever les prix d'environ 17 centimes par litre. Un nouveau plafonnement des prix s'appliquera à partir du 6 janvier.",
+        "source": {
+          "titre": "Prix des carburants : les automobilistes allemands invités à faire le plein avant le 30 décembre (Euronews, 27 décembre 2026)",
+          "url": "https://fr.euronews.com/2026/12/27/prix-des-carburants-les-automobilistes-allemands-invites-a-faire-le-plein-avant-le-30-dece"
+        }
+      },
       {
         "date": "2026-12-25",
         "texte": "Le président du Parlement iranien, Mohammad Bagher Ghalibaf, affirme que Téhéran a facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus naval américain. Depuis fin février, l'Iran limite fortement le trafic, impose des itinéraires et veut instaurer des droits de passage.",
@@ -142,14 +150,6 @@
         "source": {
           "titre": "Disponibilité des carburants dans les stations-service, relevé du 24 décembre 2026 (prix-carburants.gouv.fr)",
           "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
-        }
-      },
-      {
-        "date": "2026-12-23",
-        "texte": "Le Brent recule de 3,46 %, à 90,65 $ le baril en séance, après que Donald Trump a dit n'avoir « pas de plan immédiat » contre l'Iran. Le centre britannique UKMTO signale un pétrolier touché par un projectile inconnu au large de l'Irak le 23 décembre, après un méthanier dans le Golfe la veille.",
-        "source": {
-          "titre": "Le pétrole recule après les propos de Trump sur l'Iran (AFP, via Connaissance des énergies, 23 décembre 2026)",
-          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-retombe-apres-des-propos-juges-rassurants-de-trump-sur-liran-261223"
         }
       },
       {
@@ -205,6 +205,14 @@
     ],
     "conflits-monde": [
       {
+        "date": "2026-12-27",
+        "texte": "Israël annonce avoir tué Bilal Abu Issa, chef d'état-major du Hezbollah, qui confirme sa mort ; selon le mouvement, la frappe a visé le secteur de Doha al-Hoss, au sud de Beyrouth. Israël exige le désarmement du Hezbollah en vertu du cessez-le-feu de 2024 avec le Liban.",
+        "source": {
+          "titre": "Un haut commandant du Hezbollah tué dans une frappe israélienne au Liban (Euronews, 27 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
+        }
+      },
+      {
         "date": "2026-12-26",
         "texte": "Au Tchad, l'armée annonce que 56 soldats ont été tués et 145 blessés, dont 3 grièvement, dans une attaque de Boko Haram contre une patrouille dans la région du lac Tchad. Euronews relève une recrudescence des attaques jihadistes dans le bassin du lac.",
         "source": {
@@ -226,14 +234,6 @@
         "source": {
           "titre": "L'Iran affirme que quatre pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz (Euronews, 24 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-        }
-      },
-      {
-        "date": "2026-12-23",
-        "texte": "Selon l'ONU, plus de 39 000 personnes ont fui les violences des gangs à Carrefour, près de Port-au-Prince, depuis fin novembre ; Haïti compte plus de 1,5 million de déplacés. En Afghanistan, une frappe aérienne dans la province de Paktika a tué au moins 8 civils et en a blessé 19, selon la mission de l'ONU.",
-        "source": {
-          "titre": "Brèves : attaques meurtrières en Ukraine, frappe aérienne en Afghanistan, appel pour Haïti (ONU Info, 23 décembre 2026)",
-          "url": "https://news.un.org/en/story/2026/12/1169066"
         }
       },
       {
@@ -289,6 +289,14 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-27",
+        "texte": "Au Royaume-Uni, l'opérateur VodafoneThree, environ 28 millions de clients, a détecté le 22 décembre un accès non autorisé à une partie limitée de ses systèmes : un « volume limité d'informations » sur certains clients a été consulté. Les services de communication n'ont pas été touchés.",
+        "source": {
+          "titre": "Royaume-Uni : Vodafone victime d'une cyberattaque, des données de clients consultées (Euronews, 27 décembre 2026)",
+          "url": "https://fr.euronews.com/2026/12/27/loperateur-vodafonethree-frappe-par-une-cyberattaque-au-royaume-uni"
+        }
+      },
+      {
         "date": "2026-12-26",
         "texte": "Le cabinet d'avocats d'affaires parisien Darrois Villey Maillot Brochier confirme une cyberattaque : les pirates menacent de publier 991 Go de données d'ici au 29 décembre. Le cabinet a porté plainte et dit faire de la protection des données de ses clients sa priorité.",
         "source": {
@@ -318,14 +326,6 @@
         "source": {
           "titre": "Portugal : cabinet de crise activé face à une aggravation de la situation dans le cyberespace (Euronews en portugais, 22 décembre 2026)",
           "url": "https://pt.euronews.com/2026/12/22/ataques-informaticos-ativado-gabinete-de-crise-perante-agravamento-significativo-da-situac"
-        }
-      },
-      {
-        "date": "2026-12-22",
-        "texte": "Après l'attaque contre la Caixa Geral de Depósitos, le gouverneur de la Banque du Portugal conseille de garder plus d'un moyen de paiement, dont une petite réserve d'argent liquide à la maison, et appelle à la prudence face aux fraudes numériques. Cartes et distributeurs ont continué de fonctionner, selon la banque.",
-        "source": {
-          "titre": "La CGD rétablit ses services, le gouverneur de la Banque du Portugal conseille de garder de l'argent liquide chez soi (Euronews en portugais, 22 décembre 2026)",
-          "url": "https://pt.euronews.com/2026/12/22/cgd-repoe-servicos-gradualmente-e-governador-do-bdp-aconselha-a-ter-dinheiro-em-casa"
         }
       }
     ],
@@ -374,44 +374,44 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-27",
-      "texte": "Les frappes russes ont repris dès la fin de la trêve de Noël : à Kyiv, 1 mort et 14 blessés selon les autorités ukrainiennes, et des coupures d'eau et d'électricité dans plusieurs quartiers. En Finlande, après l'objet abattu le 23 décembre, très probablement un missile russe selon le président Stubb, le ministre de la Défense enquête sur une possible violation de l'espace aérien par un avion militaire russe le 25 au soir. Deux autres trêves de 48 heures sont prévues. Le palier « guerre ouverte » reste le plus haut : le score ne change pas.",
-      "aSurveiller": "La tenue de la trêve du Nouvel An, du 30 décembre au 1er janvier, les frappes sur l'eau et l'électricité de Kyiv et les conclusions des enquêtes finlandaises."
+      "date": "2026-12-28",
+      "texte": "Les frappes russes ont repris dès la fin de la trêve de Noël, contre l'énergie, l'eau et les transports : à Kyiv, environ 3 000 immeubles étaient privés de chauffage le 26 décembre. Le président Zelensky dit disposer de renseignements sur une attaque « massive » préparée avant le Nouvel An, alors qu'une deuxième trêve de 48 heures doit commencer dans la nuit du 30 au 31 décembre. En Finlande, le ministère de la Défense enquête sur une possible violation de l'espace aérien le 25 décembre. Le palier « guerre ouverte » reste le plus haut : le score ne change pas.",
+      "aSurveiller": "Une attaque massive avant le Nouvel An, le respect de la trêve qui doit commencer dans la nuit du 30 au 31 décembre et les conclusions des enquêtes finlandaises."
     },
     "climat": {
-      "date": "2026-12-27",
-      "texte": "Après un Noël très doux en métropole, environ 4 °C au-dessus de la normale, Météo-France annonçait pour ce dimanche 27 décembre le retour de la neige en montagne et d'un air plus frais, surtout au nord. Dans les Alpes bavaroises et autrichiennes, le risque d'avalanche atteint le niveau 4 sur 5 avec d'abondantes chutes de neige. En Équateur, des pluies que le gouvernement relie à El Niño ont fait au moins 17 morts. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
-      "aSurveiller": "Les vigilances de Météo-France pendant le rafraîchissement de fin d'année, le risque d'avalanche en montagne pendant les vacances et le bilan annuel 2026 de Copernicus, attendu en janvier."
+      "date": "2026-12-28",
+      "texte": "Après un Noël très doux, une masse d'air polaire doit faire baisser les températures en France du 29 au 31 décembre, avec de la neige possible en plaine surtout dans l'Est, selon La Chaîne Météo citée par Ouest-France ; les sources consultées ce matin ne signalent aucune vigilance orange ou rouge. Dans les Alpes bavaroises et autrichiennes, le risque d'avalanche a atteint le niveau 4 sur 5. En Équateur, des pluies que le gouvernement relie à El Niño ont fait au moins 17 morts. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Les vigilances neige-verglas et grand froid de Météo-France pendant la semaine du Nouvel An, le risque d'avalanche en montagne pendant les vacances et le bilan annuel 2026 de Copernicus, en janvier."
     },
     "energie": {
-      "date": "2026-12-27",
-      "texte": "Aucun nouveau cours du pétrole n'est paru depuis le 24 décembre, veille de Noël, quand le Brent était autour de 90,80 $ le baril. Autour d'Ormuz, les attaques de navires se poursuivent et l'Iran dit faciliter le passage de navires chinois malgré le blocus américain. En France, 97 % des stations-service étaient normalement approvisionnées au relevé du 24 décembre. La série de référence s'arrête au 22 décembre et sera mise à jour le 30 : la moyenne du Brent depuis janvier reste à 96,1 $ et le score ne change pas.",
-      "aSurveiller": "Les cours du pétrole à la reprise des marchés, les attaques contre les navires du Golfe, l'avis du groupe européen de coordination pour le gaz mi-janvier et l'indice FAO de décembre."
+      "date": "2026-12-28",
+      "texte": "Aucun nouveau cours du pétrole n'est paru depuis le 24 décembre, quand le Brent était autour de 90,80 $ le baril. En Allemagne, la fin du rabais d'État sur les carburants, le 31 décembre, doit relever les prix d'environ 17 centimes par litre selon le club automobile ADAC. En France, 97 % des stations-service étaient normalement approvisionnées au relevé du 24 décembre. La série de référence s'arrête au 22 décembre et sera mise à jour le 30 : la moyenne du Brent depuis janvier reste à 96,1 $ et le score ne change pas.",
+      "aSurveiller": "Les cours du pétrole après les fêtes, les attaques contre les navires du Golfe, la consommation d'énergie pendant le froid annoncé et l'avis du groupe européen de coordination pour le gaz mi-janvier."
     },
     "epidemies": {
-      "date": "2026-12-27",
-      "texte": "La grippe est en épidémie dans toutes les régions de l'Hexagone, et Santé publique France attendait le 23 décembre une hausse des soins dans les deux semaines. Près de la frontière, à Bâle, trois cas de rougeole ont conduit à placer 73 personnes en quarantaine, dont neuf nourrissons ; 17 contacts à risque vivent en France. L'OMS suit le variant PJ.2.1 du covid et les cas de MERS en Chine ; en RDC, l'urgence de portée internationale contre Ebola est maintenue. Le score ne change pas.",
-      "aSurveiller": "La pression de la grippe sur les hôpitaux, le prochain bulletin de Santé publique France, d'éventuels nouveaux cas de rougeole autour de Bâle et la riposte contre Ebola en RDC."
+      "date": "2026-12-28",
+      "texte": "La grippe est en épidémie dans toutes les régions de l'Hexagone, et Santé publique France attendait le 23 décembre une hausse des soins en ville et à l'hôpital dans les deux semaines. Près de la frontière, à Bâle, trois cas de rougeole ont conduit à placer 73 personnes en quarantaine, dont neuf nourrissons ; 17 contacts à risque vivent en France. L'OMS suit le variant PJ.2.1 du covid et les cas de MERS en Chine ; en RDC, l'urgence de portée internationale contre Ebola est maintenue. Le score ne change pas.",
+      "aSurveiller": "La pression de la grippe sur les hôpitaux pendant les fêtes, le prochain bulletin de Santé publique France, d'éventuels nouveaux cas de rougeole autour de Bâle et la riposte contre Ebola en RDC."
     },
     "conflits-monde": {
-      "date": "2026-12-27",
-      "texte": "Les attaques contre les navires se poursuivent autour d'Ormuz : l'agence britannique UKMTO a signalé quatre navires visés le 24 décembre, et l'Iran affirme que des pétroliers ont heurté des mines. Au Tchad, l'armée annonce 56 soldats tués et 145 blessés dans une attaque de Boko Haram près du lac Tchad. L'ONU signale toujours des déplacements massifs au Soudan et en Haïti. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "La navigation à Ormuz et dans le golfe d'Oman, une reprise des affrontements entre l'Iran et les États-Unis, les attaques dans le bassin du lac Tchad et les déplacements au Soudan et en Haïti."
+      "date": "2026-12-28",
+      "texte": "Au Liban, Israël annonce avoir tué le chef d'état-major du Hezbollah, qui a confirmé sa mort, malgré le cessez-le-feu de 2024. Autour d'Ormuz, les sources consultées ne signalent pas de nouvelle attaque de navire depuis les quatre relevées par l'agence britannique UKMTO le 24 décembre. Au Tchad, l'armée a annoncé 56 soldats tués dans une attaque de Boko Haram, et l'ONU signale des déplacements massifs au Soudan. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
+      "aSurveiller": "Une riposte du Hezbollah ou une escalade au Liban, la navigation à Ormuz et dans le golfe d'Oman, et les déplacements de population au Soudan."
     },
     "nucleaire": {
-      "date": "2026-12-27",
-      "texte": "Selon le vice-ministre russe des Affaires étrangères, Sergueï Riabkov, les conditions d'une reprise des discussions sur la stabilité stratégique avec Washington ne sont pas réunies, alors qu'aucun traité ne limite plus les arsenaux russe et américain depuis février. La Corée du Nord dit renforcer ses forces nucléaires et aucun inspecteur de l'AIEA n'est présent en Iran selon l'agence atomique iranienne. L'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
-      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia après la reprise des frappes, une reprise du dialogue russo-américain sur les armements et le réglage de l'horloge de l'Apocalypse, en janvier."
+      "date": "2026-12-28",
+      "texte": "Les recherches du jour n'apportent pas de fait nouveau depuis la déclaration du vice-ministre russe des Affaires étrangères, Sergueï Riabkov, pour qui les conditions d'une reprise des discussions sur la stabilité stratégique avec Washington ne sont pas réunies. Aucun traité ne limite plus les arsenaux russe et américain depuis février, la Corée du Nord dit renforcer ses forces nucléaires et, selon l'agence atomique iranienne, aucun inspecteur de l'AIEA n'est présent en Iran. L'horloge de l'Apocalypse reste à 85 secondes de minuit : le score ne change pas.",
+      "aSurveiller": "L'alimentation électrique de la centrale de Zaporijia pendant les frappes de fin d'année, une reprise du dialogue russo-américain sur les armements et le réglage de l'horloge de l'Apocalypse, en janvier."
     },
     "cyberattaques": {
-      "date": "2026-12-27",
-      "texte": "Depuis le 24 décembre, le ministère de l'Intérieur a coupé le système qui gère les téléphones professionnels de ses agents, après des connexions malveillantes repérées par l'ANSSI, et le paiement en ligne des amendes est suspendu, un pirate affirmant avoir volé 2,7 millions de contraventions chez un prestataire. Un grand cabinet d'avocats parisien confirme à son tour une attaque, avec une menace de publication de données. Pour un foyer, le risque concret est la panne d'un service ou une fraude qui exploite des données volées. Le score ne change pas.",
-      "aSurveiller": "La reprise du paiement en ligne des amendes, la confirmation ou non des données volées chez le prestataire de l'ANTAI, la publication annoncée des données du cabinet et le Panorama 2026 de l'ANSSI."
+      "date": "2026-12-28",
+      "texte": "Au Royaume-Uni, l'opérateur VodafoneThree indique qu'un volume limité de données de clients a été consulté lors d'une intrusion détectée le 22 décembre, sans coupure des communications. En France, le paiement en ligne des amendes a été suspendu le 24 décembre après des soupçons de piratage chez un prestataire de l'ANTAI, le jour où le ministère de l'Intérieur a coupé le système qui gère les téléphones de ses agents. Pour un foyer, le risque concret est la panne d'un service ou une fraude qui exploite des données volées. Le score ne change pas.",
+      "aSurveiller": "La reprise du paiement en ligne des amendes, la publication annoncée des données du cabinet d'avocats parisien d'ici au 29 décembre et le Panorama 2026 de l'ANSSI."
     },
     "terrorisme": {
-      "date": "2026-12-27",
-      "texte": "Aucun attentat dans l'Union pendant les fêtes de Noël n'est apparu dans les recherches du jour. Le ministre de l'Intérieur avait demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ». Le plan Vigipirate reste au stade « vigilance renforcée », la posture en vigueur depuis le 22 juin selon le SGDSN : le score ne change pas.",
-      "aSurveiller": "La sécurité des rassemblements du Nouvel An, un changement de stade du plan Vigipirate et les suites judiciaires des projets d'attentats déjoués."
+      "date": "2026-12-28",
+      "texte": "Les recherches du jour ne font apparaître aucun attentat dans l'Union pendant le week-end de Noël. Le ministre de l'Intérieur a demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ». Le plan Vigipirate reste au stade « vigilance renforcée », la posture en vigueur depuis le 22 juin selon le SGDSN : le score ne change pas.",
+      "aSurveiller": "La sécurité des rassemblements de la Saint-Sylvestre, un changement de stade du plan Vigipirate et les suites judiciaires des projets d'attentats déjoués."
     }
   },
   "historique": [
@@ -1019,6 +1019,20 @@
     },
     {
       "date": "2026-12-27",
+      "global": 65.77,
+      "dimensions": {
+        "guerre-europe": 90,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.71,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-28",
       "global": 65.77,
       "dimensions": {
         "guerre-europe": 90,

@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27T05:24:03Z",
+  "maj": "2026-12-28T05:18:45Z",
   "entrees": [
     {
       "nature": "evenement",
@@ -19,8 +19,8 @@
       "gravite": "grave",
       "portee": "Ukraine",
       "autorite": "ABC News",
-      "titre": "Les frappes russes font au moins 2 morts et 20 blessés en Ukraine après la fin du cessez-le-feu de Noël",
-      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, 1 mort et 14 blessés à Kyiv, où l'électricité et l'eau sont coupées dans plusieurs quartiers, 1 mort et 5 blessés à Zaporijia. Deux autres trêves de 48 heures sont prévues.",
+      "titre": "Les frappes russes font au moins 5 morts et 20 blessés en Ukraine après l'expiration du cessez-le-feu de Noël",
+      "resume": "Page en anglais, titre traduit. À Kyiv, 1 mort et 14 blessés ; 2 morts à Sloviansk, 1 mort et 5 blessés à Zaporijia. Environ 3 000 immeubles de Kyiv sont sans chauffage, des centaines de milliers d'habitants sans électricité ni eau.",
       "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
     },
     {
@@ -114,7 +114,7 @@
       "nature": "evenement",
       "date": "2026-12-24",
       "theme": "meteo",
-      "gravite": "surveiller",
+      "gravite": "information",
       "portee": "Polynésie française",
       "autorite": "Ouest-France",
       "titre": "En Polynésie, alerte cyclonique levée face à la dépression Zita, mais la prudence est maintenue",
