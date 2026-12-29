@@ -370,8 +370,11 @@
    "signes": 778,
    "note": "Lot 3, ajouté le 7 décembre 2026 : le porteur passe à 4 Reels et 3 carrousels par semaine et choisit un Reel sur le sujet du carrousel n° 20 (reporté au mardi 22). Animation faite par Claude (pare-72h, branche reseaux-lot3, commit 6a593f6, reseaux/videos/, légende dans legendes.md). Page annoncée : /guides/reserves-une-semaine (en tête de « Vu dans nos vidéos » de /liens une fois la branche fusionnée ; sinon par « Que faire si… »). Conteneur d'essai accepté par Meta le 7 décembre (FINISHED en une minute environ, non publié).",
    "lot": 3,
-   "statut": "valide",
-   "valide_le": "2026-12-08"
+   "statut": "publie",
+   "valide_le": "2026-12-08",
+   "publie_le": "2026-12-29T12:17:51+01:00",
+   "lien": "https://www.instagram.com/reel/Dhh83hDhpWI/",
+   "media_id": "17961476916349276"
   },
   {
    "date": "2026-12-21",
