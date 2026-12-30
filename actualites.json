@@ -1,6 +1,17 @@
 {
-  "maj": "2026-12-29T05:15:46Z",
+  "maj": "2026-12-30T05:08:21Z",
   "entrees": [
+    {
+      "nature": "evenement",
+      "date": "2026-12-29",
+      "theme": "conflit",
+      "gravite": "grave",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Des frappes russes font trois morts dans le nord-est de l'Ukraine, alors que les deux camps prépareraient un échange de prisonniers",
+      "resume": "Page en anglais, titre traduit. Selon les autorités ukrainiennes, une attaque de drones russes tue trois personnes dans la région de Soumy. Un député russe annonce un échange de 700 prisonniers contre 700 les 30 et 31 décembre.",
+      "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-28",
@@ -36,6 +47,17 @@
     },
     {
       "nature": "evenement",
+      "date": "2026-12-27",
+      "theme": "conflit",
+      "gravite": "surveiller",
+      "portee": "Pologne",
+      "autorite": "Euronews",
+      "titre": "Le parquet donne de nouveaux détails après la chute d'un drone présumé russe en Pologne",
+      "resume": "Page en anglais, titre traduit. Le drone, probablement russe et dévié par l'armée ukrainienne selon le ministre de la Défense, est tombé le 26 décembre près de Hrubieszów ; le parquet relève des traces d'explosion possible. Aucun blessé.",
+      "url": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland"
+    },
+    {
+      "nature": "evenement",
       "date": "2026-12-26",
       "theme": "conflit",
       "gravite": "surveiller",
@@ -55,17 +77,6 @@
       "titre": "Les frappes russes font au moins 5 morts et 20 blessés en Ukraine après l'expiration du cessez-le-feu de Noël",
       "resume": "Page en anglais, titre traduit. À Kyiv, 1 mort et 14 blessés ; 2 morts à Sloviansk, 1 mort et 5 blessés à Zaporijia. Environ 3 000 immeubles de Kyiv sont sans chauffage, des centaines de milliers d'habitants sans électricité ni eau.",
       "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-26",
-      "theme": "meteo",
-      "gravite": "information",
-      "portee": "Allemagne et Autriche",
-      "autorite": "Euronews",
-      "titre": "Un avis de risque d'avalanche entraîne des fermetures de routes et isole des localités alpines",
-      "resume": "Page en anglais, titre traduit. Le service bavarois d'alerte déclare un risque d'avalanche de niveau 4 sur 5 au-dessus de 1 600 m ; 50 à 80 cm de neige fraîche sont attendus, plus d'un mètre par endroits. Routes fermées en Autriche.",
-      "url": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns"
     },
     {
       "nature": "evenement",
@@ -381,17 +392,6 @@
       "resume": "Page en anglais, titre traduit. À Molsheim (Bas-Rhin), les habitants ont dû se confiner le matin du 19 décembre ; la consigne a été levée en fin de matinée. Selon la préfecture, les fumées ne présentaient pas de risque de toxicité.",
       "url": "https://www.euronews.com/2026/12/19/five-injured-in-fire-at-safrans-seveso-classified-site-in-alsace",
       "guide": "etre-alerte"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-19",
-      "theme": "conflit",
-      "gravite": "grave",
-      "portee": "Ukraine",
-      "autorite": "Euronews",
-      "titre": "Un mort et sept blessés après une attaque russe de missiles et de drones dans le centre de l'Ukraine",
-      "resume": "Page en anglais, titre traduit. Le gouverneur de la région de Tcherkassy signale un mort, sept blessés et un site d'infrastructure critique endommagé. À Zaporijia, les secours comptent un mort et trois blessés, dont un enfant de cinq ans.",
-      "url": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
     },
     {
       "date": "2026-12-17",
