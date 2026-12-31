@@ -1,6 +1,71 @@
 {
-  "maj": "2026-12-30T05:08:21Z",
+  "maj": "2026-12-31T05:15:53Z",
   "entrees": [
+    {
+      "date": "2026-12-30",
+      "theme": "meteo",
+      "gravite": "surveiller",
+      "portee": "France",
+      "autorite": "Météo-France",
+      "titre": "Météo du Nouvel An : la tempête Eric traverse le pays",
+      "resume": "Pour le 1er janvier : rafales de 100 à 120 km/h sur les côtes, localement 130 km/h entre Bretagne et Cotentin, 90 à 100 km/h au nord d'une ligne Bordeaux Lyon ; neige possible à plus basse altitude vers le Nord-Est.",
+      "url": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays",
+      "guide": "tempete"
+    },
+    {
+      "date": "2026-12-30",
+      "theme": "meteo",
+      "gravite": "surveiller",
+      "portee": "Manche et mer du Nord",
+      "autorite": "Préfecture maritime de la Manche et de la mer du Nord",
+      "titre": "Tempête Eric : dégradation majeure des conditions météorologiques attendue ce vendredi 1ier janvier, appel à la plus grande vigilance des usagers de la mer et du littoral",
+      "resume": "Pic vers midi le 1er janvier, rafales jusqu'à 130 km/h, mer très forte à grosse, risque de vagues-submersion. Consignes : ne pas sortir en mer, ni baignade ni pêche à pied, rester loin des digues et falaises ; urgence en mer : 196.",
+      "url": "https://www.premar-manche.gouv.fr/communiques-presse/tempete-eric-degradation-majeure-des-conditions-meteorologiques-attendue-ce-vendredi-1ier-janvier-appel-a-la-plus-grande-vigilance-des-usagers-de-la-mer-et-du-littoral",
+      "guide": "tempete"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-30",
+      "theme": "conflit",
+      "gravite": "information",
+      "portee": "Ukraine",
+      "autorite": "Euronews",
+      "titre": "Le cessez-le-feu du Nouvel An entre la Russie et l'Ukraine, négocié par les États-Unis, entre en vigueur",
+      "resume": "Page en anglais, titre traduit. La trêve de 48 heures, deuxième des trois prévues, a commencé le 30 décembre à 22 h 01, heure de Paris, sur tout le territoire et la mer Noire selon Kyiv. 350 prisonniers échangés de chaque côté.",
+      "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-30",
+      "theme": "conflit",
+      "gravite": "grave",
+      "portee": "Ukraine et Russie",
+      "autorite": "CBS News (dépêche AP)",
+      "titre": "L'Ukraine et la Russie échangent des centaines de prisonniers de plus après une nuit de frappes meurtrières",
+      "resume": "Page en anglais, titre traduit. Selon M. Zelensky, environ 350 drones et 55 missiles russes visent énergie, chauffage et eau ; 420 000 foyers sans courant. En Russie, une frappe ukrainienne fait 10 morts à Lgov, selon le gouverneur.",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+      "nature": "evenement",
+      "date": "2026-12-30",
+      "theme": "infrastructures",
+      "gravite": "surveiller",
+      "portee": "France",
+      "autorite": "Ouest-France",
+      "titre": "Après une nouvelle série de cyberattaques, Sébastien Lecornu veut « accélérer la sécurisation des systèmes informatiques de l'État »",
+      "resume": "Les sites de l'Assemblée nationale et des législatives, défacés dans la nuit du 29 au 30, restaient bloqués le 30 en début d'après-midi. Le Premier ministre parle de cyberattaques « d'une ampleur et d'une intensité sans précédent ».",
+      "url": "https://www.ouest-france.fr/societe/cyberattaque/apres-une-nouvelle-serie-de-cyberattaques-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques-de-letat-449844be-044b-11f2-a857-f1736a6d7287"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "preparation",
+      "gravite": "information",
+      "portee": "France",
+      "autorite": "Premier ministre (info.gouv.fr)",
+      "titre": "Plan Vigipirate et Plan de défense et de sécurité nationale : maintien des niveaux d'alerte pour la période Hiver-Printemps 2027",
+      "resume": "Le plan Vigipirate reste au stade « vigilance renforcée » et le plan de défense et de sécurité nationale au niveau 4 pour la posture Hiver-Printemps 2027, en vigueur le 4 janvier 2027. Aucune consigne nouvelle pour la population.",
+      "url": "https://www.info.gouv.fr/communique/plan-vigipirate-et-plan-de-defense-et-de-securite-nationale-maintien-des-niveaux-d-alerte-pour-la-periode-hiver-printemps-2027"
+    },
     {
       "nature": "evenement",
       "date": "2026-12-29",
@@ -349,18 +414,6 @@
       "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
     },
     {
-      "nature": "evenement",
-      "date": "2026-12-20",
-      "theme": "meteo",
-      "gravite": "surveiller",
-      "portee": "France et Espagne",
-      "autorite": "Ouest-France",
-      "titre": "Dépression Diane : un disparu et un blessé en Espagne, légers dégâts en France malgré des rafales à plus de 120 km/h",
-      "resume": "Pas de dégâts majeurs en France. À Saint-Sébastien, un homme est porté disparu après être tombé dans l'Urumea, selon le gouvernement basque cité par l'AFP ; une personne est blessée à Barcelone.",
-      "url": "https://www.ouest-france.fr/meteo/tempete/depression-diane-un-disparu-et-un-blesse-en-espagne-legers-degats-en-france-malgre-des-rafales-a-plus-de-120-km-h-f0b6f456-fc90-11f1-ac39-07ca3283b1bc",
-      "guide": "tempete"
-    },
-    {
       "date": "2026-12-19",
       "theme": "infrastructures",
       "gravite": "information",
@@ -369,29 +422,6 @@
       "titre": "Les entreprises invitées à un grand ménage de sécurité numérique avant Noël",
       "resume": "Page en norvégien, titre traduit. Cinq conseils aux entreprises : faire le test « cybersjekk », mettre à jour, activer la double authentification et sauvegarder, limiter les accès, préparer un plan de crise, rejoindre son centre d'alerte.",
       "url": "https://regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-19",
-      "theme": "conflit",
-      "gravite": "grave",
-      "portee": "Roumanie, mer Noire",
-      "autorite": "ABC News (dépêche AP)",
-      "titre": "Le président roumain accuse la Russie d'attaques de drones contre trois navires en mer Noire",
-      "resume": "Page en anglais, titre traduit. Trois navires marchands sont touchés le 18 décembre près de Sulina, dans les eaux roumaines. L'équipage du pétrolier Oris Sofi est retrouvé au complet. La Russie a plusieurs fois démenti être impliquée.",
-      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
-    },
-    {
-      "nature": "evenement",
-      "date": "2026-12-19",
-      "theme": "infrastructures",
-      "gravite": "surveiller",
-      "portee": "France, Alsace",
-      "autorite": "Euronews (avec l'AFP)",
-      "titre": "Cinq blessés dans l'incendie d'un site Safran classé Seveso en Alsace",
-      "resume": "Page en anglais, titre traduit. À Molsheim (Bas-Rhin), les habitants ont dû se confiner le matin du 19 décembre ; la consigne a été levée en fin de matinée. Selon la préfecture, les fumées ne présentaient pas de risque de toxicité.",
-      "url": "https://www.euronews.com/2026/12/19/five-injured-in-fire-at-safrans-seveso-classified-site-in-alsace",
-      "guide": "etre-alerte"
     },
     {
       "date": "2026-12-17",

@@ -1,14 +1,14 @@
 {
-  "maj": "2026-12-30T05:09:26Z",
-  "releve": "2026-12-30",
+  "maj": "2026-12-31T05:17:52Z",
+  "releve": "2026-12-31",
   "annee": 2026,
   "valeurs": {
     "brent": {
-      "v": 96.1,
+      "v": 96,
       "environ": true,
-      "periode": "janvier au 22 décembre 2026",
+      "periode": "janvier au 29 décembre 2026",
       "source": {
-        "titre": "Prix quotidiens du Brent, du 2 janvier au 22 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
+        "titre": "Prix quotidiens du Brent, du 2 janvier au 29 décembre 2026 (EIA, via FRED, série DCOILBRENTEU)",
         "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       }
     },
@@ -33,24 +33,26 @@
     "energie": "Guerre en Iran et détroit d'Ormuz bloqué : baril autour de 96 $ en moyenne depuis janvier, stocks de gaz au plus bas depuis plus de dix ans.",
     "guerre-europe": "Pas de cessez-le-feu durable : trois trêves de 48 heures pour les fêtes. Le 23 décembre, la Finlande abat un missile russe, entré selon Moscou par défaillance technique. De janvier à novembre, 3 305 civils tués en Ukraine selon l'ONU.",
     "climat": "Crues historiques dans l'Ouest en février, épisodes méditerranéens à l'automne. Novembre est le premier mois au-dessus de +2 °C selon Copernicus. La COP31 d'Antalya s'achève le 22 novembre sans accord sur le climat.",
-    "conflits-monde": "Guerre en Iran depuis le 28 février et blocage du détroit d'Ormuz ; le 28 décembre, frappes américaines sur le port de La Havane. Les chiffres de l'année paraîtront à l'été 2027."
+    "conflits-monde": "Guerre en Iran depuis le 28 février et blocage du détroit d'Ormuz ; le 28 décembre, frappes américaines sur le port de La Havane. Les chiffres de l'année paraîtront à l'été 2027.",
+    "terrorisme": "Attentat déjoué à Paris en mars. Nouveau plan Vigipirate en juin : la France passe à « vigilance renforcée », stade maintenu le 29 décembre pour l'hiver et le printemps 2027.",
+    "cyberattaques": "Sabotage informatique de plus de 700 supermarchés en octobre, attribué à l'Iran, puis vague d'attaques contre des services de l'État en décembre. Les chiffres de l'ANSSI pour 2026 paraîtront au printemps 2027."
   },
   "actus": {
     "guerre-europe": [
       {
-        "date": "2026-12-29",
-        "texte": "Selon les autorités ukrainiennes, une attaque de drones russes tue trois personnes dans le district de Chostka, région de Soumy ; un drone a frappé près de l'entrée d'un abri. Un député russe annonce un échange de 700 prisonniers contre 700 les 30 et 31 décembre.",
+        "date": "2026-12-30",
+        "texte": "La trêve du Nouvel An, deuxième des trois trêves de 48 heures négociées par les États-Unis, commence le 30 décembre à 22 h 01, heure de Paris ; selon l'état-major ukrainien, elle couvre tout le territoire et la mer Noire. Le même jour, chaque camp rend 350 prisonniers, d'autres échanges sont prévus.",
         "source": {
-          "titre": "Des frappes russes font trois morts dans le nord-est de l'Ukraine, un échange de prisonniers en préparation (Euronews, 29 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+          "titre": "Le cessez-le-feu du Nouvel An entre la Russie et l'Ukraine entre en vigueur (Euronews, 30 décembre 2026)",
+          "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
         }
       },
       {
-        "date": "2026-12-29",
-        "texte": "Le président Zelensky affirme, d'après des renseignements, que la Russie a préparé environ 70 missiles pour une frappe massive avant la trêve du Nouvel An. Cette trêve de 48 heures, la deuxième des trois prévues, doit commencer le 30 décembre à 22 h 01, heure de Paris.",
+        "date": "2026-12-30",
+        "texte": "Avant la trêve, la Russie tire selon le président Zelensky environ 350 drones et 55 missiles sur l'énergie, le chauffage et l'eau : plus de 420 000 foyers sont privés de courant, 223 mineurs bloqués à Kryvyï Rih sont remontés sains et saufs. En Russie, une frappe ukrainienne fait 10 morts à Lgov, selon le gouverneur.",
         "source": {
-          "titre": "La Russie prépare une attaque massive avant la trêve du Nouvel An, selon Zelensky (Euronews, 29 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+          "titre": "L'Ukraine et la Russie échangent des centaines de prisonniers après une nuit de frappes meurtrières (CBS News et AP, 30 décembre 2026)",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
         }
       },
       {
@@ -80,11 +82,19 @@
     ],
     "climat": [
       {
-        "date": "2026-12-29",
-        "texte": "Météo-France annonce une perturbation le 30 décembre, avec des rafales de 70 à 90 km/h sur les côtes, puis de la neige en montagne le 31. Le 1er janvier pourrait être tempétueux : une dépression atlantique pourrait donner des rafales de plus de 100 km/h dans le Nord-Ouest, trajectoire encore incertaine.",
+        "date": "2026-12-30",
+        "texte": "Météo-France annonce le passage de la tempête Eric le 1er janvier : rafales de 100 à 120 km/h sur les côtes, localement 130 km/h entre la Bretagne et le Cotentin, 90 à 100 km/h au nord d'une ligne Bordeaux Lyon, très fortes pluies en Nouvelle-Aquitaine et neige possible à plus basse altitude vers le Nord-Est.",
         "source": {
-          "titre": "Météo très venteuse et pluvieuse pour le changement d'année (Météo-France, 28 décembre 2026, mis à jour le 29)",
-          "url": "https://meteofrance.com/actualites/meteo-tres-venteuse-et-pluvieuse-pour-le-changement-dannee"
+          "titre": "Météo du Nouvel An : la tempête Eric traverse le pays (Météo-France, mis à jour le 30 décembre 2026)",
+          "url": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "texte": "La préfecture maritime de la Manche attend le pic de la tempête vers midi le 1er janvier, avec des rafales jusqu'à 130 km/h, une mer très forte à grosse et un risque de vagues-submersion. Elle demande de ne pas sortir en mer, de renoncer à la baignade et à la pêche à pied et de rester loin des digues et des falaises.",
+        "source": {
+          "titre": "Tempête Eric : appel à la plus grande vigilance des usagers de la mer et du littoral (préfecture maritime de la Manche et de la mer du Nord, 30 décembre 2026)",
+          "url": "https://www.premar-manche.gouv.fr/communiques-presse/tempete-eric-degradation-majeure-des-conditions-meteorologiques-attendue-ce-vendredi-1ier-janvier-appel-a-la-plus-grande-vigilance-des-usagers-de-la-mer-et-du-littoral"
         }
       },
       {
@@ -93,14 +103,6 @@
         "source": {
           "titre": "Un avis de risque d'avalanche entraîne des fermetures de routes dans les Alpes (Euronews, 26 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns"
-        }
-      },
-      {
-        "date": "2026-12-26",
-        "texte": "En Équateur, des inondations et glissements de terrain font au moins 17 morts dans la province d'Esmeraldas, selon le gouvernement, qui relie ces pluies à El Niño. Le service national de gestion des risques compte 101 morts liés aux intempéries depuis le 29 août ; la principale raffinerie du pays est à l'arrêt.",
-        "source": {
-          "titre": "Inondations et glissements de terrain liés à El Niño en Équateur : au moins 17 morts (Euronews, 26 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
         }
       },
       {
@@ -122,11 +124,11 @@
     ],
     "energie": [
       {
-        "date": "2026-12-29",
-        "texte": "Le Brent recule de 0,87 % le 29 décembre, à 89,37 $ le baril, et le WTI à 78,93 $. L'agence britannique UKMTO a recensé quatre attaques contre des pétroliers dans le détroit d'Ormuz les 27 et 28 décembre. La frappe américaine sur La Havane n'a pas fait bouger les cours.",
+        "date": "2026-12-30",
+        "texte": "Le Brent recule de 2,62 % le 30 décembre, à 87,03 $ le baril, et le WTI à 76,36 $. Selon l'agence américaine EIA, les stocks commerciaux de brut des États-Unis ont augmenté de 5 millions de barils sur la semaine close le 25 décembre ; des analystes anticipent un excédent mondial de l'offre en 2027.",
         "source": {
-          "titre": "Le pétrole recule malgré de nouvelles attaques dans le détroit d'Ormuz (AFP, via Connaissance des énergies, 29 décembre 2026)",
-          "url": "https://www.connaissancedesenergies.org/afp/les-prix-du-petrole-baissent-malgre-les-tensions-persistantes-au-moyen-orient-261229"
+          "titre": "Le pétrole décroche face aux anticipations d'excédent mondial en 2027 (AFP, via Connaissance des énergies, 30 décembre 2026)",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-recule-les-attaques-au-moyen-orient-neclipsent-pas-les-perspectives-de-surplus-261230"
         }
       },
       {
@@ -206,6 +208,14 @@
     ],
     "conflits-monde": [
       {
+        "date": "2026-12-30",
+        "texte": "Selon l'agence britannique UKMTO, un pétrolier amarré à la raffinerie saoudienne de Jazan est touché par un projectile non identifié, une attaque revendiquée par les Houthis, et un second navire est visé au large des Émirats arabes unis.",
+        "source": {
+          "titre": "Le pétrole décroche face aux anticipations d'excédent mondial en 2027 (AFP, via Connaissance des énergies, 30 décembre 2026)",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-recule-les-attaques-au-moyen-orient-neclipsent-pas-les-perspectives-de-surplus-261230"
+        }
+      },
+      {
         "date": "2026-12-28",
         "texte": "Le 28 décembre, des frappes américaines visent une installation militaire et un chantier naval du port de La Havane ; le président cubain fait état d'un blessé. Le secrétaire général de l'ONU les juge contraires au droit international et appelle à la retenue. Cuba rompt ses relations diplomatiques avec les États-Unis.",
         "source": {
@@ -235,14 +245,6 @@
         "source": {
           "titre": "L'Iran affirme que quatre pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz (Euronews, 24 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-        }
-      },
-      {
-        "date": "2026-12-23",
-        "texte": "Au Soudan, plus de 378 000 personnes ont été déplacées dans l'État du Nil Bleu depuis le début de 2026, selon l'OIM, soit plus de 50 % de plus qu'au 25 novembre. Depuis avril 2023, la guerre a déplacé environ 13 millions de personnes, dont 8,7 millions à l'intérieur du pays.",
-        "source": {
-          "titre": "Soudan : 380 000 personnes déplacées par l'escalade, face à des besoins « colossaux » (ONU Info, 23 décembre 2026)",
-          "url": "https://news.un.org/en/story/2026/12/1169061"
         }
       }
     ],
@@ -290,6 +292,14 @@
     ],
     "cyberattaques": [
       {
+        "date": "2026-12-30",
+        "texte": "Dans la nuit du 29 au 30 décembre, les sites de l'Assemblée nationale et des élections législatives sont défacés puis rendus inaccessibles. Le Premier ministre parle d'une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent » et fixera dès janvier les priorités de cybersécurité de chaque ministre.",
+        "source": {
+          "titre": "Après une nouvelle série de cyberattaques, Sébastien Lecornu veut accélérer la sécurisation des systèmes de l'État (Ouest-France, 30 décembre 2026)",
+          "url": "https://www.ouest-france.fr/societe/cyberattaque/apres-une-nouvelle-serie-de-cyberattaques-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques-de-letat-449844be-044b-11f2-a857-f1736a6d7287"
+        }
+      },
+      {
         "date": "2026-12-29",
         "texte": "En Espagne, l'Agence fiscale signale un nouvel accès non autorisé le 26 décembre, deux semaines après un premier incident : noms, adresses fiscales et dates de naissance de contribuables ont pu être consultés. Elle met en garde contre de faux courriers réclamant des dettes ou des coordonnées bancaires.",
         "source": {
@@ -320,17 +330,17 @@
           "titre": "Connexions malveillantes vers le système de gestion des téléphones professionnels HESPERIS (ministère de l'Intérieur, 24 décembre 2026)",
           "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
         }
-      },
-      {
-        "date": "2026-12-22",
-        "texte": "Au Portugal, le Conseil supérieur de la sécurité du cyberespace constate une « aggravation significative » de la situation et active en mode alerte le cabinet de crise cyber. La banque publique Caixa Geral de Depósitos rétablit ses services après une cyberattaque ; selon elle, les dépôts ne sont pas touchés.",
-        "source": {
-          "titre": "Portugal : cabinet de crise activé face à une aggravation de la situation dans le cyberespace (Euronews en portugais, 22 décembre 2026)",
-          "url": "https://pt.euronews.com/2026/12/22/ataques-informaticos-ativado-gabinete-de-crise-perante-agravamento-significativo-da-situac"
-        }
       }
     ],
     "terrorisme": [
+      {
+        "date": "2026-12-29",
+        "texte": "Le Premier ministre maintient le plan Vigipirate au stade « vigilance renforcée » et le plan de défense et de sécurité nationale au niveau 4 pour la posture Hiver-Printemps 2027, en vigueur le 4 janvier. L'État se dit prêt à adapter les mesures si la situation évolue.",
+        "source": {
+          "titre": "Plan Vigipirate et plan de défense et de sécurité nationale : maintien des niveaux d'alerte pour l'hiver et le printemps 2027 (info.gouv.fr, 29 décembre 2026)",
+          "url": "https://www.info.gouv.fr/communique/plan-vigipirate-et-plan-de-defense-et-de-securite-nationale-maintien-des-niveaux-d-alerte-pour-la-periode-hiver-printemps-2027"
+        }
+      },
       {
         "date": "2026-12-22",
         "texte": "Par télégramme, le ministre de l'Intérieur, Laurent Nuñez, demande aux préfets de renforcer les mesures de sécurité pour les fêtes de fin d'année, autour des lieux de culte chrétiens et des rassemblements de Noël et du Nouvel An, face à une menace qu'il juge « particulièrement élevée et actuelle ».",
@@ -345,14 +355,6 @@
         "source": {
           "titre": "France : deux adolescents mis en examen pour un projet d'attaque contre le siège de LFI (Euronews, 20 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq"
-        }
-      },
-      {
-        "date": "2026-12-19",
-        "texte": "Berlin commémore les dix ans de l'attentat du 19 décembre 2016 contre le marché de Noël de Breitscheidplatz : douze personnes tuées, 67 blessées et une treizième victime décédée plus tard. Depuis, l'Allemagne a créé un service unique pour les victimes et un commissaire fédéral chargé de les aider.",
-        "source": {
-          "titre": "Attentat du marché de Noël de Berlin en 2016 : ce que vivent les victimes et leurs proches (Euronews en allemand, 19 décembre 2026)",
-          "url": "https://de.euronews.com/2026/12/19/anschlag-berliner-weihnachtsmarkt-2016-opfern-angehorigen"
         }
       },
       {
@@ -375,43 +377,43 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2026-12-30",
-      "texte": "Les frappes russes se poursuivent avant la trêve du Nouvel An : selon les autorités ukrainiennes, une attaque de drones a fait 3 morts dans la région de Soumy le 28 décembre. Le président Zelensky affirme que la Russie a préparé environ 70 missiles pour une frappe massive avant la trêve, qui doit commencer le 30 décembre à 22 h 01, heure de Paris. Un échange de 700 prisonniers contre 700 est annoncé côté russe. En Pologne, un drone probablement russe est tombé près de la frontière, sans blessé. Le palier « guerre ouverte » reste le plus haut : le score ne change pas.",
-      "aSurveiller": "Une frappe massive avant la trêve du Nouvel An, le respect de cette trêve, l'échange de prisonniers annoncé et les suites des enquêtes polonaise et finlandaise sur le drone et le missile."
+      "date": "2026-12-31",
+      "texte": "La trêve du Nouvel An, deuxième des trois trêves de 48 heures négociées par les États-Unis, a commencé le 30 décembre à 22 h 01 et doit durer jusqu'au 1er janvier à la même heure. Elle a été précédée d'une nuit de frappes russes sur l'énergie, qui a privé plus de 420 000 foyers de courant, et d'une frappe ukrainienne meurtrière à Lgov, en Russie. Les deux camps échangent des centaines de prisonniers. Une trêve de deux jours n'est pas un cessez-le-feu durable : le palier « guerre ouverte » reste le plus haut et le score ne change pas.",
+      "aSurveiller": "Le respect de la trêve jusqu'au 1er janvier à 22 h 01, la fin de l'échange de prisonniers, une reprise des frappes après la trêve et la troisième trêve prévue du 6 au 8 janvier."
     },
     "climat": {
-      "date": "2026-12-30",
-      "texte": "Météo-France annonce un changement d'année venteux et pluvieux : perturbation le 30 décembre avec des rafales de 70 à 90 km/h sur les côtes, neige en montagne le 31, puis une dépression atlantique qui pourrait donner le 1er janvier des rafales de plus de 100 km/h dans le Nord-Ouest, trajectoire encore incertaine. Les pages consultées ce matin ne signalent aucune vigilance orange ou rouge. Selon l'OMM, El Niño devrait rester très fort jusqu'en mars. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
-      "aSurveiller": "Les vigilances vent et vagues-submersion de Météo-France pour le 1er janvier, la neige en montagne pendant les vacances et le bilan annuel 2026 de Copernicus, en janvier."
+      "date": "2026-12-31",
+      "texte": "La tempête Eric doit traverser la France le 1er janvier : Météo-France prévoit jusqu'à 130 km/h sur les côtes entre la Bretagne et le Cotentin, 90 à 100 km/h au nord d'une ligne Bordeaux Lyon, de très fortes pluies en Nouvelle-Aquitaine et de la neige à plus basse altitude vers le Nord-Est. La préfecture maritime de la Manche demande de ne pas sortir en mer. Les couleurs de vigilance du 1er janvier sont à suivre sur la carte de Météo-France. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Les vigilances vent, vagues-submersion et neige-verglas de Météo-France pour le 1er janvier et le week-end, et le bilan annuel 2026 de Copernicus en janvier."
     },
     "energie": {
-      "date": "2026-12-30",
-      "texte": "La série de référence du Brent s'arrête toujours au 22 décembre : la moyenne depuis janvier reste à 96,1 $ le baril et le score ne change pas. Le 29 décembre, le Brent a reculé à 89,37 $, malgré quatre attaques contre des pétroliers dans le détroit d'Ormuz recensées par l'agence britannique UKMTO les 27 et 28 décembre. En Allemagne, la fin du rabais d'État sur les carburants, le 31 décembre, doit relever les prix d'environ 17 centimes par litre selon l'ADAC. En France, 97 % des stations étaient normalement approvisionnées le 24 décembre.",
-      "aSurveiller": "Les cours du pétrole après les fêtes, les attaques contre les navires du Golfe, la consommation d'énergie pendant les épisodes de froid et l'avis du groupe européen de coordination pour le gaz mi-janvier."
+      "date": "2026-12-31",
+      "texte": "Avec les cours publiés jusqu'au 29 décembre, la moyenne du Brent depuis janvier passe de 96,1 à 96,0 $ le baril : le score bouge à peine. Le 30 décembre, le Brent a reculé à 87,03 $, les marchés anticipant un excédent mondial de l'offre en 2027, malgré de nouvelles attaques contre des navires autour de la péninsule arabique. En Allemagne, la fin du rabais d'État sur les carburants, le 31 décembre, doit relever les prix d'environ 17 centimes par litre selon l'ADAC. Les stocks de gaz de l'Union restent bas.",
+      "aSurveiller": "Les cours du pétrole en début d'année, les attaques contre les navires du Golfe et de la mer Rouge, la consommation d'énergie avec le froid annoncé pour le week-end et l'avis du groupe européen de coordination pour le gaz mi-janvier."
     },
     "epidemies": {
-      "date": "2026-12-30",
-      "texte": "La grippe est en épidémie dans toutes les régions de l'Hexagone, et Santé publique France attendait le 23 décembre une hausse des soins en ville et à l'hôpital dans les deux semaines. Près de la frontière, à Bâle, 73 personnes ont été placées en quarantaine après trois cas de rougeole. En RDC, l'ECDC compte 13 759 cas confirmés d'Ebola au 22 décembre et juge le risque très faible pour la population de l'Union ; l'urgence de portée internationale déclarée par l'OMS en mai n'a pas été levée. Le score ne change pas.",
-      "aSurveiller": "La pression de la grippe sur les hôpitaux pendant les fêtes, le prochain bulletin de Santé publique France, d'éventuels nouveaux cas de rougeole autour de Bâle et la riposte contre Ebola en RDC."
+      "date": "2026-12-31",
+      "texte": "Les pages officielles consultées ce matin n'apportent pas de fait nouveau. Selon Santé publique France, toutes les régions de l'Hexagone étaient en épidémie de grippe au 23 décembre. À Bâle, 73 personnes avaient été placées en quarantaine après trois cas de rougeole. En RDC, l'ECDC comptait 13 759 cas confirmés d'Ebola au 22 décembre et juge le risque très faible pour la population de l'Union ; l'urgence de portée internationale déclarée par l'OMS en mai n'a pas été levée. Le score ne change pas.",
+      "aSurveiller": "La pression de la grippe et de la bronchiolite sur les hôpitaux pendant les fêtes, le prochain bulletin de Santé publique France, la rougeole autour de Bâle et la riposte contre Ebola en RDC."
     },
     "conflits-monde": {
-      "date": "2026-12-30",
-      "texte": "Après les frappes américaines du 28 décembre sur le port de La Havane, le secrétaire général de l'ONU les juge contraires au droit international et appelle à la retenue ; Cuba rompt ses relations diplomatiques avec Washington et le Conseil de sécurité s'est réuni le 29 décembre. Autour d'Ormuz, l'agence britannique UKMTO a recensé quatre attaques contre des pétroliers les 27 et 28 décembre. Au Soudan, l'ONU signale toujours des déplacements massifs. Le score ne bouge pas : il repose sur les chiffres annuels de 2025.",
-      "aSurveiller": "Une riposte cubaine ou de nouvelles frappes américaines, les suites au Conseil de sécurité, une escalade au Liban et la navigation dans le détroit d'Ormuz et le golfe d'Oman."
+      "date": "2026-12-31",
+      "texte": "Les attaques contre les navires se poursuivent autour de la péninsule arabique : selon l'agence britannique UKMTO, un pétrolier a été touché le 30 décembre à la raffinerie saoudienne de Jazan, attaque revendiquée par les Houthis, et un autre navire visé au large des Émirats. Après les frappes américaines du 28 décembre sur le port de La Havane, Cuba a rompu ses relations diplomatiques avec Washington. Le score ne bouge pas : il repose sur les chiffres annuels de 2025, ceux de 2026 paraîtront à l'été 2027.",
+      "aSurveiller": "Une riposte cubaine ou de nouvelles frappes américaines, la navigation dans le détroit d'Ormuz et en mer Rouge, et une escalade au Liban."
     },
     "nucleaire": {
-      "date": "2026-12-30",
-      "texte": "Aucun fait nouveau ne change la situation ce matin : plus aucun traité ne limite les arsenaux russe et américain depuis février, Moscou juge non réunies les conditions d'une reprise du dialogue stratégique avec Washington, et aucun inspecteur de l'AIEA n'est présent en Iran selon l'agence atomique iranienne. Le Bulletin des scientifiques atomistes dévoilera le 26 janvier le réglage 2027 de l'horloge de l'Apocalypse, aujourd'hui à 85 secondes de minuit. D'ici là, le score ne change pas.",
+      "date": "2026-12-31",
+      "texte": "Les recherches de ce matin n'apportent pas de fait nouveau : plus aucun traité ne limite les arsenaux russe et américain depuis février, et Moscou juge non réunies les conditions d'une reprise du dialogue stratégique avec Washington. Aucun inspecteur de l'AIEA n'est présent en Iran selon l'agence atomique iranienne. Le Bulletin des scientifiques atomistes dévoilera le 26 janvier le réglage 2027 de l'horloge de l'Apocalypse, aujourd'hui à 85 secondes de minuit. D'ici là, le score ne change pas.",
       "aSurveiller": "Le réglage de l'horloge de l'Apocalypse le 26 janvier, l'alimentation électrique de la centrale de Zaporijia pendant les frappes et une reprise du dialogue russo-américain sur les armements."
     },
     "cyberattaques": {
-      "date": "2026-12-30",
-      "texte": "Les incidents se poursuivent pendant les fêtes. En Espagne, l'Agence fiscale signale un nouvel accès non autorisé à des données de contribuables et met en garde contre de faux courriers. En France, le paiement en ligne des amendes reste suspendu ; selon l'AFP, l'administration fiscale accorde un délai de tolérance, et le paiement reste possible par chèque, par téléphone ou chez un buraliste. Pour un foyer, le risque concret reste la panne d'un service ou une fraude qui exploite des données volées. Le score, fondé sur le bilan annuel de l'ANSSI, ne change pas.",
-      "aSurveiller": "La reprise du paiement en ligne des amendes, les suites de l'enquête sur le système HESPERIS du ministère de l'Intérieur, les fraudes par faux courriers et le Panorama 2026 de l'ANSSI."
+      "date": "2026-12-31",
+      "texte": "La série d'attaques contre des services de l'État continue : dans la nuit du 29 au 30 décembre, les sites de l'Assemblée nationale et des élections législatives ont été défacés puis rendus inaccessibles. Le Premier ministre parle d'une vague sans précédent et fixera en janvier les priorités de cybersécurité de chaque ministre. Pour un foyer, le risque concret reste la panne d'un service en ligne ou une fraude par faux courriers qui exploite des données volées. Le score, fondé sur le bilan annuel de l'ANSSI, ne change pas.",
+      "aSurveiller": "Le retour des sites visés et du paiement en ligne des amendes, les priorités de cybersécurité annoncées pour janvier, les fraudes par faux courriers et le Panorama 2026 de l'ANSSI."
     },
     "terrorisme": {
-      "date": "2026-12-30",
-      "texte": "Les recherches de ce matin ne font apparaître aucun attentat dans l'Union depuis Noël. Selon un communiqué de Matignon rapporté par l'AFP le 29 décembre, le plan Vigipirate reste au stade « vigilance renforcée » pour l'hiver et le printemps 2027, jusqu'à l'élection présidentielle, l'État se disant prêt à adapter les mesures. Le ministre de l'Intérieur a demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements des fêtes. Le score ne change pas.",
+      "date": "2026-12-31",
+      "texte": "Le Premier ministre a maintenu le 29 décembre le plan Vigipirate au stade « vigilance renforcée » pour la posture Hiver-Printemps 2027, qui entre en vigueur le 4 janvier ; l'État se dit prêt à adapter les mesures. Le ministre de l'Intérieur avait demandé le 22 décembre aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements des fêtes. Les recherches de ce matin ne font apparaître aucun attentat dans l'Union depuis Noël. Le score ne change pas.",
       "aSurveiller": "La sécurité des rassemblements de la Saint-Sylvestre, un changement de stade du plan Vigipirate et les suites judiciaires des projets d'attentats déjoués."
     }
   },
@@ -1071,6 +1073,20 @@
         "terrorisme": 40,
         "climat": 50,
         "energie": 57.71,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "global": 65.77,
+      "dimensions": {
+        "guerre-europe": 90,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.67,
         "epidemies": 25
       }
     }
