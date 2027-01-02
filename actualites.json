@@ -1,17 +1,37 @@
 {
-  "maj": "2027-01-01T05:15:02Z",
+  "maj": "2027-01-02T05:15:01Z",
   "entrees": [
     {
-      "nature": "evenement",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "theme": "meteo",
       "gravite": "alerte",
       "portee": "France",
-      "autorite": "Ouest-France",
-      "titre": "Tempête Éric : la vigilance orange étendue à 63 départements pour vendredi selon Météo France",
-      "resume": "Selon Météo-France, 63 départements sont en vigilance orange le 1er janvier, dont 52 pour le vent. Le ministre de l'Intérieur demande d'éviter les déplacements non indispensables ; TER interrompus en Bretagne, aucun train en Normandie.",
-      "url": "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-forts-vents-pluies-intenses-plus-de-la-moitie-de-lhexagone-placee-en-vigilance-orange-demain-37d1f7ed-a603-4ef2-8cbf-b91c2cd6cb4d",
-      "guide": "tempete"
+      "autorite": "Préfecture de la Gironde",
+      "titre": "Le département de la Gironde est placé en vigilance ROUGE pluie-inondation",
+      "resume": "Vigilance rouge pluie-inondation à partir du 1er janvier à 18 h : 100 à 120 mm de pluie, localement 150 mm. La préfète demande d'éviter tout déplacement et de ne jamais s'engager à pied ou en voiture sur une voie immergée.",
+      "url": "https://www.gironde.gouv.fr/actualites/securite/le-departement-de-la-gironde-est-place-en-vigilance-rouge-pluie-inondation",
+      "guide": "inondation"
+    },
+    {
+      "nature": "evenement",
+      "date": "2027-01-01",
+      "theme": "conflit",
+      "gravite": "grave",
+      "portee": "Ukraine et Russie",
+      "autorite": "CBS News (dépêche AP)",
+      "titre": "L'Ukraine accuse la Russie d'avoir tué 6 personnes pendant la trêve du Nouvel An, les deux camps dénonçant des violations",
+      "resume": "Page en anglais, titre traduit. Selon l'état-major ukrainien, les attaques russes font 6 morts et 15 blessés pendant la trêve ; Kyiv dénonce plus de 5 700 violations, Moscou plus de 4 000. Une trêve est prévue du 6 au 8 janvier.",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+    },
+    {
+      "date": "2026-12-31",
+      "theme": "infrastructures",
+      "gravite": "surveiller",
+      "portee": "France",
+      "autorite": "Ministère de l'Intérieur",
+      "titre": "Cybersécurité : le ministre de l’Intérieur décide la suspension temporaire de plusieurs services numériques à titre préventif",
+      "resume": "Face à une menace cyber « d'une intensité exceptionnelle », le ministère met en maintenance plusieurs téléservices, dont la plupart de ceux de France Titres (ANTS) et de l'ANTAI. Remise en service progressive, sans date annoncée.",
+      "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/cybersecurite-ministre-de-linterieur-decide-suspension-temporaire-de-plusieurs-services-numeriques-a"
     },
     {
       "date": "2026-12-31",
@@ -48,7 +68,7 @@
     {
       "date": "2026-12-31",
       "theme": "meteo",
-      "gravite": "alerte",
+      "gravite": "surveiller",
       "portee": "France",
       "autorite": "Météo-France",
       "titre": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end",
@@ -75,17 +95,6 @@
       "titre": "Réouverture des services de télépaiement des amendes et des forfais de post-stationnement",
       "resume": "Le paiement en ligne des amendes, suspendu le 24 décembre sur soupçon de fuite, est rétabli depuis le 30 décembre ; aucune donnée personnelle compromise selon l'enquête. 12 jours de plus si l'échéance tombait pendant la coupure.",
       "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/reouverture-des-services-de-telepaiement-des-amendes-et-des-forfais-de-post-stationnement"
-    },
-    {
-      "date": "2026-12-30",
-      "theme": "meteo",
-      "gravite": "alerte",
-      "portee": "Manche et mer du Nord",
-      "autorite": "Préfecture maritime de la Manche et de la mer du Nord",
-      "titre": "Tempête Eric : dégradation majeure des conditions météorologiques attendue ce vendredi 1ier janvier, appel à la plus grande vigilance des usagers de la mer et du littoral",
-      "resume": "Pic vers midi le 1er janvier, rafales jusqu'à 130 km/h, mer très forte à grosse, risque de vagues-submersion. Consignes : ne pas sortir en mer, ni baignade ni pêche à pied, rester loin des digues et falaises ; urgence en mer : 196.",
-      "url": "https://www.premar-manche.gouv.fr/communiques-presse/tempete-eric-degradation-majeure-des-conditions-meteorologiques-attendue-ce-vendredi-1ier-janvier-appel-a-la-plus-grande-vigilance-des-usagers-de-la-mer-et-du-littoral",
-      "guide": "tempete"
     },
     {
       "nature": "evenement",

@@ -1,6 +1,6 @@
 {
-  "maj": "2027-01-01T05:17:35Z",
-  "releve": "2027-01-01",
+  "maj": "2027-01-02T05:17:34Z",
+  "releve": "2027-01-02",
   "annee": 2026,
   "valeurs": {
     "brent": {
@@ -40,6 +40,14 @@
   "actus": {
     "guerre-europe": [
       {
+        "date": "2027-01-01",
+        "texte": "Selon l'état-major ukrainien, les attaques russes ont fait 6 morts et 15 blessés pendant la trêve du Nouvel An. Kyiv dénonce plus de 5 700 violations, surtout par drones sur le front, et Moscou plus de 4 000. Une troisième trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+        "source": {
+          "titre": "L'Ukraine accuse la Russie d'avoir tué 6 personnes pendant la trêve du Nouvel An (CBS News, dépêche AP, 1er janvier 2027)",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+        }
+      },
+      {
         "date": "2026-12-31",
         "texte": "Chaque camp remet 350 prisonniers le 30 puis le 31 décembre, soit 1 400 combattants échangés en deux jours sous médiation américaine. La trêve du Nouvel An semble globalement tenir : Moscou dit compter 420 violations ukrainiennes tout en notant une baisse des tirs.",
         "source": {
@@ -53,14 +61,6 @@
         "source": {
           "titre": "La Russie et l'Ukraine entrent dans un cessez-le-feu de deux jours pour le Nouvel An (ABC News, dépêche AP, 31 décembre 2026)",
           "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
-        }
-      },
-      {
-        "date": "2026-12-30",
-        "texte": "Selon le président Zelensky, la Russie tire plus de 50 missiles et environ 350 drones sur l'énergie, le chauffage et l'eau avant la trêve. Kharkiv signale une panne totale ; à Kyiv, les coupures tournantes atteignent 21 heures par jour et le service des eaux conseille au moins trois jours de réserves par personne.",
-        "source": {
-          "titre": "La Russie a tiré plus de 50 missiles sur l'Ukraine, selon Zelensky (Euronews, 30 décembre 2026)",
-          "url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce"
         }
       },
       {
@@ -82,11 +82,19 @@
     ],
     "climat": [
       {
-        "date": "2026-12-31",
-        "texte": "Selon Météo-France, 63 départements sont en vigilance orange pour le 1er janvier, dont 52 pour le vent. Le ministre de l'Intérieur demande d'éviter les déplacements non indispensables et de suivre les consignes des préfets ; les TER sont interrompus en Bretagne et aucun train ne circule en Normandie.",
+        "date": "2027-01-01",
+        "texte": "La Gironde passe en vigilance rouge pluie-inondation le 1er janvier à 18 h, avec 100 à 120 mm de pluie attendus au sud du département, localement 150 mm. La préfète demande d'éviter tout déplacement, de ne jamais s'engager sur une voie immergée et de prévoir éclairage de secours et réserve d'eau potable.",
         "source": {
-          "titre": "Tempête Éric : la vigilance orange étendue à 63 départements pour vendredi selon Météo France (Ouest-France, 31 décembre 2026)",
-          "url": "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-forts-vents-pluies-intenses-plus-de-la-moitie-de-lhexagone-placee-en-vigilance-orange-demain-37d1f7ed-a603-4ef2-8cbf-b91c2cd6cb4d"
+          "titre": "Le département de la Gironde est placé en vigilance rouge pluie-inondation (préfecture de la Gironde, 1er janvier 2027)",
+          "url": "https://www.gironde.gouv.fr/actualites/securite/le-departement-de-la-gironde-est-place-en-vigilance-rouge-pluie-inondation"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "texte": "Le soir du 1er janvier, après le passage de la tempête Éric, près de 90 000 foyers sont privés d'électricité en Bretagne. Des dizaines d'équipes d'Enedis y sont déployées pour rétablir le courant.",
+        "source": {
+          "titre": "En Bretagne, les techniciens d'Enedis mobilisés après la tempête Éric (Ouest-France, 1er janvier 2027)",
+          "url": "https://www.ouest-france.fr/meteo/tempete/reportage-attention-en-redescendant-en-bretagne-les-techniciens-denedis-mobilises-apres-la-tempete-eric-677e8a7a-0602-11f2-8f3f-4b9fb244b22a"
         }
       },
       {
@@ -95,14 +103,6 @@
         "source": {
           "titre": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end (Météo-France, 31 décembre 2026)",
           "url": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays"
-        }
-      },
-      {
-        "date": "2026-12-30",
-        "texte": "La préfecture maritime de la Manche attend le pic de la tempête vers midi le 1er janvier, avec des rafales jusqu'à 130 km/h, une mer très forte à grosse et un risque de vagues-submersion. Elle demande de ne pas sortir en mer, de renoncer à la baignade et à la pêche à pied et de rester loin des digues et des falaises.",
-        "source": {
-          "titre": "Tempête Eric : appel à la plus grande vigilance des usagers de la mer et du littoral (préfecture maritime de la Manche et de la mer du Nord, 30 décembre 2026)",
-          "url": "https://www.premar-manche.gouv.fr/communiques-presse/tempete-eric-degradation-majeure-des-conditions-meteorologiques-attendue-ce-vendredi-1ier-janvier-appel-a-la-plus-grande-vigilance-des-usagers-de-la-mer-et-du-littoral"
         }
       },
       {
@@ -285,6 +285,14 @@
     "cyberattaques": [
       {
         "date": "2026-12-31",
+        "texte": "Face à une menace cyber « d'une intensité exceptionnelle », le ministère de l'Intérieur met en maintenance, à titre préventif, plusieurs de ses téléservices, dont la plupart de ceux de France Titres (ANTS) et de l'ANTAI. Leur remise en service sera progressive, sans date annoncée.",
+        "source": {
+          "titre": "Cybersécurité : suspension temporaire de plusieurs services numériques à titre préventif (ministère de l'Intérieur, 31 décembre 2026)",
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/cybersecurite-ministre-de-linterieur-decide-suspension-temporaire-de-plusieurs-services-numeriques-a"
+        }
+      },
+      {
+        "date": "2026-12-31",
         "texte": "Le ministère de l'Intérieur annonce un incident de sécurité à France Titres (ANTS) le 30 décembre : des données personnelles de ses services en ligne apparaissent compromises et tout le site est suspendu. Aucune démarche n'est demandée aux usagers, invités à se méfier des SMS, appels et courriels suspects.",
         "source": {
           "titre": "France Titres : suspension temporaire du site des services en ligne à la suite d'un incident de sécurité (ministère de l'Intérieur, 31 décembre 2026)",
@@ -305,14 +313,6 @@
         "source": {
           "titre": "Une banque néerlandaise suspend les ouvertures de compte face à la menace cybercriminelle (Euronews, 31 décembre 2026)",
           "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat"
-        }
-      },
-      {
-        "date": "2026-12-30",
-        "texte": "Le paiement en ligne des amendes, suspendu le 24 décembre sur soupçon de fuite de données, est rétabli le 30 décembre ; selon l'enquête, aucune donnée personnelle des usagers n'a été compromise. Ceux dont l'échéance tombait pendant la coupure ont 12 jours de plus.",
-        "source": {
-          "titre": "Réouverture des services de télépaiement des amendes et des forfaits de post-stationnement (ministère de l'Intérieur, 30 décembre 2026)",
-          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/reouverture-des-services-de-telepaiement-des-amendes-et-des-forfais-de-post-stationnement"
         }
       },
       {
@@ -369,44 +369,44 @@
   },
   "analyses": {
     "guerre-europe": {
-      "date": "2027-01-01",
-      "texte": "La trêve du Nouvel An, commencée le 30 décembre à 22 h 01 pour 48 heures, semble globalement tenir : Moscou dit compter 420 violations mais note une baisse des tirs, et les deux camps ont échangé 1 400 prisonniers en deux jours. Elle a été précédée de frappes massives sur l'énergie ukrainienne, qui ont plongé Kharkiv dans le noir, et d'une attaque meurtrière à Lgov, en Russie. Une trêve de deux jours n'est pas un cessez-le-feu durable : le palier « guerre ouverte » reste le plus haut et le score ne change pas.",
-      "aSurveiller": "La fin de la trêve le 1er janvier à 22 h 01, une reprise des frappes, l'échange de prisonniers prévu vers le 7 janvier et le point de décembre de la mission de l'ONU sur les civils tués."
+      "date": "2027-01-02",
+      "texte": "La trêve du Nouvel An a pris fin le 1er janvier à 22 h 01, heure de Paris, et des alertes aux missiles ont aussitôt été déclenchées à Kyiv. Selon l'armée ukrainienne, les attaques russes ont fait 6 morts pendant ces deux jours ; chaque camp accuse l'autre de milliers de violations, mais le commandement américain en Europe n'a relevé aucune frappe majeure à longue portée. Une troisième trêve est prévue du 6 au 8 janvier. Ces pauses de deux jours ne font pas un cessez-le-feu durable : le palier « guerre ouverte » reste le plus haut et le score ne change pas.",
+      "aSurveiller": "Une reprise des frappes sur l'énergie ukrainienne, la trêve du Noël orthodoxe du 6 au 8 janvier, l'échange de prisonniers prévu vers le 7 janvier et le point de décembre de l'ONU sur les civils tués."
     },
     "climat": {
-      "date": "2027-01-01",
-      "texte": "La tempête Eric traverse la France ce 1er janvier : selon Météo-France, 63 départements sont en vigilance orange, surtout pour le vent, avec des rafales jusqu'à 130 km/h sur les côtes, de très fortes pluies du nord de l'Aquitaine au Limousin et de la neige abondante sur les massifs de l'Est. Les autorités demandent d'éviter les déplacements non indispensables et de suivre les consignes des préfets. Le temps reste perturbé tout le week-end. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
-      "aSurveiller": "Le bilan de la tempête Eric (coupures de courant, dégâts), les vigilances pluie-inondation, crues et neige-verglas du week-end, et le bilan annuel 2026 de Copernicus attendu en janvier."
+      "date": "2027-01-02",
+      "texte": "La tempête Éric a traversé la France le 1er janvier : selon le Premier ministre, 550 000 foyers ont été privés d'électricité, et l'AFP compte cinq blessés, dont deux graves. La Gironde et les Landes sont en vigilance rouge pluie-inondation jusqu'à ce samedi matin, avec localement 150 mm de pluie attendus. Le temps reste perturbé ce week-end, avec de la neige en montagne puis des gelées dimanche. Le score, fondé sur le réchauffement mesuré par Copernicus, ne change pas.",
+      "aSurveiller": "Les crues des rivières du Sud-Ouest après ces pluies, le retour du courant dans les foyers touchés, la neige et le verglas de dimanche et le bilan annuel 2026 de Copernicus attendu en janvier."
     },
     "energie": {
-      "date": "2027-01-01",
-      "texte": "Le pétrole a fini l'année en hausse : le 31 décembre, le Brent gagnait plus de 5 % en séance, à 88,83 $, après de nouvelles attaques contre des navires autour de la péninsule arabique, soit environ 46 % sur l'année. Avec les cours publiés par FRED jusqu'au 29 décembre, sa moyenne de 2026 reste à 96 $ : le score ne change pas. En France, 2 % des stations manquent d'au moins un carburant et le prix repère du gaz augmente de 3,9 % au 1er janvier. Les stocks de gaz de l'Union restent bas.",
-      "aSurveiller": "Les cours du pétrole en début d'année, la navigation dans le détroit d'Ormuz, la consommation d'énergie avec le froid annoncé dimanche et l'avis du groupe européen de coordination pour le gaz mi-janvier."
+      "date": "2027-01-02",
+      "texte": "Les marchés étaient fermés le 1er janvier. Le pétrole a fini 2026 en hausse d'environ 46 % : le 31 décembre au matin, le Brent gagnait plus de 5 %, à 88,83 $, après de nouvelles attaques contre des navires autour de la péninsule arabique. Avec les cours publiés par FRED jusqu'au 29 décembre, sa moyenne de l'année reste à 96 $ : le score ne change pas. La tempête Éric a privé d'électricité 550 000 foyers le 1er janvier, selon le Premier ministre. Les stocks de gaz de l'Union restent bas.",
+      "aSurveiller": "Les cours du pétrole à la reprise des marchés le 4 janvier, la navigation dans le détroit d'Ormuz, la consommation d'énergie avec le froid de dimanche et l'avis du groupe européen de coordination pour le gaz mi-janvier."
     },
     "epidemies": {
-      "date": "2027-01-01",
-      "texte": "En France, l'épidémie de grippe touche toute la métropole mais commence à reculer en ville, selon Santé publique France ; la bronchiolite progresse encore et le covid-19 baisse. L'OMS suit trois cas de MERS en Chine, sans cas secondaire parmi 367 contacts. En RDC, l'ECDC comptait 13 759 cas confirmés d'Ebola au 22 décembre et juge le risque très faible pour l'Union ; l'urgence de portée internationale déclarée par l'OMS en mai n'a pas été levée. Le score ne change pas.",
+      "date": "2027-01-02",
+      "texte": "Rien de nouveau depuis la veille. En France, selon le bulletin du 30 décembre de Santé publique France, la grippe touche toute la métropole mais recule en ville, la bronchiolite progresse et le covid-19 baisse. L'OMS suit trois cas de MERS en Chine, sans cas secondaire. En RDC, l'ECDC juge le risque lié à Ebola très faible pour l'Union ; l'urgence de portée internationale déclarée par l'OMS en mai n'a pas été levée. Le score ne change pas.",
       "aSurveiller": "La grippe et la bronchiolite à l'hôpital après les fêtes, le prochain bulletin de Santé publique France, la rougeole autour de Bâle et la riposte contre Ebola en RDC."
     },
     "conflits-monde": {
-      "date": "2027-01-01",
-      "texte": "Les attaques contre la navigation continuent autour de la péninsule arabique : l'armée iranienne affirme que 13 pétroliers ont heurté des mines près d'Ormuz en deux nuits, sans confirmation indépendante, et les Houthis disent avoir visé des sites saoudiens. Selon la presse américaine, de nouvelles frappes contre l'Iran sont à l'étude. Au Soudan, les frappes de drones s'étendent à Gedaref ; au Liban, la FINUL commence son retrait. Le score repose sur les chiffres annuels de 2025 : ceux de 2026 paraîtront à l'été 2027.",
+      "date": "2027-01-02",
+      "texte": "Les attaques contre la navigation se sont poursuivies jusqu'au 31 décembre autour de la péninsule arabique : l'armée iranienne affirme que 13 pétroliers ont heurté des mines près d'Ormuz en deux nuits, sans confirmation indépendante, et les Houthis disent avoir visé des sites saoudiens. Selon la presse américaine, de nouvelles frappes contre l'Iran sont à l'étude, sans décision annoncée. Au Soudan, les frappes de drones s'étendent à Gedaref ; au Liban, la FINUL entame son retrait. Le score repose sur les chiffres annuels de 2025 : ceux de 2026 paraîtront à l'été 2027.",
       "aSurveiller": "Une décision américaine de frapper de nouveau l'Iran, la navigation dans le détroit d'Ormuz et en mer Rouge, le retrait de la FINUL au Liban et la situation à Cuba."
     },
     "nucleaire": {
-      "date": "2027-01-01",
-      "texte": "Pas de fait nouveau sur le contrôle des armements : plus aucun traité ne limite les arsenaux russe et américain depuis février, et Moscou lie une reprise du dialogue stratégique aux progrès de la médiation sur l'Ukraine. La Corée du Nord annonce vouloir élargir encore ses forces nucléaires. Aucun inspecteur de l'AIEA n'est présent en Iran selon l'agence atomique iranienne. Le 26 janvier, le Bulletin des scientifiques atomistes dévoilera le réglage 2027 de l'horloge de l'Apocalypse, aujourd'hui à 85 secondes de minuit ; d'ici là, le score ne change pas.",
-      "aSurveiller": "Le réglage de l'horloge de l'Apocalypse le 26 janvier, l'alimentation électrique de la centrale de Zaporijia pendant les frappes et une reprise du dialogue russo-américain sur les armements."
+      "date": "2027-01-02",
+      "texte": "Pas de fait nouveau sur le contrôle des armements au tournant de l'année : plus aucun traité ne limite les arsenaux russe et américain depuis février 2026, et Moscou lie une reprise du dialogue stratégique aux progrès de la médiation sur l'Ukraine. La Corée du Nord annonce vouloir élargir ses forces nucléaires. Le 26 janvier, le Bulletin des scientifiques atomistes dévoilera le réglage 2027 de l'horloge de l'Apocalypse, aujourd'hui à 85 secondes de minuit ; d'ici là, le score ne change pas.",
+      "aSurveiller": "Le réglage de l'horloge de l'Apocalypse le 26 janvier, l'alimentation électrique de la centrale de Zaporijia après la trêve et une reprise du dialogue russo-américain sur les armements."
     },
     "cyberattaques": {
-      "date": "2027-01-01",
-      "texte": "La vague d'attaques contre des services publics français continue : après l'Assemblée nationale, Parcoursup a été visé, sans fuite de données selon le ministère, et France Titres a suspendu tous ses services en ligne après une compromission de données personnelles. Le paiement des amendes en ligne est rétabli. Aux Pays-Bas, des banques restreignent des services par précaution. Pour un foyer, le risque concret est un service en ligne indisponible ou une fraude par faux messages exploitant des données volées. Le score, fondé sur le bilan annuel de l'ANSSI, ne change pas.",
-      "aSurveiller": "Le retour du site de France Titres et le nombre de personnes touchées, les faux SMS et courriels au nom de l'ANTS, les priorités de cybersécurité annoncées pour janvier et le Panorama 2026 de l'ANSSI."
+      "date": "2027-01-02",
+      "texte": "Le 31 décembre, le ministère de l'Intérieur a mis en maintenance, à titre préventif, plusieurs de ses téléservices, dont la plupart de ceux de France Titres et de l'ANTAI, face à une menace cyber qu'il juge « d'une intensité exceptionnelle » ; leur remise en service sera progressive. La mesure suit une vague d'attaques contre l'Assemblée nationale, Parcoursup et France Titres. Pour un foyer, le risque concret est une démarche en ligne impossible pendant quelques jours ou une fraude par faux messages. Le score, fondé sur le bilan annuel de l'ANSSI, ne change pas.",
+      "aSurveiller": "Le retour progressif des téléservices du ministère de l'Intérieur, les faux SMS et courriels au nom de l'ANTS, les priorités de cybersécurité annoncées pour janvier et le Panorama 2026 de l'ANSSI."
     },
     "terrorisme": {
-      "date": "2027-01-01",
-      "texte": "Pour la Saint-Sylvestre, 93 000 policiers et gendarmes ont été déployés en France, et le plan Vigipirate reste au stade « vigilance renforcée », maintenu le 29 décembre pour la posture Hiver-Printemps 2027, en vigueur le 4 janvier. Les recherches de ce matin ne font apparaître aucun attentat ni projet déjoué en France ou dans l'Union pendant la nuit du Nouvel An ; le bilan officiel de la nuit n'est pas encore paru. Le score ne change pas.",
-      "aSurveiller": "Le bilan de la nuit du Nouvel An publié par le ministère de l'Intérieur, l'entrée en vigueur de la posture Vigipirate Hiver-Printemps le 4 janvier et les suites des projets d'attentats déjoués."
+      "date": "2027-01-02",
+      "texte": "Le plan Vigipirate reste au stade « vigilance renforcée », maintenu pour la posture Hiver-Printemps 2027 qui entre en vigueur le 4 janvier. La nuit du Nouvel An s'est déroulée sous un dispositif de 93 000 policiers et gendarmes ; les pages consultées ce matin ne signalent aucun attentat ni projet déjoué en France ou dans l'Union pendant les fêtes. Le score ne change pas.",
+      "aSurveiller": "L'entrée en vigueur de la posture Vigipirate Hiver-Printemps le 4 janvier et les suites judiciaires des projets d'attentats déjoués en France et en Allemagne."
     }
   },
   "historique": [
@@ -1084,6 +1084,20 @@
     },
     {
       "date": "2027-01-01",
+      "global": 65.77,
+      "dimensions": {
+        "guerre-europe": 90,
+        "conflits-monde": 86.97,
+        "nucleaire": 89.88,
+        "cyberattaques": 86.6,
+        "terrorisme": 40,
+        "climat": 50,
+        "energie": 57.67,
+        "epidemies": 25
+      }
+    },
+    {
+      "date": "2027-01-02",
       "global": 65.77,
       "dimensions": {
         "guerre-europe": 90,
